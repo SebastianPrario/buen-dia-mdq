@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buen Día MDQ</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 22:05:55 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:25:33 -0300</lastBuildDate>
     <description>Buen Día MDQ es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz, las cotizaciones del dólar en Argentina y las noticias más importantes de Mar del Plata, el país, la economía, la tecnología e IA, los deportes y los espectáculos.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima, dólar y noticias para arrancar la mañana a las 8.</itunes:subtitle>
     <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buen Día MDQ — Sábado 5 de diciembre de 2026</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 15:25:33 -0300</pubDate>
+      <description><![CDATA[Resumen informativo de Mar del Plata del sábado 5 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.]]></description>
+      <content:encoded><![CDATA[<p>Resumen informativo de Mar del Plata del sábado 5 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 14.9°C / Máx 29.3°C · Lluvia 0%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Trabajó casi 30 años como enfermera en Mar del Plata, denunció maltrato y cobrará una suma millonaria</li><li><strong>Nacionales:</strong> La juventud karinista tendrá su primer acto con Javier Milei y buscan ganar poder rumbo a las elecciones del 2027</li><li><strong>Economía:</strong> Cripto-colapso: bitcoin cayó 20% en las últimas 24 horas y 30% en la última semana</li><li><strong>Tech e IA:</strong> Intel comprará la israelí Classiq por USD 1.900 millones para entrar en el software de computadoras cuánticas</li><li><strong>Deportes y Espectáculos:</strong> Verstappen bromeó con Colapinto por su presencia en la despedida de Tevez: “Solo di que quieres jugar con Messi”</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buen Día MDQ — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-05.mp3" length="6025627" type="audio/mpeg"/>
+      <itunes:title>Buen Día MDQ — Sábado 5 de diciembre de 2026</itunes:title>
+      <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
+      <itunes:summary>Resumen informativo de Mar del Plata del sábado 5 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</itunes:summary>
+      <itunes:duration>366</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buen Día MDQ — Viernes 4 de diciembre de 2026</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
