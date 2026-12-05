@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buen Día MDQ</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 21:50:08 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:05:55 -0300</lastBuildDate>
     <description>Buen Día MDQ es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz, las cotizaciones del dólar en Argentina y las noticias más importantes de Mar del Plata, el país, la economía, la tecnología e IA, los deportes y los espectáculos.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima, dólar y noticias para arrancar la mañana a las 8.</itunes:subtitle>
     <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
@@ -29,6 +29,21 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
-
+    <item>
+      <title>Buen Día MDQ — Viernes 4 de diciembre de 2026</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 22:05:55 -0300</pubDate>
+      <description><![CDATA[Resumen informativo de Mar del Plata del viernes 4 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.]]></description>
+      <content:encoded><![CDATA[<p>Resumen informativo de Mar del Plata del viernes 4 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 15.9°C / Máx 22.8°C · Lluvia 0%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Kimberley, de exportación: cuatro juveniles más seguirán la formación en AFA</li><li><strong>Nacionales:</strong> Declaran la emergencia ígnea en los Parques Nacionales de la Patagonia y prohíben hacer fuego hasta abril de 2027</li><li><strong>Economía:</strong> YPF anunció que aplicará a las garrafas un “buffer de precios” similar al que ya usa en los combustibles</li><li><strong>Tech e IA:</strong> Chrome mostrará advertencia en páginas web con ciertos certificados de seguridad desde el 15 de marzo de 2027</li><li><strong>Deportes y Espectáculos:</strong> La selección argentina femenina venció 2-1 a Uruguay en el último amistoso del año rumbo al Mundial de Brasil 2027</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buen Día MDQ — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-04.mp3" length="8168924" type="audio/mpeg"/>
+      <itunes:title>Buen Día MDQ — Viernes 4 de diciembre de 2026</itunes:title>
+      <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
+      <itunes:summary>Resumen informativo de Mar del Plata del viernes 4 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</itunes:summary>
+      <itunes:duration>500</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
   </channel>
 </rss>

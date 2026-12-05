@@ -1,1 +1,357 @@
-[]
+[
+  {
+    "date": "2026-12-04",
+    "date_label": "viernes 4 de diciembre de 2026",
+    "guid": "buen-dia-mdq-2026-12-04",
+    "pub_date_iso": "2026-12-04T22:05:55.925334-03:00",
+    "pub_date_rfc2822": "Fri, 04 Dec 2026 22:05:55 -0300",
+    "title": "Buen Día MDQ — Viernes 4 de diciembre de 2026",
+    "summary": "Resumen informativo de Mar del Plata del viernes 4 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.",
+    "highlights": [
+      {
+        "category": "Mar del Plata",
+        "headline": "Kimberley, de exportación: cuatro juveniles más seguirán la formación en AFA",
+        "summary": "Publicado en 0223."
+      },
+      {
+        "category": "Nacionales",
+        "headline": "Declaran la emergencia ígnea en los Parques Nacionales de la Patagonia y prohíben hacer fuego hasta abril de 2027",
+        "summary": "La Administración de Parques Nacionales dispuso la restricción en todas las áreas protegidas de la región ante las condiciones meteorológicas previstas para el verano. Habrá excepciones para instalaciones habilitadas y sanciones por incumplimiento"
+      },
+      {
+        "category": "Economía",
+        "headline": "YPF anunció que aplicará a las garrafas un “buffer de precios” similar al que ya usa en los combustibles",
+        "summary": "La petrolera buscará amortiguar las variaciones internacionales y ofrecerá un 10% de descuento para compras realizadas a través de aplicación digital de la empresa"
+      },
+      {
+        "category": "Tech e IA",
+        "headline": "Chrome mostrará advertencia en páginas web con ciertos certificados de seguridad desde el 15 de marzo de 2027",
+        "summary": "Los administradores de estos sitios deberán renovar la credencial que prueba su identidad"
+      },
+      {
+        "category": "Deportes y Espectáculos",
+        "headline": "La selección argentina femenina venció 2-1 a Uruguay en el último amistoso del año rumbo al Mundial de Brasil 2027",
+        "summary": "Con un doblete de Agostina Holzheier, el equipo dirigido por Germán Portanova terminó la temporada con una nueva victoria y sumó confianza para la preparación mundialista"
+      }
+    ],
+    "blocks": [
+      {
+        "id": 1,
+        "title": "Apertura, Clima en MDQ y Dólar",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "¡Buen día Mar del Plata! Arrancamos una nueva edición de Buen Día MDQ este viernes 4 de diciembre de 2026. Ya sea que estés preparando el mate o saliendo en el auto a las ocho, te acompañamos con todo lo que necesitás saber hoy."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¡Buen día Sofi y buen día a toda La Feliz! Vamos directo al clima: En Mar del Plata arrancamos con 15.9 grados y parcialmente nublado. Para hoy se espera una mínima de 15.9 grados, una máxima de 22.8 grados y 0 por ciento de probabilidad de lluvia. Consejo para salir a las ocho: ojo con las ráfagas fuertes en la costa, ideal una campera rompevientos."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Perfecto para saber cómo salir vestido. ¿Y cómo arrancan los dólares hoy, Martín? En el tablero cambiario arrancamos con Dólar Oficial a $1.645 para la venta, Dólar Blue a $1.660 para la venta, Dólar MEP (Bolsa) a $1.659,40 para la venta, Dólar CCL a $1.749,10 para la venta."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Mar del Plata al día",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó 0223, Kimberley, de exportación: cuatro juveniles más seguirán la formación en AFA."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó Ahora Mar del Plata, El Senado bonaerense aprobó la declaración de emergencia económica y productiva del sector textil."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó Qué Digital, El árbol de Navidad de Plaza San Martín enciende sus luces con música en vivo. Ferias y shows en vivo serán parte de la velada que anticipa la Navidad en Mar del Plata. Habrá cinco buzones para enviar la carta a Papá Noel. La entrada El árbol de Navidad de Plaza San Martín enciende sus luces con música en vivo aparece primero en Noticias de Mar del Plata ."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó El Marplatense, Los churros en la playa, en riesgo: crece el conflicto entre las churrerías y el Municipio de Pinamar."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Panorama Nacional",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó Infobae Política, Declaran la emergencia ígnea en los Parques Nacionales de la Patagonia y prohíben hacer fuego hasta abril de 2027. La Administración de Parques Nacionales dispuso la restricción en todas las áreas protegidas de la región ante las condiciones meteorológicas previstas para el verano. Habrá excepciones para instalaciones habilitadas y sanciones por incumplimiento"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó Infobae Sociedad, La Administración de Parques Nacionales declaró la emergencia ígnea hasta abril en toda la Patagonia: las sanciones. La prohibición solo exceptúa las instalaciones habilitadas para cocción de alimentos en campamentos con prestadores turísticos autorizados"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó Clarín, Cómo construir crédito en Estados Unidos siendo inmigrante y qué cambió en 2026 para quienes usan ITIN. Una orden ejecutiva abrió una revisión de las reglas sobre identificación bancaria, aunque no estableció la prohibición inmediata de operar con ese número."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó La Nación, Abierto de Palermo: La Natividad-La Dolfina y La Hache se enfrentan por un lugar en la final. El campeón, invicto en los 23 partidos desde su creación, y el retador, que no tendrá a Benjamín Panelo, definirán la zona A"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Economía y Bolsillo",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó Infobae Economía, YPF anunció que aplicará a las garrafas un “buffer de precios” similar al que ya usa en los combustibles. La petrolera buscará amortiguar las variaciones internacionales y ofrecerá un 10 por ciento de descuento para compras realizadas a través de aplicación digital de la empresa"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó Clarín Economía, Creció el déficit del comercio con Brasil: rozó los US$ 160 millones y las importaciones pegaron un pequeño salto. El intercambio modificó su perfil: cayeron US$ 192 millones las exportaciones de autos y crecieron US$ 56 millones las de trigo. Las compras a ese país volvieron a crecer luego de 12 meses en alza Las exportaciones, en cambio, cortaron una racha de ocho meses de subas."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó La Nación Economía, Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe con sus familias. Fabián Macías, dueño de una empresa agropecuaria familiar en Córdoba, entrega premios económicos a sus trabajadores desde hace más de una década; en 2017 incorporó los viajes al exterior con todos los gastos pagos y ahora evalúa una estadía en Aruba; desde 2023 es intendente por el oficialismo provincial"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó Infobae Economía, Las consultoras que releva el BCRA estiman una inflación de 1,8 por ciento para noviembre y proyectaron menor crecimiento para este año. Los analistas corrigieron sus datos en relación al Relevamiento de Expectativas de Mercado anterior. Qué esperan para el dólar, la desocupación y las exportaciones"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Tech e Inteligencia Artificial",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó Infobae Tecno, Chrome mostrará advertencia en páginas web con ciertos certificados de seguridad desde el 15 de marzo de 2027. Los administradores de estos sitios deberán renovar la credencial que prueba su identidad"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó Clarín Tecnología, Sin WhatsApp ni redes sociales: cómo son y cuánto cuestan los celulares que Natalia Oreiro eligió para su hijo. La actriz uruguaya reveló que Merlín Atahualpa, de 14 años, utiliza un dispositivo que solo permite realizar llamadas y enviar mensajes de texto. Conocidos como dumb phones , estos equipos buscan reducir la dependencia de las pantallas."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó La Nación Tecnología, Google le pone fecha de vencimiento al “candadito” actual de internet para migrar migrar al mundo poscuántico. El navegador Chrome dejará de confiar en ciertos certificados HTTPS clave a partir de marzo de 2027. La aceleración responde a la amenaza de la computación cuántica y a recientes hallazgos en inteligencia artificial que pusieron en alerta a los principales organismos de ciberseguridad"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó Infobae Tecno, Desarrollan un sensor flexible que distingue el calor, la flexión y el estiramiento como la piel humana: cómo funciona. Un equipo de la Universidad Rice y la Universidad Sungkyunkwan creó un dispositivo electrónico capaz de separar distintos estímulos físicos sin depender únicamente de algoritmos, lo que podría mejorar los recubrimientos electrónicos sensibles al tacto y la robótica blanda"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Deportes, Espectáculos y Cierre",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó Infobae Deportes, La selección argentina femenina venció 2-1 a Uruguay en el último amistoso del año rumbo al Mundial de Brasil 2027. Con un doblete de Agostina Holzheier, el equipo dirigido por Germán Portanova terminó la temporada con una nueva victoria y sumó confianza para la preparación mundialista"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó Clarín Deportes, Faustino Oro no deja de asombrar: a los 13 años, el gran maestro lidera el Argentino de ajedrez con puntaje ideal. Este viernes derrotó al GM Fernando Peralta y suma 4 puntos en 4 partidas. El GM Diego Flores, ocho veces ganador, es el escolta a media unidad. El torneo se jugará en La Plata hasta el viernes 11 de diciembre."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Según publicó Clarín Espectáculos, Ivonne Guzmán, de las sombras de Bandana a encontrar su voz en La Delio Valdez: \"Tenía ganas de hacerme de abajo\". Después de exposición masiva con Bandana, empezó desde cero y cuenta por qué necesitó encontrar un camino propio. En diálogo con Clarín , también habló de Lumbrer a, su último disco, y de cómo la llegada de su hijo cambió su manera de mirar el mundo."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Según publicó Infobae Deportes, Martín Jaite y el futuro del Argentina Open: el posible cambio de sede, la nueva superficie y el sueño de llegar a ser un ATP 500. El director del torneo analizó la transformación que podría experimentar el certamen porteño a partir de 2028, cuando se reconfigure el calendario del circuito. La continuidad en el Buenos Aires Lawn Tennis Club, la competencia con el nuevo Masters 1000 de Arabia Saudita y el futuro del polvo de ladrillo"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Y así llegamos al final de Buen Día MDQ. Te deseamos un excelente día en Mar del Plata y nos volvemos a encontrar mañana bien temprano."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¡Que tengas una gran jornada! Manejá tranquilo y hasta mañana."
+          }
+        ]
+      }
+    ],
+    "word_count": 1233,
+    "script_model": "fallback-template",
+    "weather": {
+      "available": true,
+      "city": "Mar del Plata",
+      "current_temp": 15.9,
+      "apparent_temp": 14.4,
+      "humidity": 75,
+      "wind_kmh": 13.3,
+      "wind_dir": "Norte",
+      "current_condition": "Parcialmente nublado",
+      "current_icon": "⛅",
+      "today_date": "2026-12-04",
+      "today_condition": "Nublado",
+      "today_icon": "☁️",
+      "temp_min": 15.9,
+      "temp_max": 22.8,
+      "rain_prob_max": 0,
+      "rain_mm": 0.0,
+      "wind_max_kmh": 26.3,
+      "wind_gusts_kmh": 50.4,
+      "uv_max": 9.2,
+      "sunrise": "05:21",
+      "sunset": "20:00",
+      "hourly": [
+        {
+          "hour": "08:00",
+          "label": "Mañana (8:00)",
+          "temp": 18.5,
+          "rain_prob": 0,
+          "condition": "Cielo despejado",
+          "icon": "☀️",
+          "wind_kmh": 18.2
+        },
+        {
+          "hour": "13:00",
+          "label": "Mediodía (13:00)",
+          "temp": 21.7,
+          "rain_prob": 0,
+          "condition": "Mayormente despejado",
+          "icon": "🌤️",
+          "wind_kmh": 16.1
+        },
+        {
+          "hour": "18:00",
+          "label": "Tarde (18:00)",
+          "temp": 19.6,
+          "rain_prob": 0,
+          "condition": "Cielo despejado",
+          "icon": "☀️",
+          "wind_kmh": 8.8
+        },
+        {
+          "hour": "21:00",
+          "label": "Noche (21:00)",
+          "temp": 16.0,
+          "rain_prob": 0,
+          "condition": "Cielo despejado",
+          "icon": "☀️",
+          "wind_kmh": 6.7
+        }
+      ],
+      "tomorrow": {
+        "condition": "Nublado",
+        "icon": "☁️",
+        "temp_min": 15.5,
+        "temp_max": 29.7,
+        "rain_prob_max": 0
+      },
+      "commute_tip": "ojo con las ráfagas fuertes en la costa, ideal una campera rompevientos"
+    },
+    "dollar": {
+      "available": true,
+      "quotes": [
+        {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1595,
+          "venta": 1645,
+          "compra_fmt": "$1.595",
+          "venta_fmt": "$1.645",
+          "fecha_actualizacion": "2026-12-04T18:00:00.000Z"
+        },
+        {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1640,
+          "venta": 1660,
+          "compra_fmt": "$1.640",
+          "venta_fmt": "$1.660",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        },
+        {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1641.9,
+          "venta": 1659.4,
+          "compra_fmt": "$1.641,90",
+          "venta_fmt": "$1.659,40",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        },
+        {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1746.8,
+          "venta": 1749.1,
+          "compra_fmt": "$1.746,80",
+          "venta_fmt": "$1.749,10",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        }
+      ],
+      "by_casa": {
+        "oficial": {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1595,
+          "venta": 1645,
+          "compra_fmt": "$1.595",
+          "venta_fmt": "$1.645",
+          "fecha_actualizacion": "2026-12-04T18:00:00.000Z"
+        },
+        "blue": {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1640,
+          "venta": 1660,
+          "compra_fmt": "$1.640",
+          "venta_fmt": "$1.660",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        },
+        "bolsa": {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1641.9,
+          "venta": 1659.4,
+          "compra_fmt": "$1.641,90",
+          "venta_fmt": "$1.659,40",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        },
+        "contadoconliqui": {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1746.8,
+          "venta": 1749.1,
+          "compra_fmt": "$1.746,80",
+          "venta_fmt": "$1.749,10",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        }
+      },
+      "brecha_blue_pct": 0.9,
+      "brecha_mep_pct": 0.9
+    },
+    "mp3_filename": "buen-dia-mdq-2026-12-04.mp3",
+    "duration_seconds": 500,
+    "size_bytes": 8168924,
+    "tts_engine": "edge-tts"
+  }
+]
