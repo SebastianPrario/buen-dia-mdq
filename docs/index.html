@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buen Día MDQ — Podcast diario de Mar del Plata</title>
+  <meta name="description" content="Tu resumen diario de Mar del Plata, clima, dólar y noticias para arrancar la mañana a las 8." />
+  <link rel="alternate" type="application/rss+xml" title="Buen Día MDQ" href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" />
+  <style>
+    :root {
+      --navy: #0b2030;
+      --navy-deep: #06141f;
+      --teal: #14445a;
+      --gold: #f5b727;
+      --coral: #e86a42;
+      --sand: #faf6ee;
+      --sand-card: #ffffff;
+      --ink: #17232c;
+      --muted: #5a6b78;
+      --border: #e5dfd2;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--sand);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hero {
+      background: linear-gradient(155deg, var(--navy-deep) 0%, var(--navy) 58%, var(--teal) 100%);
+      color: #faf6ee;
+      padding: 2.6rem 1.25rem 3rem;
+      border-bottom: 4px solid var(--gold);
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 1.8rem;
+      align-items: center;
+    }
+    .cover {
+      width: 200px;
+      height: 200px;
+      border-radius: 20px;
+      box-shadow: 0 18px 42px rgba(0,0,0,0.45);
+      border: 2px solid rgba(245,183,39,0.45);
+      object-fit: cover;
+      display: block;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 1.25rem;
+      color: rgba(250,246,238,0.88);
+      font-size: 1.05rem;
+      max-width: 60ch;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.68rem 1.15rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; }
+    .btn-primary { background: var(--gold); color: var(--navy-deep); }
+    .btn-secondary { background: rgba(255,255,255,0.14); color: #faf6ee; border: 1px solid rgba(255,255,255,0.28); }
+    .btn-outline { background: transparent; color: var(--navy); border: 1px solid var(--border); }
+    main {
+      padding: 2rem 1.25rem 3.5rem;
+    }
+    .card {
+      background: var(--sand-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.5rem;
+      box-shadow: 0 4px 18px rgba(11, 32, 48, 0.04);
+      margin-bottom: 1.4rem;
+    }
+    .section-title {
+      font-size: 1.15rem;
+      margin: 0 0 1rem;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: #fff3d1;
+      color: #8a5b00;
+    }
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    audio {
+      width: 100%;
+      margin-top: 0.9rem;
+      border-radius: 12px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.2rem;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.9rem;
+    }
+    .stat-box {
+      background: #f8f5ee;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+    }
+    .stat-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; }
+    .stat-value { font-size: 1.35rem; font-weight: 800; color: var(--navy); margin-top: 0.2rem; }
+    .episode-row {
+      padding: 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .episode-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .rss-box {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+      background: #f4efe4;
+      border: 1px solid var(--border);
+      padding: 0.65rem 0.9rem;
+      border-radius: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem;
+      overflow-x: auto;
+      margin-top: 0.8rem;
+    }
+    .news-list { list-style: none; padding: 0; margin: 0; }
+    .news-list li { padding: 0.65rem 0; border-bottom: 1px solid #f0ebe0; }
+    .news-list li:last-child { border-bottom: none; }
+    .source-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--coral);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-right: 0.4rem;
+    }
+    .turn { margin-bottom: 0.85rem; padding-left: 0.9rem; border-left: 3px solid var(--border); }
+    .turn.sofia { border-left-color: var(--coral); }
+    .turn.martin { border-left-color: var(--teal); }
+    .turn-speaker { font-weight: 700; font-size: 0.85rem; color: var(--navy); margin-right: 0.4rem; }
+    footer {
+      text-align: center;
+      padding: 1.6rem 1rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    @media (max-width: 680px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .cover { margin: 0 auto; width: 170px; height: 170px; }
+      .actions { justify-content: center; }
+    }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-grid">
+      <img class="cover" src="./cover.jpg" alt="Portada de Buen Día MDQ con el Lobo Marino de Mar del Plata al amanecer" />
+      <div>
+        <span class="eyebrow">Mar del Plata · Todos los días antes de las 8:00 AM</span>
+        <h1>Buen Día MDQ</h1>
+        <p class="subtitle">Tu resumen diario de Mar del Plata, clima, dólar y noticias para arrancar la mañana a las 8. Conducen Sofía y Martín en español rioplatense natural.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="podcast://SebastianPrario.github.io/buen-dia-mdq/feed.xml">🎙️ Abrir en Apple Podcasts</a>
+          <a class="btn btn-secondary" href="./resumen-hoy.html">📰 Resumen de hoy</a>
+          <a class="btn btn-secondary" href="./feed.xml">📡 Feed RSS</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+        <section class="card">
+          <span class="badge">Listo para estrenar</span>
+          <h2 style="margin:0.65rem 0 0.45rem;color:var(--navy);">Próximo episodio: mañana a las 06:45 AM (ARG)</h2>
+          <p style="margin:0;color:var(--muted);">
+            El sistema automático de <strong>Buen Día MDQ</strong> ya está configurado.
+            Apenas cargues <code>GEMINI_API_KEY</code> en GitHub Secrets y ejecutes el workflow
+            <em>Daily Podcast</em> (o esperes las 06:45 AM), aparecerá acá el primer episodio listo para escuchar en iPhone y CarPlay.
+          </p>
+        </section>
+        
+    
+    
+
+    <section class="card">
+      <h3 class="section-title">📱 Cómo suscribirte en iPhone, Apple Podcasts y CarPlay</h3>
+      <ol style="margin:0.3rem 0 0.8rem;padding-left:1.3rem;">
+        <li>Abrí la app <strong>Podcasts</strong> en tu iPhone.</li>
+        <li>Tocá <strong>Biblioteca</strong> → botón <strong>⋯</strong> (arriba a la derecha) → <strong>Seguir programa mediante URL</strong>.</li>
+        <li>Pegá el enlace del feed RSS de abajo y tocá <strong>Seguir</strong>.</li>
+        <li>Activá la descarga automática para que a las 8:00 AM ya esté listo en <strong>CarPlay</strong>.</li>
+      </ol>
+      <div class="rss-box">
+        <code id="rss-url">https://SebastianPrario.github.io/buen-dia-mdq/feed.xml</code>
+        <button class="btn btn-outline" style="padding:0.35rem 0.8rem;font-size:0.8rem;margin-left:auto;" onclick="copyRss()">Copiar</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Buen Día MDQ · Generado automáticamente cada mañana con Open-Meteo, DolarApi, RSS verificados y GitHub Actions.
+  </footer>
+
+  <script>
+    function copyRss() {
+      const url = document.getElementById('rss-url').textContent;
+      navigator.clipboard.writeText(url).then(() => {
+        const btn = event.target;
+        btn.textContent = '¡Copiado!';
+        setTimeout(() => btn.textContent = 'Copiar', 1800);
+      });
+    }
+  </script>
+</body>
+</html>

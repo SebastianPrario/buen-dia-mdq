@@ -1,0 +1,94 @@
+name: Daily Podcast — Buen Día MDQ
+
+on:
+  schedule:
+    # 09:45 UTC = 06:45 AM Argentina (UTC-3), listo antes de las 8:00 AM
+    - cron: "45 9 * * *"
+  workflow_dispatch:
+    inputs:
+      force_edge_tts:
+        description: "Forzar respaldo edge-tts (sin consumir cuota de Gemini TTS)"
+        required: false
+        default: false
+        type: boolean
+      episode_date:
+        description: "Fecha opcional YYYY-MM-DD (vacío = hoy en Mar del Plata)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-podcast-buen-dia-mdq
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          ffmpeg -version | head -n 2
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate daily podcast episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.force_edge_tts }}" = "true" ]; then
+            ARGS="$ARGS --force-edge-tts"
+          fi
+          if [ -n "${{ inputs.episode_date }}" ]; then
+            ARGS="$ARGS --date ${{ inputs.episode_date }}"
+          fi
+          python -m src.main $ARGS
+
+      - name: Validate generated RSS feed and site files
+        run: |
+          python -c "
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          tree = ET.parse('docs/feed.xml')
+          root = tree.getroot()
+          items = root.findall('./channel/item')
+          assert len(items) >= 1, 'El feed RSS debe tener al menos 1 episodio'
+          assert Path('docs/index.html').stat().st_size > 500
+          assert Path('docs/resumen-hoy.html').stat().st_size > 500
+          print(f'RSS validado correctamente ({len(items)} episodios en feed.xml)')
+          "
+
+      - name: Commit and push published episode
+        run: |
+          git config user.name "Buen Día MDQ Bot"
+          git config user.email "buendiamdq@users.noreply.github.com"
+          git add docs/
+          if git diff --cached --quiet; then
+            echo "Sin cambios nuevos para publicar."
+            exit 0
+          fi
+          DATE_AR=$(TZ="America/Argentina/Buenos_Aires" date +%Y-%m-%d)
+          git commit -m "🎙️ Buen Día MDQ — Edición ${DATE_AR}"
+          git pull --rebase origin main
+          git push origin main

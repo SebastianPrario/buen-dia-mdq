@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Buen Día MDQ</title>
+    <link>https://SebastianPrario.github.io/buen-dia-mdq/</link>
+    <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>es-ar</language>
+    <copyright>© 2026 Buen Día MDQ</copyright>
+    <lastBuildDate>Fri, 04 Dec 2026 21:50:08 -0300</lastBuildDate>
+    <description>Buen Día MDQ es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz, las cotizaciones del dólar en Argentina y las noticias más importantes de Mar del Plata, el país, la economía, la tecnología e IA, los deportes y los espectáculos.</description>
+    <itunes:subtitle>Tu resumen diario de Mar del Plata, clima, dólar y noticias para arrancar la mañana a las 8.</itunes:subtitle>
+    <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
+    <itunes:summary>Buen Día MDQ es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz, las cotizaciones del dólar en Argentina y las noticias más importantes de Mar del Plata, el país, la economía, la tecnología e IA, los deportes y los espectáculos.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Buen Día MDQ</itunes:name>
+      <itunes:email>buendiamdq@users.noreply.github.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    <image>
+      <url>https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg</url>
+      <title>Buen Día MDQ</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Daily News"/>
+    </itunes:category>
+
+  </channel>
+</rss>
