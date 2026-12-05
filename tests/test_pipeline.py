@@ -266,6 +266,23 @@ class TestScriptAndGeminiTTS(unittest.TestCase):
                     self.assertEqual(wf.getframerate(), 44100)
                     self.assertGreater(wf.getnframes(), 44100)
 
+    def test_speech_speed_boost_20_percent(self) -> None:
+        from src.audio_engine import convert_to_standard_wav
+        from src.config import EDGE_TTS_RATE, SPEECH_SPEED_FACTOR
+
+        self.assertAlmostEqual(SPEECH_SPEED_FACTOR, 1.20, places=2)
+        self.assertEqual(EDGE_TTS_RATE, "+25%")
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            src_wav = p / "src.wav"
+            fast_wav = p / "fast.wav"
+            generate_intro_cortina(src_wav)  # 4.20s
+            convert_to_standard_wav(src_wav, fast_wav, polish_speech=True, speed_factor=SPEECH_SPEED_FACTOR)
+            with wave.open(str(src_wav), "rb") as wf1, wave.open(str(fast_wav), "rb") as wf2:
+                dur_src = wf1.getnframes() / wf1.getframerate()
+                dur_fast = wf2.getnframes() / wf2.getframerate()
+                self.assertAlmostEqual(dur_src / dur_fast, 1.20, delta=0.05)
+
 
 class TestPublisherAndRetention(unittest.TestCase):
     def test_retention_10_episodes_and_rss_html(self) -> None:

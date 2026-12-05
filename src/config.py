@@ -74,9 +74,10 @@ EDGE_TTS_VOICES = {
     "Sofia": "es-AR-ElenaNeural",
     "Martin": "es-AR-TomasNeural",
 }
-EDGE_TTS_RATE = "+4%"
+EDGE_TTS_RATE = "+25%"
 
-# Audio Mastering Settings
+# Voice Speed & Audio Mastering Settings
+SPEECH_SPEED_FACTOR = 1.20
 TARGET_LUFS = -16.0
 TARGET_TP = -1.5
 TARGET_LRA = 11.0

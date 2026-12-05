@@ -31,6 +31,7 @@ from .config import (
     MP3_BITRATE,
     PODCAST_AUTHOR,
     PODCAST_TITLE,
+    SPEECH_SPEED_FACTOR,
     TARGET_LRA,
     TARGET_LUFS,
     TARGET_TP,
@@ -227,7 +228,7 @@ def synthesize_block_edge_tts(turns: List[Dict[str, str]], work_dir: Path, block
     """Synthesize a dialogue block using edge-tts Argentine voices (Elena & Tomas)."""
     turn_wavs: List[Path] = []
     pause_wav = work_dir / f"pause_{block_id}.wav"
-    generate_silence_wav(pause_wav, duration_sec=0.26)
+    generate_silence_wav(pause_wav, duration_sec=0.21)
 
     for idx, turn in enumerate(turns):
         speaker = turn["speaker"]
@@ -422,11 +423,36 @@ def _run_cmd(cmd: List[str]) -> subprocess.CompletedProcess[str]:
     return result
 
 
-def convert_to_standard_wav(src: Path, dst: Path, polish_speech: bool = False) -> None:
-    """Convert any audio file to 44.1kHz stereo 16-bit PCM WAV."""
+def _build_atempo_filters(speed_factor: float) -> List[str]:
+    """Build chained ffmpeg atempo filters (each step strictly within [0.5, 2.0])."""
+    if abs(speed_factor - 1.0) <= 1e-3:
+        return []
+    filters: List[str] = []
+    remaining = float(speed_factor)
+    while remaining > 2.0:
+        filters.append("atempo=2.0")
+        remaining /= 2.0
+    while remaining < 0.5:
+        filters.append("atempo=0.5")
+        remaining /= 0.5
+    filters.append(f"atempo={remaining:.4f}")
+    return filters
+
+
+def convert_to_standard_wav(
+    src: Path,
+    dst: Path,
+    polish_speech: bool = False,
+    speed_factor: float = 1.0,
+) -> None:
+    """Convert any audio file to 44.1kHz stereo 16-bit PCM WAV, with optional polish & tempo change."""
     cmd = ["ffmpeg", "-y", "-i", str(src)]
+    af_parts: List[str] = []
     if polish_speech:
-        cmd.extend(["-af", "highpass=f=75,lowpass=f=15000"])
+        af_parts.extend(["highpass=f=75", "lowpass=f=15000"])
+    af_parts.extend(_build_atempo_filters(speed_factor))
+    if af_parts:
+        cmd.extend(["-af", ",".join(af_parts)])
     cmd.extend(["-ar", str(AUDIO_SAMPLE_RATE), "-ac", "2", "-c:a", "pcm_s16le", str(dst)])
     _run_cmd(cmd)
 
@@ -629,7 +655,12 @@ def build_episode_audio(
                             GEMINI_TTS_MODEL,
                         )
                         synthesize_chunk_gemini_tts(chunk, api_key, raw_chunk)
-                        convert_to_standard_wav(raw_chunk, std_chunk, polish_speech=True)
+                        convert_to_standard_wav(
+                            raw_chunk,
+                            std_chunk,
+                            polish_speech=True,
+                            speed_factor=SPEECH_SPEED_FACTOR,
+                        )
                         chunk_wavs.append(std_chunk)
                     if len(chunk_wavs) == 1:
                         block_wav = chunk_wavs[0]
