@@ -100,9 +100,9 @@ def fetch_dollar() -> Dict[str, Any]:
 def format_dollar_for_prompt(dollar: Dict[str, Any]) -> str:
     """Format dollar quotes concisely for the LLM prompt."""
     if not dollar.get("available"):
-        return "Dólar Argentina: cotizaciones temporalmente no disponibles en DolarApi."
+        return "Dólar Argentina: cotizaciones temporalmente no disponibles."
 
-    lines = ["Cotizaciones del dólar en Argentina (DolarApi):"]
+    lines = ["Cotizaciones del dólar en Argentina:"]
     for q in dollar["quotes"]:
         lines.append(f"- {q['nombre']}: compra {q['compra_fmt']} / venta {q['venta_fmt']}")
     if dollar.get("brecha_blue_pct") is not None:

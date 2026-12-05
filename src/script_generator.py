@@ -144,7 +144,7 @@ REQUISITOS DEL GUION:
    - NUNCA pongas markdown (sin asteriscos, guiones de lista, hashtags ni URLs).
    - Escribí números, porcentajes y unidades de forma fluida para locución ("veintidós grados" o "22 grados", "por ciento", "kilómetros por hora", "dólar MEP", "dólar CCL").
    - Toda indicación de tono, emoción o ritmo va EXCLUSIVAMENTE en el campo "style" de cada turno (en inglés breve, siempre especificando acento argentino rioplatense, por ejemplo: "Warm, upbeat Argentine Rioplatense accent, smiling morning radio energy").
-7. Atribuí fuentes con naturalidad cuando corresponda ("según publicó 0223", "contaba La Capital", "en Infobae", "Clarín destacaba", "La Nación").
+7. NUNCA digas ni menciones la fuente, el diario, el portal, el medio ni la API al dar las noticias, el clima o el dólar (PROHIBIDO decir "según 0223", "contaba La Capital", "en Infobae", "Clarín", "La Nación", "Qué Digital", "El Marplatense", "Ahora Mar del Plata", "según los medios", etc.). Contá las noticias y los datos directamente, con naturalidad.
 8. No tomes postura partidaria militante: tono equilibrado, informativo, ameno y útil para arrancar el día manejando.
 
 DEVOLVÉ ÚNICAMENTE UN OBJETO JSON VÁLIDO con esta estructura exacta:
@@ -392,7 +392,7 @@ def build_fallback_script(
                         "speaker": speaker,
                         "style": DEFAULT_STYLES[speaker],
                         "text": sanitize_spoken_text(
-                            f"Según publicó {item['source']}, {item['title']}.{summary_text}"
+                            f"{item['title']}.{summary_text}"
                         ),
                     }
                 )
@@ -400,7 +400,7 @@ def build_fallback_script(
                 {
                     "category": CATEGORY_LABELS.get(cat_key, block_title),
                     "headline": items[0]["title"],
-                    "summary": items[0].get("summary") or f"Publicado en {items[0]['source']}.",
+                    "summary": items[0].get("summary") or items[0]["title"],
                 }
             )
 

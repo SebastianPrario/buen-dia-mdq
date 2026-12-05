@@ -166,6 +166,33 @@ class TestScriptAndGeminiTTS(unittest.TestCase):
         self.assertIn("40 por ciento", clean)
         self.assertIn("kilómetros por hora", clean)
 
+    def test_no_source_attribution_in_spoken_script(self) -> None:
+        from src.news import format_news_for_prompt
+
+        news = {
+            "locales_mdp": [
+                {
+                    "category": "locales_mdp",
+                    "source": "0223",
+                    "title": "Avanzan las obras costeras en Mar del Plata",
+                    "summary": "Los trabajos siguen durante la semana.",
+                    "link": "https://0223.com.ar/nota/1",
+                    "published_utc": "2026-12-04T08:00:00+00:00",
+                    "age_hours": 2.0,
+                }
+            ]
+        }
+        briefing = format_news_for_prompt(news)
+        self.assertNotIn("0223", briefing)
+
+        dt = datetime(2026, 12, 4, 6, 45, tzinfo=ZoneInfo(TIMEZONE_NAME))
+        fallback = build_fallback_script(dt, {"available": False}, {"available": False}, news)
+        spoken_all = " ".join(
+            t["text"] for b in fallback["blocks"] for t in b["turns"]
+        )
+        self.assertNotIn("0223", spoken_all)
+        self.assertNotIn("Según publicó", spoken_all)
+
     def test_gemini_tts_payload_contract(self) -> None:
         turns = [
             {"speaker": "Sofia", "style": "Argentine Rioplatense warm morning host", "text": "¡Buen día Mar del Plata!"},

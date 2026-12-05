@@ -280,7 +280,7 @@ def fetch_all_news(now_utc: Optional[datetime] = None) -> Dict[str, List[Dict[st
 
 
 def format_news_for_prompt(news_by_category: Dict[str, List[Dict[str, Any]]]) -> str:
-    """Format curated news items as structured briefing text for Gemini."""
+    """Format curated news items as structured briefing text for Gemini (without outlet names)."""
     sections: List[str] = []
     for category, label in CATEGORY_LABELS.items():
         items = news_by_category.get(category, [])
@@ -291,6 +291,6 @@ def format_news_for_prompt(news_by_category: Dict[str, List[Dict[str, Any]]]) ->
         for i, item in enumerate(items, start=1):
             summary_part = f" — {item['summary']}" if item.get("summary") else ""
             sections.append(
-                f"{i}. [{item['source']} | hace {item['age_hours']}h] {item['title']}{summary_part}"
+                f"{i}. [hace {item['age_hours']}h] {item['title']}{summary_part}"
             )
     return "\n".join(sections)
