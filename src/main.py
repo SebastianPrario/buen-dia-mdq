@@ -52,6 +52,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         action="store_true",
         help="Generar docs/feed.xml, docs/index.html y docs/resumen-hoy.html iniciales con el estado actual.",
     )
+    parser.add_argument(
+        "--skip-if-exists",
+        action="store_true",
+        help="Salir sin regenerar si el episodio de la fecha ya existe en docs/episodes/.",
+    )
     return parser.parse_args(argv)
 
 
@@ -79,6 +84,18 @@ def main(argv: list[str] | None = None) -> int:
 
     date_iso = now_local.strftime("%Y-%m-%d")
     date_label = format_spanish_date(now_local)
+
+    if args.skip_if_exists:
+        existing = load_episodes()
+        mp3_path = EPISODES_DIR / f"buen-dia-mdq-{date_iso}.mp3"
+        if any(ep.get("date") == date_iso for ep in existing) and mp3_path.exists():
+            logger.info(
+                "El episodio del %s ya fue publicado (%s); omitiendo corrida de respaldo.",
+                date_iso,
+                mp3_path.name,
+            )
+            return 0
+
     logger.info("=== Buen Día MDQ — Generando edición %s (%s) ===", date_iso, date_label)
 
     # 1. Fetch weather, dollar, and verified RSS news

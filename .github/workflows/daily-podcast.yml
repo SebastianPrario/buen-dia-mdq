@@ -2,8 +2,11 @@ name: Daily Podcast — Buen Día MDQ
 
 on:
   schedule:
-    # 09:45 UTC = 06:45 AM Argentina (UTC-3), listo antes de las 8:00 AM
-    - cron: "45 9 * * *"
+    # Minutos fuera de pico para evitar demoras/caídas del scheduler de GitHub Actions:
+    # 09:17 UTC = 06:17 AM Argentina (principal)
+    # 10:43 UTC = 07:43 AM Argentina (respaldo si GitHub atrasó o salteó el primero)
+    - cron: "17 9 * * *"
+    - cron: "43 10 * * *"
   workflow_dispatch:
     inputs:
       force_edge_tts:
@@ -57,6 +60,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            ARGS="$ARGS --skip-if-exists"
+          fi
           if [ "${{ inputs.force_edge_tts }}" = "true" ]; then
             ARGS="$ARGS --force-edge-tts"
           fi
@@ -90,5 +96,5 @@ jobs:
           fi
           DATE_AR=$(TZ="America/Argentina/Buenos_Aires" date +%Y-%m-%d)
           git commit -m "🎙️ Buen Día MDQ — Edición ${DATE_AR}"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main
           git push origin main
