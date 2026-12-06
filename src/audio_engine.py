@@ -172,9 +172,9 @@ def synthesize_chunk_gemini_tts(
     turns: List[Dict[str, str]],
     api_key: str,
     out_wav: Path,
-    max_retries: int = 2,
+    max_retries: int = 1,
 ) -> None:
-    """Call Gemini 3.8 Flash TTS via Interactions API with retry on transient errors."""
+    """Call Gemini 3.8 Flash TTS via Interactions API with bounded timeout & fast fallback on quota."""
     payload = build_gemini_tts_payload(turns)
     headers = {
         "x-goog-api-key": api_key,
@@ -188,11 +188,15 @@ def synthesize_chunk_gemini_tts(
                 GEMINI_INTERACTIONS_ENDPOINT,
                 headers=headers,
                 json=payload,
-                timeout=300,
+                timeout=90,
             )
-            if resp.status_code in (429, 500, 502, 503, 504):
+            if resp.status_code == 429:
+                # Daily/RPM quota hit: fail fast so build_episode_audio switches to edge-tts immediately
+                raise RuntimeError(f"HTTP 429 (quota): {resp.text[:300]}")
+            if resp.status_code in (500, 502, 503, 504):
                 retry_after = resp.headers.get("Retry-After")
-                wait_sec = int(retry_after) if (retry_after and retry_after.isdigit()) else (6 * (attempt + 1))
+                raw_wait = int(retry_after) if (retry_after and retry_after.isdigit()) else (6 * (attempt + 1))
+                wait_sec = min(15, max(2, raw_wait))
                 last_err = RuntimeError(f"HTTP {resp.status_code}: {resp.text[:300]}")
                 if attempt < max_retries:
                     logger.warning(
@@ -209,19 +213,30 @@ def synthesize_chunk_gemini_tts(
             return
         except Exception as exc:
             last_err = exc
-            if attempt < max_retries and "400" not in str(exc) and "401" not in str(exc) and "403" not in str(exc):
-                time.sleep(5 * (attempt + 1))
+            err_s = str(exc)
+            if attempt < max_retries and not any(code in err_s for code in ("400", "401", "403", "429")):
+                time.sleep(5)
                 continue
             break
 
     raise RuntimeError(f"Gemini TTS falló: {last_err}")
 
 
-async def _edge_tts_turn(text: str, voice: str, out_mp3: Path) -> None:
+async def _edge_tts_turn(text: str, voice: str, out_mp3: Path, timeout_sec: float = 45.0) -> None:
     import edge_tts
 
-    communicate = edge_tts.Communicate(text=text, voice=voice, rate=EDGE_TTS_RATE)
-    await communicate.save(str(out_mp3))
+    last_err: Optional[Exception] = None
+    for attempt in range(2):
+        try:
+            communicate = edge_tts.Communicate(text=text, voice=voice, rate=EDGE_TTS_RATE)
+            await asyncio.wait_for(communicate.save(str(out_mp3)), timeout=timeout_sec)
+            return
+        except Exception as exc:
+            last_err = exc
+            if attempt == 0:
+                logger.warning("edge-tts demoró o falló (%s); reintentando turno...", exc)
+                await asyncio.sleep(2)
+    raise RuntimeError(f"edge-tts falló tras reintento: {last_err}")
 
 
 def synthesize_block_edge_tts(turns: List[Dict[str, str]], work_dir: Path, block_id: int) -> Path:

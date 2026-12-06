@@ -276,6 +276,51 @@ def validate_and_normalize_script(raw_script: Dict[str, Any], dt_local: datetime
     return result
 
 
+SCRIPT_RESPONSE_SCHEMA: Dict[str, Any] = {
+    "type": "OBJECT",
+    "required": ["episode_title", "episode_summary", "highlights", "blocks"],
+    "properties": {
+        "episode_title": {"type": "STRING"},
+        "episode_summary": {"type": "STRING"},
+        "highlights": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "required": ["category", "headline", "summary"],
+                "properties": {
+                    "category": {"type": "STRING"},
+                    "headline": {"type": "STRING"},
+                    "summary": {"type": "STRING"},
+                },
+            },
+        },
+        "blocks": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "required": ["id", "title", "turns"],
+                "properties": {
+                    "id": {"type": "INTEGER"},
+                    "title": {"type": "STRING"},
+                    "turns": {
+                        "type": "ARRAY",
+                        "items": {
+                            "type": "OBJECT",
+                            "required": ["speaker", "style", "text"],
+                            "properties": {
+                                "speaker": {"type": "STRING", "enum": ["Sofia", "Martin"]},
+                                "style": {"type": "STRING"},
+                                "text": {"type": "STRING"},
+                            },
+                        },
+                    },
+                },
+            },
+        },
+    },
+}
+
+
 def call_gemini_script(model: str, prompt: str, api_key: str) -> Dict[str, Any]:
     url = GEMINI_GENERATE_ENDPOINT.format(model=model)
     payload = {
@@ -288,8 +333,9 @@ def call_gemini_script(model: str, prompt: str, api_key: str) -> Dict[str, Any]:
         "generationConfig": {
             "temperature": 0.75,
             "topP": 0.92,
-            "maxOutputTokens": 8192,
+            "maxOutputTokens": 16384,
             "responseMimeType": "application/json",
+            "responseSchema": SCRIPT_RESPONSE_SCHEMA,
         },
     }
     resp = requests.post(
@@ -299,7 +345,7 @@ def call_gemini_script(model: str, prompt: str, api_key: str) -> Dict[str, Any]:
             "Content-Type": "application/json",
         },
         json=payload,
-        timeout=180,
+        timeout=120,
     )
     resp.raise_for_status()
     body = resp.json()
