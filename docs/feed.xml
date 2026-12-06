@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buen Día MDQ</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 15:25:33 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:45:21 -0300</lastBuildDate>
     <description>Buen Día MDQ es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz, las cotizaciones del dólar en Argentina y las noticias más importantes de Mar del Plata, el país, la economía, la tecnología e IA, los deportes y los espectáculos.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima, dólar y noticias para arrancar la mañana a las 8.</itunes:subtitle>
     <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buen Día MDQ — Domingo 6 de diciembre: Lluvias, Colapinto y la Feliz</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 09:45:21 -0300</pubDate>
+      <description><![CDATA[Arrancamos el domingo con pronóstico de lloviznas y ráfagas en Mar del Plata, el panorama económico con el dólar quieto, y toda la previa del deporte con Colapinto en Abu Dabi.]]></description>
+      <content:encoded><![CDATA[<p>Arrancamos el domingo con pronóstico de lloviznas y ráfagas en Mar del Plata, el panorama económico con el dólar quieto, y toda la previa del deporte con Colapinto en Abu Dabi.</p><p><strong>Clima Mar del Plata:</strong> Llovizna intensa · Mín 18.8°C / Máx 29.6°C · Lluvia 59%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta por lloviznas y ráfagas</li><li><strong>Nacionales:</strong> Campaña y política en Rosario</li><li><strong>Economía:</strong> Dólares sin sobresaltos</li><li><strong>Tech e IA:</strong> Alerta por vulnerabilidades</li><li><strong>Deportes y Espectáculos:</strong> Colapinto larga decimotercero</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buen Día MDQ — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-06.mp3" length="6931393" type="audio/mpeg"/>
+      <itunes:title>Buen Día MDQ — Domingo 6 de diciembre: Lluvias, Colapinto y la Feliz</itunes:title>
+      <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
+      <itunes:summary>Arrancamos el domingo con pronóstico de lloviznas y ráfagas en Mar del Plata, el panorama económico con el dólar quieto, y toda la previa del deporte con Colapinto en Abu Dabi.</itunes:summary>
+      <itunes:duration>422</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buen Día MDQ — Sábado 5 de diciembre de 2026</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
