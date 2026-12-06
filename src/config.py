@@ -18,19 +18,20 @@ SUMMARY_HTML_PATH = DOCS_DIR / "resumen-hoy.html"
 
 # Public Site & Podcast Metadata
 SITE_BASE_URL = "https://SebastianPrario.github.io/buen-dia-mdq"
-PODCAST_TITLE = "Buen Día MDQ"
+PODCAST_TITLE = "Buenos Días Sebastián"
 PODCAST_SUBTITLE = (
-    "Tu resumen diario de Mar del Plata, clima, dólar y noticias "
-    "para arrancar la mañana a las 8."
+    "Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, "
+    "mundo, River Plate y espectáculos para arrancar la mañana."
 )
 PODCAST_DESCRIPTION = (
-    "Buen Día MDQ es un podcast diario automático en español rioplatense hecho para "
-    "salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima "
-    "en La Feliz, las cotizaciones del dólar en Argentina y las noticias más importantes "
-    "de Mar del Plata, el país, la economía, la tecnología e IA, los deportes y los espectáculos."
+    "Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para "
+    "salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz "
+    "y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, "
+    "economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, "
+    "cine y farándula local) y un cierre con una cita célebre."
 )
-PODCAST_AUTHOR = "Buen Día MDQ · Sofía y Martín"
-PODCAST_OWNER_NAME = "Buen Día MDQ"
+PODCAST_AUTHOR = "Buenos Días Sebastián · Sofía y Martín"
+PODCAST_OWNER_NAME = "Buenos Días Sebastián"
 PODCAST_OWNER_EMAIL = "buendiamdq@users.noreply.github.com"
 PODCAST_LANGUAGE = "es-ar"
 PODCAST_CATEGORY = "News"
@@ -51,7 +52,7 @@ DOLAR_CASAS = ("oficial", "blue", "bolsa", "contadoconliqui")
 NEWS_MAX_AGE_HOURS = 30
 HTTP_TIMEOUT_SECONDS = 20
 HTTP_USER_AGENT = (
-    "Mozilla/5.0 (compatible; BuenDiaMDQ/1.0; +https://SebastianPrario.github.io/buen-dia-mdq)"
+    "Mozilla/5.0 (compatible; BuenosDiasSebastian/1.0; +https://SebastianPrario.github.io/buen-dia-mdq)"
 )
 
 # Gemini Script Generation Models (primary -> fallback)
@@ -96,17 +97,23 @@ class FeedSource:
 CATEGORY_LABELS: Dict[str, str] = {
     "locales_mdp": "Mar del Plata",
     "nacionales": "Nacionales",
+    "internacionales": "Internacionales",
     "economia": "Economía",
     "tech_ia": "Tech e IA",
-    "deportes_espectaculos": "Deportes y Espectáculos",
+    "deportes_river": "River Plate",
+    "deportes": "Deportes",
+    "espectaculos": "Espectáculos, Streaming y Cine",
 }
 
 CATEGORY_LIMITS: Dict[str, int] = {
-    "locales_mdp": 12,
-    "nacionales": 10,
-    "economia": 8,
-    "tech_ia": 7,
-    "deportes_espectaculos": 9,
+    "locales_mdp": 10,
+    "nacionales": 8,
+    "internacionales": 8,
+    "economia": 7,
+    "tech_ia": 6,
+    "deportes_river": 5,
+    "deportes": 7,
+    "espectaculos": 9,
 }
 
 RSS_FEEDS: Dict[str, List[FeedSource]] = {
@@ -155,6 +162,21 @@ RSS_FEEDS: Dict[str, List[FeedSource]] = {
             url="https://www.lanacion.com.ar/arc/outboundfeeds/rss/",
         ),
     ],
+    "internacionales": [
+        FeedSource(
+            name="Clarín Mundo",
+            url="https://www.clarin.com/rss/mundo/",
+        ),
+        FeedSource(
+            name="Infobae Mundo",
+            url="https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/",
+        ),
+        FeedSource(
+            name="La Nación El Mundo",
+            url="https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/el-mundo/",
+            fallback_url="https://news.google.com/rss/search?q=site:lanacion.com.ar/el-mundo+when:1d&hl=es-419&gl=AR&ceid=AR:es-419",
+        ),
+    ],
     "economia": [
         FeedSource(
             name="Infobae Economía",
@@ -187,7 +209,19 @@ RSS_FEEDS: Dict[str, List[FeedSource]] = {
             fallback_url="https://news.google.com/rss/search?q=site:lanacion.com.ar/tecnologia+when:1d&hl=es-419&gl=AR&ceid=AR:es-419",
         ),
     ],
-    "deportes_espectaculos": [
+    "deportes_river": [
+        FeedSource(
+            name="River Plate Noticias",
+            url="https://news.google.com/rss/search?q=%22River+Plate%22+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
+            is_google_news=True,
+        ),
+        FeedSource(
+            name="La Página Millonaria",
+            url="https://news.google.com/rss/search?q=site:lapaginamillonaria.com+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
+            is_google_news=True,
+        ),
+    ],
+    "deportes": [
         FeedSource(
             name="Infobae Deportes",
             url="https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
@@ -201,6 +235,25 @@ RSS_FEEDS: Dict[str, List[FeedSource]] = {
             name="La Nación Deportes",
             url="https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/deportes/",
             fallback_url="https://news.google.com/rss/search?q=site:lanacion.com.ar/deportes+when:1d&hl=es-419&gl=AR&ceid=AR:es-419",
+        ),
+    ],
+    "espectaculos": [
+        FeedSource(
+            name="Clarín Cine",
+            url="https://www.clarin.com/rss/espectaculos/cine/",
+        ),
+        FeedSource(
+            name="Clarín TV",
+            url="https://www.clarin.com/rss/espectaculos/tv/",
+        ),
+        FeedSource(
+            name="Streaming y Series",
+            url="https://news.google.com/rss/search?q=(Netflix+OR+Max+OR+Disney+OR+Prime+Video+OR+estrenos+cine+OR+series)+when:2d&hl=es-419&gl=AR&ceid=AR:es-419",
+            is_google_news=True,
+        ),
+        FeedSource(
+            name="Infobae Teleshow",
+            url="https://www.infobae.com/arc/outboundfeeds/rss/category/teleshow/",
         ),
         FeedSource(
             name="Clarín Espectáculos",

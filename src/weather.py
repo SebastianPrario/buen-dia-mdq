@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+from datetime import datetime
 from typing import Any, Dict, List, Optional
 
 import requests
@@ -13,6 +14,7 @@ from .config import (
     MDP_LAT,
     MDP_LON,
     OPEN_METEO_URL,
+    SPANISH_DAYS,
     TIMEZONE_NAME,
 )
 
@@ -179,6 +181,29 @@ def parse_weather_response(data: Dict[str, Any]) -> Dict[str, Any]:
                 }
             )
 
+    daily_times = daily.get("time", []) or []
+    upcoming_days: List[Dict[str, Any]] = []
+    for day_idx in range(1, min(len(daily_times), 5)):
+        d_str = str(daily_times[day_idx])
+        try:
+            d_obj = datetime.strptime(d_str[:10], "%Y-%m-%d")
+            day_label = SPANISH_DAYS[d_obj.weekday()].capitalize()
+        except Exception:
+            day_label = d_str
+        d_code = _first(daily.get("weather_code"), day_idx)
+        upcoming_days.append(
+            {
+                "date": d_str,
+                "day_name": day_label,
+                "condition": describe_wmo(d_code),
+                "icon": icon_wmo(d_code),
+                "temp_min": _first(daily.get("temperature_2m_min"), day_idx),
+                "temp_max": _first(daily.get("temperature_2m_max"), day_idx),
+                "rain_prob_max": _first(daily.get("precipitation_probability_max"), day_idx),
+                "wind_max_kmh": _first(daily.get("wind_speed_10m_max"), day_idx),
+            }
+        )
+
     return {
         "available": True,
         "city": "Mar del Plata",
@@ -209,17 +234,18 @@ def parse_weather_response(data: Dict[str, Any]) -> Dict[str, Any]:
             "temp_max": _first(daily.get("temperature_2m_max"), 1),
             "rain_prob_max": _first(daily.get("precipitation_probability_max"), 1),
         },
+        "upcoming_days": upcoming_days,
         "commute_tip": build_commute_tip(temp_min, temp_max, rain_prob, wind_gusts),
     }
 
 
 def fetch_weather() -> Dict[str, Any]:
-    """Fetch current & forecast weather for Mar del Plata from Open-Meteo."""
+    """Fetch current & 5-day forecast weather for Mar del Plata from Open-Meteo."""
     params = {
         "latitude": MDP_LAT,
         "longitude": MDP_LON,
         "timezone": TIMEZONE_NAME,
-        "forecast_days": 2,
+        "forecast_days": 5,
         "current": ",".join(
             [
                 "temperature_2m",
@@ -265,12 +291,13 @@ def fetch_weather() -> Dict[str, Any]:
         resp.raise_for_status()
         parsed = parse_weather_response(resp.json())
         logger.info(
-            "Clima MDQ obtenido: %s°C (%s), mín %s°C / máx %s°C, lluvia %s%%",
+            "Clima MDQ obtenido: %s°C (%s), mín %s°C / máx %s°C, lluvia %s%% (%d días extendido)",
             parsed.get("current_temp"),
             parsed.get("today_condition"),
             parsed.get("temp_min"),
             parsed.get("temp_max"),
             parsed.get("rain_prob_max"),
+            len(parsed.get("upcoming_days", [])),
         )
         return parsed
     except Exception as exc:
@@ -298,6 +325,7 @@ def fetch_weather() -> Dict[str, Any]:
             "sunset": "",
             "hourly": [],
             "tomorrow": {},
+            "upcoming_days": [],
             "commute_tip": "revisá el cielo antes de salir por la costa",
         }
 
@@ -305,7 +333,7 @@ def fetch_weather() -> Dict[str, Any]:
 def format_weather_for_prompt(weather: Dict[str, Any]) -> str:
     """Format weather dictionary as concise briefing text for the LLM prompt."""
     if not weather.get("available"):
-        return "Clima Mar del Plata: datos temporalmente no disponibles en Open-Meteo."
+        return "Clima Mar del Plata: datos temporalmente no disponibles."
 
     lines = [
         f"Ciudad: Mar del Plata (lat {MDP_LAT}, lon {MDP_LON})",
@@ -327,11 +355,19 @@ def format_weather_for_prompt(weather: Dict[str, Any]) -> str:
             for s in weather["hourly"]
         ]
         lines.append("Evolución del día: " + " | ".join(slots))
-    tmr = weather.get("tomorrow") or {}
-    if tmr.get("temp_max") is not None:
-        lines.append(
-            f"Anticipo mañana: {tmr.get('condition')}, mínima {tmr.get('temp_min')}°C / máxima {tmr.get('temp_max')}°C, "
-            f"lluvia {tmr.get('rain_prob_max')}%."
-        )
+    upcoming = weather.get("upcoming_days") or []
+    if upcoming:
+        up_parts = [
+            f"{d['day_name']}: {d['condition']}, mín {d['temp_min']}°C / máx {d['temp_max']}°C, lluvia {d['rain_prob_max']}%"
+            for d in upcoming
+        ]
+        lines.append("Pronóstico próximos días: " + " | ".join(up_parts))
+    else:
+        tmr = weather.get("tomorrow") or {}
+        if tmr.get("temp_max") is not None:
+            lines.append(
+                f"Anticipo mañana: {tmr.get('condition')}, mínima {tmr.get('temp_min')}°C / máxima {tmr.get('temp_max')}°C, "
+                f"lluvia {tmr.get('rain_prob_max')}%."
+            )
     lines.append(f"Consejo práctico para salir a las 8: {weather.get('commute_tip')}.")
     return "\n".join(lines)

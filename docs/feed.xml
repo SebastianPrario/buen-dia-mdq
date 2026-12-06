@@ -4,26 +4,26 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Buen Día MDQ</title>
+    <title>Buenos Días Sebastián</title>
     <link>https://SebastianPrario.github.io/buen-dia-mdq/</link>
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
-    <copyright>© 2026 Buen Día MDQ</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 09:45:21 -0300</lastBuildDate>
-    <description>Buen Día MDQ es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz, las cotizaciones del dólar en Argentina y las noticias más importantes de Mar del Plata, el país, la economía, la tecnología e IA, los deportes y los espectáculos.</description>
-    <itunes:subtitle>Tu resumen diario de Mar del Plata, clima, dólar y noticias para arrancar la mañana a las 8.</itunes:subtitle>
-    <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
-    <itunes:summary>Buen Día MDQ es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz, las cotizaciones del dólar en Argentina y las noticias más importantes de Mar del Plata, el país, la economía, la tecnología e IA, los deportes y los espectáculos.</itunes:summary>
+    <copyright>© 2026 Buenos Días Sebastián</copyright>
+    <lastBuildDate>Sun, 06 Dec 2026 10:24:49 -0300</lastBuildDate>
+    <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
+    <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
+    <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+    <itunes:summary>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
-      <itunes:name>Buen Día MDQ</itunes:name>
+      <itunes:name>Buenos Días Sebastián</itunes:name>
       <itunes:email>buendiamdq@users.noreply.github.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
     <image>
       <url>https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg</url>
-      <title>Buen Día MDQ</title>
+      <title>Buenos Días Sebastián</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/</link>
     </image>
     <itunes:category text="News">
@@ -35,10 +35,10 @@
       <guid isPermaLink="false">buen-dia-mdq-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 09:45:21 -0300</pubDate>
       <description><![CDATA[Arrancamos el domingo con pronóstico de lloviznas y ráfagas en Mar del Plata, el panorama económico con el dólar quieto, y toda la previa del deporte con Colapinto en Abu Dabi.]]></description>
-      <content:encoded><![CDATA[<p>Arrancamos el domingo con pronóstico de lloviznas y ráfagas en Mar del Plata, el panorama económico con el dólar quieto, y toda la previa del deporte con Colapinto en Abu Dabi.</p><p><strong>Clima Mar del Plata:</strong> Llovizna intensa · Mín 18.8°C / Máx 29.6°C · Lluvia 59%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta por lloviznas y ráfagas</li><li><strong>Nacionales:</strong> Campaña y política en Rosario</li><li><strong>Economía:</strong> Dólares sin sobresaltos</li><li><strong>Tech e IA:</strong> Alerta por vulnerabilidades</li><li><strong>Deportes y Espectáculos:</strong> Colapinto larga decimotercero</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buen Día MDQ — Resumen de hoy</a>.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Arrancamos el domingo con pronóstico de lloviznas y ráfagas en Mar del Plata, el panorama económico con el dólar quieto, y toda la previa del deporte con Colapinto en Abu Dabi.</p><p><strong>Clima Mar del Plata:</strong> Llovizna intensa · Mín 18.8°C / Máx 29.6°C · Lluvia 59%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta por lloviznas y ráfagas</li><li><strong>Nacionales:</strong> Campaña y política en Rosario</li><li><strong>Economía:</strong> Dólares sin sobresaltos</li><li><strong>Tech e IA:</strong> Alerta por vulnerabilidades</li><li><strong>Deportes y Espectáculos:</strong> Colapinto larga decimotercero</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
       <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-06.mp3" length="6931393" type="audio/mpeg"/>
       <itunes:title>Buen Día MDQ — Domingo 6 de diciembre: Lluvias, Colapinto y la Feliz</itunes:title>
-      <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
       <itunes:summary>Arrancamos el domingo con pronóstico de lloviznas y ráfagas en Mar del Plata, el panorama económico con el dólar quieto, y toda la previa del deporte con Colapinto en Abu Dabi.</itunes:summary>
       <itunes:duration>422</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -51,10 +51,10 @@
       <guid isPermaLink="false">buen-dia-mdq-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 15:25:33 -0300</pubDate>
       <description><![CDATA[Resumen informativo de Mar del Plata del sábado 5 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.]]></description>
-      <content:encoded><![CDATA[<p>Resumen informativo de Mar del Plata del sábado 5 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 14.9°C / Máx 29.3°C · Lluvia 0%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Trabajó casi 30 años como enfermera en Mar del Plata, denunció maltrato y cobrará una suma millonaria</li><li><strong>Nacionales:</strong> La juventud karinista tendrá su primer acto con Javier Milei y buscan ganar poder rumbo a las elecciones del 2027</li><li><strong>Economía:</strong> Cripto-colapso: bitcoin cayó 20% en las últimas 24 horas y 30% en la última semana</li><li><strong>Tech e IA:</strong> Intel comprará la israelí Classiq por USD 1.900 millones para entrar en el software de computadoras cuánticas</li><li><strong>Deportes y Espectáculos:</strong> Verstappen bromeó con Colapinto por su presencia en la despedida de Tevez: “Solo di que quieres jugar con Messi”</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buen Día MDQ — Resumen de hoy</a>.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Resumen informativo de Mar del Plata del sábado 5 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 14.9°C / Máx 29.3°C · Lluvia 0%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Trabajó casi 30 años como enfermera en Mar del Plata, denunció maltrato y cobrará una suma millonaria</li><li><strong>Nacionales:</strong> La juventud karinista tendrá su primer acto con Javier Milei y buscan ganar poder rumbo a las elecciones del 2027</li><li><strong>Economía:</strong> Cripto-colapso: bitcoin cayó 20% en las últimas 24 horas y 30% en la última semana</li><li><strong>Tech e IA:</strong> Intel comprará la israelí Classiq por USD 1.900 millones para entrar en el software de computadoras cuánticas</li><li><strong>Deportes y Espectáculos:</strong> Verstappen bromeó con Colapinto por su presencia en la despedida de Tevez: “Solo di que quieres jugar con Messi”</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
       <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-05.mp3" length="6025627" type="audio/mpeg"/>
       <itunes:title>Buen Día MDQ — Sábado 5 de diciembre de 2026</itunes:title>
-      <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
       <itunes:summary>Resumen informativo de Mar del Plata del sábado 5 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</itunes:summary>
       <itunes:duration>366</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -67,10 +67,10 @@
       <guid isPermaLink="false">buen-dia-mdq-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 22:05:55 -0300</pubDate>
       <description><![CDATA[Resumen informativo de Mar del Plata del viernes 4 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.]]></description>
-      <content:encoded><![CDATA[<p>Resumen informativo de Mar del Plata del viernes 4 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 15.9°C / Máx 22.8°C · Lluvia 0%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Kimberley, de exportación: cuatro juveniles más seguirán la formación en AFA</li><li><strong>Nacionales:</strong> Declaran la emergencia ígnea en los Parques Nacionales de la Patagonia y prohíben hacer fuego hasta abril de 2027</li><li><strong>Economía:</strong> YPF anunció que aplicará a las garrafas un “buffer de precios” similar al que ya usa en los combustibles</li><li><strong>Tech e IA:</strong> Chrome mostrará advertencia en páginas web con ciertos certificados de seguridad desde el 15 de marzo de 2027</li><li><strong>Deportes y Espectáculos:</strong> La selección argentina femenina venció 2-1 a Uruguay en el último amistoso del año rumbo al Mundial de Brasil 2027</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buen Día MDQ — Resumen de hoy</a>.</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>Resumen informativo de Mar del Plata del viernes 4 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 15.9°C / Máx 22.8°C · Lluvia 0%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Kimberley, de exportación: cuatro juveniles más seguirán la formación en AFA</li><li><strong>Nacionales:</strong> Declaran la emergencia ígnea en los Parques Nacionales de la Patagonia y prohíben hacer fuego hasta abril de 2027</li><li><strong>Economía:</strong> YPF anunció que aplicará a las garrafas un “buffer de precios” similar al que ya usa en los combustibles</li><li><strong>Tech e IA:</strong> Chrome mostrará advertencia en páginas web con ciertos certificados de seguridad desde el 15 de marzo de 2027</li><li><strong>Deportes y Espectáculos:</strong> La selección argentina femenina venció 2-1 a Uruguay en el último amistoso del año rumbo al Mundial de Brasil 2027</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
       <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-04.mp3" length="8168924" type="audio/mpeg"/>
       <itunes:title>Buen Día MDQ — Viernes 4 de diciembre de 2026</itunes:title>
-      <itunes:author>Buen Día MDQ · Sofía y Martín</itunes:author>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
       <itunes:summary>Resumen informativo de Mar del Plata del viernes 4 de diciembre de 2026: clima en La Feliz, dólar y principales noticias locales, nacionales, de economía, tecnología y deportes.</itunes:summary>
       <itunes:duration>500</itunes:duration>
       <itunes:explicit>false</itunes:explicit>

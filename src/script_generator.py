@@ -42,12 +42,24 @@ DEFAULT_STYLES = {
 }
 
 BLOCK_SPEC = [
-    (1, "Apertura, Clima en MDQ y Dólar", 300),
-    (2, "Mar del Plata al día", 380),
-    (3, "Panorama Nacional", 360),
-    (4, "Economía y Bolsillo", 300),
-    (5, "Tech e Inteligencia Artificial", 280),
-    (6, "Deportes, Espectáculos y Cierre", 280),
+    (1, "Apertura, Clima en MDQ (hoy y próximos días) y Dólar", 250),
+    (2, "Mar del Plata al día", 260),
+    (3, "Panorama Nacional", 260),
+    (4, "Panorama Internacional", 240),
+    (5, "Economía y Bolsillo", 220),
+    (6, "Tech e Inteligencia Artificial", 210),
+    (7, "Deportes y Mundo River", 280),
+    (8, "Espectáculos, Streaming y Cierre con Cita Célebre", 280),
+]
+
+FALLBACK_QUOTES = [
+    ("La disciplina tarde o temprano vencerá a la inteligencia.", "Yokoi Kenji"),
+    ("No cuentes los días, hacé que los días cuenten.", "Muhammad Ali"),
+    ("El secreto para salir adelante es empezar.", "Mark Twain"),
+    ("La mejor forma de predecir el futuro es crearlo.", "Peter Drucker"),
+    ("Caminante, no hay camino, se hace camino al andar.", "Antonio Machado"),
+    ("La suerte es lo que sucede cuando la preparación se encuentra con la oportunidad.", "Séneca"),
+    ("Todo parece imposible hasta que se hace.", "Nelson Mandela"),
 ]
 
 
@@ -113,13 +125,13 @@ def build_prompt(
         for bid, btitle, words in BLOCK_SPEC
     )
 
-    return f"""Sos el productor y guionista jefe de "Buen Día MDQ", el podcast diario de noticias para escuchar a las 8:00 AM en iPhone y CarPlay en Mar del Plata, Argentina.
+    return f"""Sos el productor y guionista jefe de "Buenos Días Sebastián", un podcast diario personalizado de noticias para escuchar a las 8:00 AM en iPhone y CarPlay en Mar del Plata, Argentina.
 
 Fecha del episodio: {date_label} (edición matutina para salir a las 8:00 AM en Mar del Plata).
 
 DATOS REALES DE HOY (usá EXCLUSIVAMENTE esta información, NO inventes noticias ni números):
 
---- CLIMA MAR DEL PLATA ---
+--- CLIMA MAR DEL PLATA (HOY Y PRÓXIMOS DÍAS) ---
 {weather_txt}
 
 --- DÓLAR ARGENTINA ---
@@ -132,36 +144,44 @@ REQUISITOS DEL GUION:
 1. Dos conductores con excelente química:
    - "Sofia": conductora cálida, ágil y periodística, marca el ritmo del programa.
    - "Martin": co-conductor relajado, ocurrente y claro, aporta contexto, mirada práctica y humor medido.
+   - Saluden con cercanía a Sebastián al arrancar ("¡Buenos días Sebastián!", "¡Arrancamos una nueva edición de Buenos Días Sebastián!") y al despedirse, sin resultar repetitivos en cada bloque.
 2. Español rioplatense 100% natural y auténtico (voseo real: vos, tenés, podés, mirá, arrancamos, che, la Feliz, la costa, el café o el mate en el auto), sin caer en exageraciones caricaturescas.
-3. Extensión objetivo: ~1900 palabras en total (entre 1700 y 2150 palabras), equivalente a 10 a 14 minutos de audio fluido.
-4. Estructura obligatoria de EXACTAMENTE 6 bloques:
+3. Extensión objetivo: ~2000 palabras en total (entre 1800 y 2250 palabras), para lograr 10 a 14 minutos de audio ágil y dinámico.
+4. Estructura obligatoria de EXACTAMENTE 8 bloques:
 {block_lines}
-5. Diálogo ágil: turnos naturales de 1 a 4 oraciones; alterná constantemente entre Sofia y Martin con preguntas breves, reacciones reales y transiciones suaves.
-6. REGLAS CRÍTICAS PARA SÍNTESIS DE VOZ (TTS):
+5. Requisitos especiales por bloque:
+   - Bloque 1 (Clima y Dólar): además del clima de hoy en Mar del Plata y el consejo para salir, incluí un pantallazo claro de cómo van a estar los próximos 3 o 4 días en la ciudad (temperaturas, si viene lluvia o mejora), y luego las cotizaciones del dólar.
+   - Bloque 4 (Panorama Internacional): resumí las 3 o 4 noticias globales más relevantes del día con contexto claro.
+   - Bloque 7 (Deportes y Mundo River): dale un lugar destacado a las novedades de River Plate (Sebastián es hincha de River, así que arranquen o cierren el bloque con el pulso millonario de hoy con buena onda) y luego repasen el resto de lo más importante del deporte.
+   - Bloque 8 (Espectáculos y Cierre): combiná novedades de nuevas series, plataformas de streaming y estrenos de películas con algo entretenido de la farándula local argentina. Para cerrar el episodio, terminá SIEMPRE con una frase famosa o cita célebre inspiradora o reflexiva (diciendo claramente quién es el autor o autora) antes del saludo final.
+6. Diálogo ágil: turnos naturales de 1 a 4 oraciones; alterná constantemente entre Sofia y Martin con preguntas breves, reacciones reales y transiciones suaves.
+7. REGLAS CRÍTICAS PARA SÍNTESIS DE VOZ (TTS):
    - El campo "text" de cada turno se lee LITERALMENTE en voz alta.
    - NUNCA pongas el nombre del hablante dentro de "text" (NO escribas "Sofía:" ni "Martín:").
    - NUNCA pongas acotaciones entre corchetes o paréntesis como [risas], (pausa), [música].
    - NUNCA pongas markdown (sin asteriscos, guiones de lista, hashtags ni URLs).
    - Escribí números, porcentajes y unidades de forma fluida para locución ("veintidós grados" o "22 grados", "por ciento", "kilómetros por hora", "dólar MEP", "dólar CCL").
    - Toda indicación de tono, emoción o ritmo va EXCLUSIVAMENTE en el campo "style" de cada turno (en inglés breve, siempre especificando acento argentino rioplatense, por ejemplo: "Warm, upbeat Argentine Rioplatense accent, smiling morning radio energy").
-7. NUNCA digas ni menciones la fuente, el diario, el portal, el medio ni la API al dar las noticias, el clima o el dólar (PROHIBIDO decir "según 0223", "contaba La Capital", "en Infobae", "Clarín", "La Nación", "Qué Digital", "El Marplatense", "Ahora Mar del Plata", "según los medios", etc.). Contá las noticias y los datos directamente, con naturalidad.
-8. No tomes postura partidaria militante: tono equilibrado, informativo, ameno y útil para arrancar el día manejando.
+8. NUNCA digas ni menciones la fuente, el diario, el portal, el medio ni la API al dar las noticias, el clima o el dólar (PROHIBIDO decir "según 0223", "contaba La Capital", "en Infobae", "Clarín", "La Nación", "Qué Digital", "El Marplatense", "Ahora Mar del Plata", "La Página Millonaria", "Teleshow", "según los medios", etc.). Contá las noticias y los datos directamente, con naturalidad.
+9. No tomes postura partidaria militante: tono equilibrado, informativo, ameno y útil para arrancar el día manejando.
 
 DEVOLVÉ ÚNICAMENTE UN OBJETO JSON VÁLIDO con esta estructura exacta:
 {{
-  "episode_title": "Buen Día MDQ — <Día y fecha corta>: <gancho breve de 5-9 palabras>",
+  "episode_title": "Buenos Días Sebastián — <Día y fecha corta>: <gancho breve de 5-9 palabras>",
   "episode_summary": "Resumen atractivo de 2 a 3 oraciones para Apple Podcasts y CarPlay con los temas clave del día.",
   "highlights": [
     {{"category": "Mar del Plata", "headline": "Titular breve", "summary": "Una oración concreta"}},
     {{"category": "Nacionales", "headline": "Titular breve", "summary": "Una oración concreta"}},
+    {{"category": "Internacionales", "headline": "Titular breve", "summary": "Una oración concreta"}},
     {{"category": "Economía", "headline": "Titular breve", "summary": "Una oración concreta"}},
     {{"category": "Tech e IA", "headline": "Titular breve", "summary": "Una oración concreta"}},
-    {{"category": "Deportes y Espectáculos", "headline": "Titular breve", "summary": "Una oración concreta"}}
+    {{"category": "River Plate y Deportes", "headline": "Titular breve", "summary": "Una oración concreta"}},
+    {{"category": "Espectáculos y Streaming", "headline": "Titular breve", "summary": "Una oración concreta"}}
   ],
   "blocks": [
     {{
       "id": 1,
-      "title": "Apertura, Clima en MDQ y Dólar",
+      "title": "Apertura, Clima en MDQ (hoy y próximos días) y Dólar",
       "turns": [
         {{
           "speaker": "Sofia",
@@ -197,7 +217,7 @@ def validate_and_normalize_script(raw_script: Dict[str, Any], dt_local: datetime
     date_label = format_spanish_date(dt_local)
     title = str(raw_script.get("episode_title") or "").strip()
     if not title:
-        title = f"Buen Día MDQ — {date_label.capitalize()}"
+        title = f"Buenos Días Sebastián — {date_label.capitalize()}"
 
     summary = str(raw_script.get("episode_summary") or "").strip()
     if not summary:
@@ -307,7 +327,7 @@ def build_fallback_script(
     """Deterministic fallback script if Gemini API is unavailable or key is unset."""
     date_label = format_spanish_date(dt_local)
 
-    # Block 1: Weather & Dollar
+    # Block 1: Weather (today + upcoming days) & Dollar
     if weather.get("available"):
         clima_line = (
             f"En Mar del Plata arrancamos con {weather.get('current_temp')} grados y "
@@ -316,6 +336,13 @@ def build_fallback_script(
             f"una máxima de {weather.get('temp_max')} grados y {weather.get('rain_prob_max')} por ciento "
             f"de probabilidad de lluvia. Consejo para salir a las ocho: {weather.get('commute_tip')}."
         )
+        upcoming = weather.get("upcoming_days") or []
+        if upcoming:
+            up_str = ", ".join(
+                f"el {d['day_name'].lower()} con {d['condition'].lower()}, mínima de {d['temp_min']} y máxima de {d['temp_max']} grados"
+                for d in upcoming[:3]
+            )
+            clima_line += f" Y mirando los próximos días: {up_str}."
     else:
         clima_line = (
             "Hoy el servicio meteorológico estuvo remolón para actualizar, "
@@ -331,42 +358,48 @@ def build_fallback_script(
     blocks: List[Dict[str, Any]] = [
         {
             "id": 1,
-            "title": "Apertura, Clima en MDQ y Dólar",
+            "title": "Apertura, Clima en MDQ (hoy y próximos días) y Dólar",
             "turns": [
                 {
                     "speaker": "Sofia",
                     "style": DEFAULT_STYLES["Sofia"],
                     "text": (
-                        f"¡Buen día Mar del Plata! Arrancamos una nueva edición de Buen Día MDQ "
-                        f"este {date_label}. Ya sea que estés preparando el mate o saliendo en el auto a las ocho, "
+                        f"¡Buenos días Sebastián! Arrancamos una nueva edición de Buenos Días Sebastián "
+                        f"este {date_label} desde Mar del Plata. Ya sea con el mate o saliendo en el auto a las ocho, "
                         "te acompañamos con todo lo que necesitás saber hoy."
                     ),
                 },
                 {
                     "speaker": "Martin",
                     "style": DEFAULT_STYLES["Martin"],
-                    "text": f"¡Buen día Sofi y buen día a toda La Feliz! Vamos directo al clima: {clima_line}",
+                    "text": f"¡Buenos días Sofi y buen día Sebastián! Vamos directo al clima en La Feliz: {clima_line}",
                 },
                 {
                     "speaker": "Sofia",
                     "style": DEFAULT_STYLES["Sofia"],
-                    "text": f"Perfecto para saber cómo salir vestido. ¿Y cómo arrancan los dólares hoy, Martín? {dolar_line}",
+                    "text": f"Perfecto para planificar la semana. ¿Y cómo arrancan los dólares hoy, Martín? {dolar_line}",
                 },
             ],
         }
     ]
 
     cat_order = [
-        (2, "locales_mdp", "Mar del Plata al día"),
-        (3, "nacionales", "Panorama Nacional"),
-        (4, "economia", "Economía y Bolsillo"),
-        (5, "tech_ia", "Tech e Inteligencia Artificial"),
-        (6, "deportes_espectaculos", "Deportes, Espectáculos y Cierre"),
+        (2, ["locales_mdp"], "Mar del Plata al día"),
+        (3, ["nacionales"], "Panorama Nacional"),
+        (4, ["internacionales"], "Panorama Internacional"),
+        (5, ["economia"], "Economía y Bolsillo"),
+        (6, ["tech_ia"], "Tech e Inteligencia Artificial"),
+        (7, ["deportes_river", "deportes"], "Deportes y Mundo River"),
+        (8, ["espectaculos"], "Espectáculos, Streaming y Cierre con Cita Célebre"),
     ]
 
     highlights: List[Dict[str, str]] = []
-    for bid, cat_key, block_title in cat_order:
-        items = news.get(cat_key, [])[:4]
+    for bid, cat_keys, block_title in cat_order:
+        items: List[Dict[str, Any]] = []
+        for ck in cat_keys:
+            take = 2 if len(cat_keys) > 1 else 3
+            items.extend(news.get(ck, [])[:take])
+
         turns: List[Dict[str, str]] = []
         if not items:
             turns.append(
@@ -391,27 +424,26 @@ def build_fallback_script(
                     {
                         "speaker": speaker,
                         "style": DEFAULT_STYLES[speaker],
-                        "text": sanitize_spoken_text(
-                            f"{item['title']}.{summary_text}"
-                        ),
+                        "text": sanitize_spoken_text(f"{item['title']}.{summary_text}"),
                     }
                 )
             highlights.append(
                 {
-                    "category": CATEGORY_LABELS.get(cat_key, block_title),
+                    "category": CATEGORY_LABELS.get(cat_keys[0], block_title),
                     "headline": items[0]["title"],
                     "summary": items[0].get("summary") or items[0]["title"],
                 }
             )
 
-        if bid == 6:
+        if bid == 8:
+            quote_text, quote_author = FALLBACK_QUOTES[dt_local.timetuple().tm_yday % len(FALLBACK_QUOTES)]
             turns.append(
                 {
                     "speaker": "Sofia",
                     "style": DEFAULT_STYLES["Sofia"],
                     "text": (
-                        "Y así llegamos al final de Buen Día MDQ. Te deseamos un excelente día "
-                        "en Mar del Plata y nos volvemos a encontrar mañana bien temprano."
+                        f"Antes de despedirnos, te dejamos la frase del día de {quote_author}: "
+                        f"{quote_text}"
                     ),
                 }
             )
@@ -419,17 +451,17 @@ def build_fallback_script(
                 {
                     "speaker": "Martin",
                     "style": DEFAULT_STYLES["Martin"],
-                    "text": "¡Que tengas una gran jornada! Manejá tranquilo y hasta mañana.",
+                    "text": "¡Que tengas una gran jornada, Sebastián! Manejá tranquilo por Mar del Plata y nos encontramos mañana.",
                 }
             )
 
         blocks.append({"id": bid, "title": block_title, "turns": turns})
 
     script = {
-        "episode_title": f"Buen Día MDQ — {date_label.capitalize()}",
+        "episode_title": f"Buenos Días Sebastián — {date_label.capitalize()}",
         "episode_summary": (
-            f"Resumen informativo de Mar del Plata del {date_label}: clima en La Feliz, "
-            "dólar y principales noticias locales, nacionales, de economía, tecnología y deportes."
+            f"Resumen informativo de Mar del Plata del {date_label}: clima extendido, dólar, "
+            "noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos."
         ),
         "highlights": highlights,
         "blocks": blocks,
@@ -446,7 +478,7 @@ def generate_script(
     news: Dict[str, List[Dict[str, Any]]],
     api_key: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """Generate the 6-block Rioplatense script trying gemini-3.5-flash-lite then gemini-3.8-flash."""
+    """Generate the 8-block Rioplatense script trying gemini-3.5-flash-lite then gemini-3.8-flash."""
     api_key = (api_key or os.environ.get("GEMINI_API_KEY") or "").strip()
     if not api_key:
         logger.warning("GEMINI_API_KEY no configurada; usando guion de respaldo local.")
@@ -468,7 +500,7 @@ def generate_script(
                 len(normalized["blocks"]),
                 wc,
             )
-            if wc >= 1100 and len(normalized["blocks"]) >= 6:
+            if wc >= 1200 and len(normalized["blocks"]) >= 8:
                 return normalized
             logger.warning(
                 "Guion de %s quedó corto (%d palabras, %d bloques); probando siguiente modelo.",

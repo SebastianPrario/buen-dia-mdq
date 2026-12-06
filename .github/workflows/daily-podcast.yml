@@ -1,4 +1,4 @@
-name: Daily Podcast — Buen Día MDQ
+name: Daily Podcast — Buenos Días Sebastián
 
 on:
   schedule:
@@ -95,6 +95,6 @@ jobs:
             exit 0
           fi
           DATE_AR=$(TZ="America/Argentina/Buenos_Aires" date +%Y-%m-%d)
-          git commit -m "🎙️ Buen Día MDQ — Edición ${DATE_AR}"
+          git commit -m "🎙️ Buenos Días Sebastián — Edición ${DATE_AR}"
           git pull --rebase -X theirs origin main
           git push origin main

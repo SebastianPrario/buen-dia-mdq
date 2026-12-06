@@ -87,6 +87,8 @@ class TestWeatherAndDollar(unittest.TestCase):
         self.assertEqual(parsed["wind_dir"], "Sudeste")
         self.assertEqual(parsed["sunrise"], "05:27")
         self.assertEqual(len(parsed["hourly"]), 4)
+        self.assertEqual(len(parsed["upcoming_days"]), 1)
+        self.assertEqual(parsed["upcoming_days"][0]["day_name"], "Sábado")
         self.assertIn("rompevientos", parsed["commute_tip"])
 
     def test_parse_dollar_response(self) -> None:
@@ -336,12 +338,17 @@ class TestPublisherAndRetention(unittest.TestCase):
             tree = ET.parse(feed_path)
             channel = tree.getroot().find("channel")
             assert channel is not None
-            self.assertEqual(channel.findtext("title"), "Buen Día MDQ")
+            self.assertEqual(channel.findtext("title"), "Buenos Días Sebastián")
             items = channel.findall("item")
             self.assertEqual(len(items), 10)
             self.assertIn("https://SebastianPrario.github.io/buen-dia-mdq/episodes/", items[0].find("enclosure").attrib["url"])
-            self.assertIn("Buen Día MDQ", index_path.read_text(encoding="utf-8"))
+            self.assertIn("Buenos Días Sebastián", index_path.read_text(encoding="utf-8"))
             self.assertIn("Hola MDQ", summary_path.read_text(encoding="utf-8"))
+
+            fallback = build_fallback_script(now_local, {"available": False}, {"available": False}, {})
+            self.assertEqual(len(fallback["blocks"]), 8)
+            closing_text = " ".join(t["text"] for t in fallback["blocks"][-1]["turns"])
+            self.assertIn("frase del día", closing_text)
 
 
 if __name__ == "__main__":

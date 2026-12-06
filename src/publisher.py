@@ -139,7 +139,7 @@ def _episode_show_notes_html(ep: Dict[str, Any]) -> str:
     summary_url = f"{SITE_BASE_URL}/resumen-hoy.html"
     parts.append(
         f'<p>Leé el resumen completo con links a las fuentes en '
-        f'<a href="{summary_url}">Buen Día MDQ — Resumen de hoy</a>.</p>'
+        f'<a href="{summary_url}">{html.escape(PODCAST_TITLE)} — Resumen de hoy</a>.</p>'
     )
     return "".join(parts)
 
@@ -460,14 +460,14 @@ def generate_index_html(
         </section>
         """
     else:
-        latest_card = """
+        latest_card = f"""
         <section class="card">
           <span class="badge">Listo para estrenar</span>
-          <h2 style="margin:0.65rem 0 0.45rem;color:var(--navy);">Próximo episodio: mañana a las 06:45 AM (ARG)</h2>
+          <h2 style="margin:0.65rem 0 0.45rem;color:var(--navy);">Próximo episodio: mañana a las 06:17 AM (ARG)</h2>
           <p style="margin:0;color:var(--muted);">
-            El sistema automático de <strong>Buen Día MDQ</strong> ya está configurado.
+            El sistema automático de <strong>{html.escape(PODCAST_TITLE)}</strong> ya está configurado.
             Apenas cargues <code>GEMINI_API_KEY</code> en GitHub Secrets y ejecutes el workflow
-            <em>Daily Podcast</em> (o esperes las 06:45 AM), aparecerá acá el primer episodio listo para escuchar en iPhone y CarPlay.
+            <em>Daily Podcast</em> (o esperes la corrida matutina), aparecerá acá el primer episodio listo para escuchar en iPhone y CarPlay.
           </p>
         </section>
         """
@@ -546,7 +546,7 @@ def generate_index_html(
 <body>
   <header class="hero">
     <div class="container hero-grid">
-      <img class="cover" src="./cover.jpg" alt="Portada de Buen Día MDQ con el Lobo Marino de Mar del Plata al amanecer" />
+      <img class="cover" src="./cover.jpg" alt="Portada de {html.escape(PODCAST_TITLE)} con el Lobo Marino de Mar del Plata al amanecer" />
       <div>
         <span class="eyebrow">Mar del Plata · Todos los días antes de las 8:00 AM</span>
         <h1>{html.escape(PODCAST_TITLE)}</h1>
@@ -661,6 +661,21 @@ def generate_summary_html(
             )
             hourly_html = f'<div class="grid-4" style="margin-top:1rem;">{slots}</div>'
 
+        upcoming_html = ""
+        if weather.get("upcoming_days"):
+            up_cards = "".join(
+                f"""<div class="stat-box">
+                  <div class="stat-label">{html.escape(str(d.get('day_name', '')))}</div>
+                  <div class="stat-value">{html.escape(str(d.get('icon', '')))} {d.get('temp_min')}° / {d.get('temp_max')}°C</div>
+                  <div class="meta">{html.escape(str(d.get('condition', '')))} · Lluvia {d.get('rain_prob_max')}%</div>
+                </div>"""
+                for d in weather["upcoming_days"]
+            )
+            upcoming_html = (
+                '<h3 style="margin:1.1rem 0 0.6rem;font-size:0.95rem;color:var(--teal);">Próximos días en Mar del Plata</h3>'
+                f'<div class="grid-4">{up_cards}</div>'
+            )
+
         weather_section = f"""
         <section class="card">
           <h2 class="section-title">{html.escape(str(weather.get('today_icon', '🌤️')))} Clima en Mar del Plata</h2>
@@ -687,6 +702,7 @@ def generate_summary_html(
             </div>
           </div>
           {hourly_html}
+          {upcoming_html}
           <p style="margin:1rem 0 0;color:var(--navy);"><strong>Tip para salir a las 8:</strong> {html.escape(str(weather.get('commute_tip', '')))}.</p>
         </section>
         """
