@@ -1,5 +1,434 @@
 [
   {
+    "date": "2026-12-07",
+    "date_label": "lunes 7 de diciembre de 2026",
+    "guid": "buen-dia-mdq-2026-12-07",
+    "pub_date_iso": "2026-12-07T07:39:52.236124-03:00",
+    "pub_date_rfc2822": "Mon, 07 Dec 2026 07:39:52 -0300",
+    "title": "Buenos Días Sebastián — Lunes 7 de diciembre de 2026",
+    "summary": "Resumen informativo de Mar del Plata del lunes 7 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.",
+    "highlights": [
+      {
+        "category": "Mar del Plata",
+        "headline": "Central evitó el Superclásico: el equipo de Di María eliminó a Boca y jugará la final con River",
+        "summary": "Central evitó el Superclásico: el equipo de Di María eliminó a Boca y jugará la final con River"
+      },
+      {
+        "category": "Nacionales",
+        "headline": "Senado: el acuerdo comercial con los Estados Unidos suma siete firmas y LLA busca tres restantes para dictaminar",
+        "summary": "Una radical quiso apurarlo días atrás y su propio bloque pidió estirar unos días la definición. Opositores creen que fue actuado para no exponer al oficialismo. El interés de la Casa Rosada y la participación de legisladores en un evento de AmCham, tras la reunión de la comisión de Relaciones Exteriores. Cuarto..."
+      },
+      {
+        "category": "Internacionales",
+        "headline": "El piloto que lanzó panfletos sobre Cuba fue reportado como desaparecido mientras volaba en su avioneta sobre Florida",
+        "summary": "Steven Mylrea era buscado en el Parque Nacional de los Everglades después de que la aeronave que pilotaba cayera en una zona de difícil acceso del sur de Florida. El pasado viernes sobrevoló La Habana en un ultraligero anfibio acompañado por su perro para reclamar elecciones libres y transmitió el recorrido en vivo..."
+      },
+      {
+        "category": "Economía",
+        "headline": "De \"democratizar las finanzas\" a convertirse en un banco: una década de crecimiento de Mercado Pago y la tensión con las entidades",
+        "summary": "La disputa empezó con el negocio de las tarjetas y siguió con los QR y las denuncias cruzadas con MODO. Con la licencia del Banco Central, la fintech se prepara para competir por los sueldos y las jubilaciones."
+      },
+      {
+        "category": "Tech e IA",
+        "headline": "La nueva app Salud de Apple no funcionará en los iPhone anteriores al 15 Pro",
+        "summary": "El rediseño con IA llegaría con iOS 27.3 antes de fin de año y suma resúmenes diarios, una medición de la edad del cuerpo y pruebas de movimiento"
+      },
+      {
+        "category": "River Plate",
+        "headline": "Con un Ángel Correa intratable, River goleó a Independiente y está en la final del Clausura",
+        "summary": "Con un Ángel Correa intratable, River goleó a Independiente y está en la final del Clausura"
+      },
+      {
+        "category": "Espectáculos, Streaming y Cine",
+        "headline": "Road House 2 ya tiene fecha de estreno en Prime Video",
+        "summary": "Road House 2 ya tiene fecha de estreno en Prime Video"
+      }
+    ],
+    "blocks": [
+      {
+        "id": 1,
+        "title": "Apertura, Clima en MDQ (hoy y próximos días) y Dólar",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "¡Buenos días Sebastián! Arrancamos una nueva edición de Buenos Días Sebastián este lunes 7 de diciembre de 2026 desde Mar del Plata. Ya sea con el mate o saliendo en el auto a las ocho, te acompañamos con todo lo que necesitás saber hoy."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¡Buenos días Sofi y buen día Sebastián! Vamos directo al clima en La Feliz: En Mar del Plata arrancamos con 16.2 grados y cielo despejado. Para hoy se espera una mínima de 13.2 grados, una máxima de 19.0 grados y 6 por ciento de probabilidad de lluvia. Consejo para salir a las ocho: ojo con las ráfagas fuertes en la costa, ideal una campera rompevientos. Y mirando los próximos días: el martes con llovizna intensa, mínima de 13.1 y máxima de 24.1 grados, el miércoles con tormenta eléctrica, mínima de 16.4 y máxima de 23.8 grados, el jueves con llovizna débil, mínima de 15.6 y máxima de 20.9 grados."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Perfecto para planificar la semana. ¿Y cómo arrancan los dólares hoy, Martín? En el tablero cambiario arrancamos con Dólar Oficial a $1.645 para la venta, Dólar Blue a $1.660 para la venta, Dólar MEP (Bolsa) a $1.659,40 para la venta, Dólar CCL a $1.749,10 para la venta."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Mar del Plata al día",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Central evitó el Superclásico: el equipo de Di María eliminó a Boca y jugará la final con River."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Mujeres para la historia: el seleccionado de rugby ascendió en el Seven de la República."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Liga Femenina de Básquet: se cerró la fase regular con Quilmes clasificado. En una semana, las “Cerveceras” disputarán el cuadrangular de semifinales. Peñarol esperará por el segundo torneo de la temporada. La entrada Liga Femenina de Básquet: se cerró la fase regular con Quilmes clasificado aparece primero en Noticias de Mar del Plata ."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Panorama Nacional",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Senado: el acuerdo comercial con los Estados Unidos suma siete firmas y LLA busca tres restantes para dictaminar. Una radical quiso apurarlo días atrás y su propio bloque pidió estirar unos días la definición. Opositores creen que fue actuado para no exponer al oficialismo. El interés de la Casa Rosada y la participación de legisladores en un evento de AmCham, tras la reunión de la comisión de Relaciones Exteriores. Cuarto..."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Jornada ventosa y altas temperaturas en el AMBA: cómo sigue el tiempo en el país. El Servicio Meteorológico Nacional indicó que siete provincias están bajo alerta por tormentas y lluvias"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Límite del 401 del IRS en 2027: cuánto podrán aportar los trabajadores de 60 a 63 años en Estados Unidos. El IRS actualizó los límites de ahorro para la jubilación. Los trabajadores próximos a la edad de retiro podrán beneficiarse de una disposición especial."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Panorama Internacional",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "El piloto que lanzó panfletos sobre Cuba fue reportado como desaparecido mientras volaba en su avioneta sobre Florida. Steven Mylrea era buscado en el Parque Nacional de los Everglades después de que la aeronave que pilotaba cayera en una zona de difícil acceso del sur de Florida. El pasado viernes sobrevoló La Habana en un ultraligero anfibio acompañado por su perro para reclamar elecciones libres y transmitió el recorrido en vivo..."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Museo de Arte Chichu: cómo es el museo oculto bajo una colina en Japón. El edificio fue inaugurado en 2004 y utiliza geometría, hormigón visto e iluminación exterior para organizar el recorrido de los visitantes"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Israel: el opositor Gadi Eisenkot anunció que tiene los votos para formar gobierno y desplazar a Netanyahu. El exjefe militar comunicó al presidente Isaac Herzog que presentará el 38º gobierno ante el Parlamento para su aprobación, tras cerrar acuerdos con varias fuerzas políticas"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Economía y Bolsillo",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "De \"democratizar las finanzas\" a convertirse en un banco: una década de crecimiento de Mercado Pago y la tensión con las entidades. La disputa empezó con el negocio de las tarjetas y siguió con los QR y las denuncias cruzadas con MODO. Con la licencia del Banco Central, la fintech se prepara para competir por los sueldos y las jubilaciones."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Semana de tasas clave: última licitación de pesos, cambios en fondos para crédito hipotecario y el dato de inflación de CABA. De miércoles a viernes el Tesoro afrontará vencimientos de deuda pública por $15 billones y colocará fondos de la Anses. También habrá datos de la industria, y hay buenas señales de precios en lo que va de diciembre"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "De Canals al mundo: una plataforma argentina es la líder global en el comercio on line de productos lácteos. eDairy se desarrolló para el comercio entre compañías de diversos productos lácteos. Contempla la transacción y sus pagos. Los principales intercambios y mercados. Y su ampliación a EE.UU. y la India."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Tech e Inteligencia Artificial",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "La nueva app Salud de Apple no funcionará en los iPhone anteriores al 15 Pro. El rediseño con IA llegaría con iOS 27.3 antes de fin de año y suma resúmenes diarios, una medición de la edad del cuerpo y pruebas de movimiento"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Carlos Benítez, especialista en ciberseguridad cuántica: “Dicen que están sentados sobre una bomba, queremos ver de qué se trata para decidir cómo actuar”. Los anuncios de Anthropic sobre IA y cifrado alimentaron el pánico y las especulaciones de esta semana. La seguridad de los usuarios depende de las protecciones que implementan bancos, billeteras y otros servicios. Clarín entrevistó al especialista de la UTN y docente en Económicas para entender qué discute..."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Cargar el celular en modo avión: cuánto acelera el proceso y qué factores hay que tener en cuenta. El uso de esta configuración permite reducir el tiempo de carga al minimizar el consumo energético en segundo plano; qué dicen los expertos"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Deportes y Mundo River",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Con un Ángel Correa intratable, River goleó a Independiente y está en la final del Clausura."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Rosario Central será el rival de River en la final del Torneo Clausura 2026: cuándo, posible horario y estadio."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Se definieron las llaves de las Finales del Interclubes PRO AAT. Este lunes comienza la acción en el Circulo de la Fuerza Aérea, en Vicente López, sobre canchas rápidas"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Ángel Di María, picante tras eliminar a Boca: el dardo a ESPN, el fastidio porque todos hablaban de una final superclásica y una frase tremenda sobre Ángel Correa. Fideo abrió el camino de la victoria por 2-0 de Rosario Central en el Gigante de Arroyito y apuntó contra quienes daban por descontado un Superclásico en la definición del Clausura. \"Es feo que ninguneen a Central, a Independiente\", disparó el campeón del mundo."
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Espectáculos, Streaming y Cierre con Cita Célebre",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Road House 2 ya tiene fecha de estreno en Prime Video."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Nicolás Cabré celebró su primer aniversario de casado con Rocío Pardo: \"Te agradezco cada segundo de este año\". El actor recurrió a sus historias de Instagram para agradecer a su esposa la felicidad de estos primeros 365 días juntos como marido y mujer. Sus románticas palabras"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Rating del sábado: cómo fue el duelo entre Juana Viale y Andy Kusnetzoff, tras el anuncio del regreso de Mirtha Legrand. A días de la confirmación de la vuelta de la diva, su nieta volvió a ponerse al frente de \"La noche de Mirtha\". Lo más visto del día midió 6,6 puntos."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Antes de despedirnos, te dejamos la frase del día de Séneca: La suerte es lo que sucede cuando la preparación se encuentra con la oportunidad."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¡Que tengas una gran jornada, Sebastián! Manejá tranquilo por Mar del Plata y nos encontramos mañana."
+          }
+        ]
+      }
+    ],
+    "word_count": 1190,
+    "script_model": "fallback-template",
+    "weather": {
+      "available": true,
+      "city": "Mar del Plata",
+      "current_temp": 16.2,
+      "apparent_temp": 14.3,
+      "humidity": 68,
+      "wind_kmh": 13.7,
+      "wind_dir": "Sur",
+      "current_condition": "Cielo despejado",
+      "current_icon": "☀️",
+      "today_date": "2026-12-07",
+      "today_condition": "Parcialmente nublado",
+      "today_icon": "⛅",
+      "temp_min": 13.2,
+      "temp_max": 19.0,
+      "rain_prob_max": 6,
+      "rain_mm": 0.0,
+      "wind_max_kmh": 22.2,
+      "wind_gusts_kmh": 46.4,
+      "uv_max": 9.2,
+      "sunrise": "05:20",
+      "sunset": "20:03",
+      "hourly": [
+        {
+          "hour": "08:00",
+          "label": "Mañana (8:00)",
+          "temp": 16.8,
+          "rain_prob": 0,
+          "condition": "Cielo despejado",
+          "icon": "☀️",
+          "wind_kmh": 14.4
+        },
+        {
+          "hour": "13:00",
+          "label": "Mediodía (13:00)",
+          "temp": 18.4,
+          "rain_prob": 0,
+          "condition": "Parcialmente nublado",
+          "icon": "⛅",
+          "wind_kmh": 13.3
+        },
+        {
+          "hour": "18:00",
+          "label": "Tarde (18:00)",
+          "temp": 15.6,
+          "rain_prob": 0,
+          "condition": "Cielo despejado",
+          "icon": "☀️",
+          "wind_kmh": 12.6
+        },
+        {
+          "hour": "21:00",
+          "label": "Noche (21:00)",
+          "temp": 13.7,
+          "rain_prob": 0,
+          "condition": "Parcialmente nublado",
+          "icon": "⛅",
+          "wind_kmh": 11.9
+        }
+      ],
+      "tomorrow": {
+        "condition": "Llovizna intensa",
+        "icon": "🌧️",
+        "temp_min": 13.1,
+        "temp_max": 24.1,
+        "rain_prob_max": 14
+      },
+      "upcoming_days": [
+        {
+          "date": "2026-12-08",
+          "day_name": "Martes",
+          "condition": "Llovizna intensa",
+          "icon": "🌧️",
+          "temp_min": 13.1,
+          "temp_max": 24.1,
+          "rain_prob_max": 14,
+          "wind_max_kmh": 21.3
+        },
+        {
+          "date": "2026-12-09",
+          "day_name": "Miércoles",
+          "condition": "Tormenta eléctrica",
+          "icon": "⛈️",
+          "temp_min": 16.4,
+          "temp_max": 23.8,
+          "rain_prob_max": 84,
+          "wind_max_kmh": 18.5
+        },
+        {
+          "date": "2026-12-10",
+          "day_name": "Jueves",
+          "condition": "Llovizna débil",
+          "icon": "🌦️",
+          "temp_min": 15.6,
+          "temp_max": 20.9,
+          "rain_prob_max": 82,
+          "wind_max_kmh": 17.9
+        },
+        {
+          "date": "2026-12-11",
+          "day_name": "Viernes",
+          "condition": "Tormenta con granizo leve",
+          "icon": "⛈️",
+          "temp_min": 14.4,
+          "temp_max": 24.7,
+          "rain_prob_max": 61,
+          "wind_max_kmh": 17.3
+        }
+      ],
+      "commute_tip": "ojo con las ráfagas fuertes en la costa, ideal una campera rompevientos"
+    },
+    "dollar": {
+      "available": true,
+      "quotes": [
+        {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1595,
+          "venta": 1645,
+          "compra_fmt": "$1.595",
+          "venta_fmt": "$1.645",
+          "fecha_actualizacion": "2026-12-04T18:00:00.000Z"
+        },
+        {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1640,
+          "venta": 1660,
+          "compra_fmt": "$1.640",
+          "venta_fmt": "$1.660",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        },
+        {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1641.9,
+          "venta": 1659.4,
+          "compra_fmt": "$1.641,90",
+          "venta_fmt": "$1.659,40",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        },
+        {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1746.8,
+          "venta": 1749.1,
+          "compra_fmt": "$1.746,80",
+          "venta_fmt": "$1.749,10",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        }
+      ],
+      "by_casa": {
+        "oficial": {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1595,
+          "venta": 1645,
+          "compra_fmt": "$1.595",
+          "venta_fmt": "$1.645",
+          "fecha_actualizacion": "2026-12-04T18:00:00.000Z"
+        },
+        "blue": {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1640,
+          "venta": 1660,
+          "compra_fmt": "$1.640",
+          "venta_fmt": "$1.660",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        },
+        "bolsa": {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1641.9,
+          "venta": 1659.4,
+          "compra_fmt": "$1.641,90",
+          "venta_fmt": "$1.659,40",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        },
+        "contadoconliqui": {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1746.8,
+          "venta": 1749.1,
+          "compra_fmt": "$1.746,80",
+          "venta_fmt": "$1.749,10",
+          "fecha_actualizacion": "2026-12-04T21:00:00.000Z"
+        }
+      },
+      "brecha_blue_pct": 0.9,
+      "brecha_mep_pct": 0.9
+    },
+    "mp3_filename": "buen-dia-mdq-2026-12-07.mp3",
+    "duration_seconds": 386,
+    "size_bytes": 6318463,
+    "tts_engine": "gemini-3.8-flash-tts"
+  },
+  {
     "date": "2026-12-06",
     "date_label": "domingo 6 de diciembre de 2026",
     "guid": "buen-dia-mdq-2026-12-06",
