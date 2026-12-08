@@ -1,5 +1,434 @@
 [
   {
+    "date": "2026-12-08",
+    "date_label": "martes 8 de diciembre de 2026",
+    "guid": "buen-dia-mdq-2026-12-08",
+    "pub_date_iso": "2026-12-08T08:43:03.803547-03:00",
+    "pub_date_rfc2822": "Tue, 08 Dec 2026 08:43:03 -0300",
+    "title": "Buenos Días Sebastián — Martes 8 de diciembre de 2026",
+    "summary": "Resumen informativo de Mar del Plata del martes 8 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.",
+    "highlights": [
+      {
+        "category": "Mar del Plata",
+        "headline": "¿Da para playa?: el pronóstico en Mar del Plata para este martes",
+        "summary": "¿Da para playa?: el pronóstico en Mar del Plata para este martes"
+      },
+      {
+        "category": "Nacionales",
+        "headline": "Javier Milei atribuyó la recesión a la guerra en Medio Oriente y reconoció que estimó que el conflicto terminaría antes",
+        "summary": "El Presidente dijo que la guerra redujo el crecimiento y demoró la baja de la inflación. Además, volvió a cargar contra el periodismo y dio su previsión sobre 2027: \"Nos preparamos para escenarios super adversos\""
+      },
+      {
+        "category": "Internacionales",
+        "headline": "Brutal ataque en el subte de Nueva York: un chico de 17 años será juzgado como adulto por matar a golpes a un chef",
+        "summary": "Liang Jie Cai falleció a raíz de un traumatismo craneoencefálico grave sufrido durante un ataque en una estación de Brooklyn el 25 de noviembre. El violento altercado se originó dentro de una formación y quedó registrado en videos que circularon en redes sociales."
+      },
+      {
+        "category": "Economía",
+        "headline": "El Gobierno y la oposición venezolana aprobaron que el Banco Central disponga del oro retenido en Inglaterra",
+        "summary": "La medida, acordada en una reunión con un funcionario británico de visita en Caracas, busca destinar parte de las reservas a las víctimas del terremoto de junio"
+      },
+      {
+        "category": "Tech e IA",
+        "headline": "Jeff Bezos suma otro negocio a su imperio con el Liverpool de Mac Allister",
+        "summary": "Los nuevos inversores conservan la posibilidad de ampliar su participación en el club durante los próximos 12 meses"
+      },
+      {
+        "category": "River Plate",
+        "headline": "River y Rosario Central jugarán la final del Torneo Clausura 2026: fecha, horario y sede",
+        "summary": "River y Rosario Central jugarán la final del Torneo Clausura 2026: fecha, horario y sede"
+      },
+      {
+        "category": "Espectáculos, Streaming y Cine",
+        "headline": "Eugenio Derbez cambia la comedia por el drama en 'El Juicio', su nueva apuesta para Prime Video",
+        "summary": "Eugenio Derbez cambia la comedia por el drama en 'El Juicio', su nueva apuesta para Prime Video"
+      }
+    ],
+    "blocks": [
+      {
+        "id": 1,
+        "title": "Apertura, Clima en MDQ (hoy y próximos días) y Dólar",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "¡Buenos días Sebastián! Arrancamos una nueva edición de Buenos Días Sebastián este martes 8 de diciembre de 2026 desde Mar del Plata. Ya sea con el mate o saliendo en el auto a las ocho, te acompañamos con todo lo que necesitás saber hoy."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¡Buenos días Sofi y buen día Sebastián! Vamos directo al clima en La Feliz: En Mar del Plata arrancamos con 15.3 grados y nublado. Para hoy se espera una mínima de 13.5 grados, una máxima de 21.9 grados y 37 por ciento de probabilidad de lluvia. Consejo para salir a las ocho: conviene tener paraguas a mano por si cae algún chaparrón; ojo con las ráfagas fuertes en la costa, ideal una campera rompevientos. Y mirando los próximos días: el miércoles con tormenta eléctrica, mínima de 16.3 y máxima de 20.2 grados, el jueves con lluvia débil, mínima de 14.9 y máxima de 20.9 grados, el viernes con llovizna débil, mínima de 14.4 y máxima de 19.3 grados."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Perfecto para planificar la semana. ¿Y cómo arrancan los dólares hoy, Martín? En el tablero cambiario arrancamos con Dólar Oficial a $1.645 para la venta, Dólar Blue a $1.660 para la venta, Dólar MEP (Bolsa) a $1.662,90 para la venta, Dólar CCL a $1.749,10 para la venta."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Mar del Plata al día",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "¿Da para playa?: el pronóstico en Mar del Plata para este martes."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "La final entre Rosario Central y Ríver tiene estadio, día y horarios confirmados."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Estudiantes y un plan de lucha por la EMAD: “47 navidades y seguimos sin edificio propio”. La comunidad educativa sigue buscando visibilizar el presente de la institución para agilizar las gestiones en busca de un edificio propio para su funcionamiento. La entrada Estudiantes y un plan de lucha por la EMAD: “47 navidades y seguimos sin edificio propio” aparece primero en Noticias de Mar del Plata ."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Panorama Nacional",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Javier Milei atribuyó la recesión a la guerra en Medio Oriente y reconoció que estimó que el conflicto terminaría antes. El Presidente dijo que la guerra redujo el crecimiento y demoró la baja de la inflación. Además, volvió a cargar contra el periodismo y dio su previsión sobre 2027: \"Nos preparamos para escenarios super adversos\""
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Accidente en Balcarce: el acoplado de un camión se desprendió, chocó contra una combi y dejó 15 heridos. Ocurrió anoche en la ruta 226, a la altura del kilómetro 106, en cercanías de la Estancia La Morocha. Trabajaron en el lugar Bomberos Voluntarios, personal del SAME, ambulancias privadas y personal de la empresa Corresur. El tránsito debió ser cortado totalmente por el operativo, aunque esta mañana ya fue liberado"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Dólar CCL hoy: a cuánto cotiza este martes 08 de diciembre. Mirá la cotización para la compra y venta del dólar CCL hoy. Cotizaciones, evolución, previsiones e información para el cambio de monedas."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Panorama Internacional",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Brutal ataque en el subte de Nueva York: un chico de 17 años será juzgado como adulto por matar a golpes a un chef. Liang Jie Cai falleció a raíz de un traumatismo craneoencefálico grave sufrido durante un ataque en una estación de Brooklyn el 25 de noviembre. El violento altercado se originó dentro de una formación y quedó registrado en videos que circularon en redes sociales."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Las autoridades australianas detuvieron a un espía chino que trabajaba para el régimen de Beijing. La Policía Federal sostuvo que el sospechoso recopiló datos sobre activistas hongkoneses, referentes religiosos y funcionarios en Sidney, tras una investigación iniciada al menos en agosto del año pasado por sus agentes"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Rescataron a un zorro que llevaba más de un día atrapado en el fondo de una balsa de agua. El animal no podía salir por sus propios medios debido a la profundidad y las paredes de la instalación; bomberos emplearon un bote inflable para sacarlo y liberarlo a salvo"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Economía y Bolsillo",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "El Gobierno y la oposición venezolana aprobaron que el Banco Central disponga del oro retenido en Inglaterra. La medida, acordada en una reunión con un funcionario británico de visita en Caracas, busca destinar parte de las reservas a las víctimas del terremoto de junio"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Milei admitió que evaluó mal la duración de la guerra en Medio Oriente y su impacto en la economía: por qué le carga la responsabilidad de la recesión. En una entrevista con CNN, el Presidente dijo que se equivocó al estimar la duración de la guerra. Cuál es el impacto concreto en la economía local del conflicto de Estados Unidos e Israel con Irán desde febrero."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Contrabando de chips de Nvidia a China: las redes buscan abastecerse en Europa ante el bloqueo al mercado en el sureste asiático. Las organizaciones clandestinas modificaron sus operaciones para eludir las sanciones estadounidenses, traficando semiconductores a través de países occidentales. Cómo funciona el circuito y qué trabajo extra requiere a los compradores"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Tech e Inteligencia Artificial",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Jeff Bezos suma otro negocio a su imperio con el Liverpool de Mac Allister. Los nuevos inversores conservan la posibilidad de ampliar su participación en el club durante los próximos 12 meses"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Se cayó la fusión entre SpaceX y Tesla: \"Fin a las negociaciones\". Ambas compañías, fundadas por Elon Musk, presentaron un documento ante la Comisión de Bolsa y Valores de Estados Unidos anunciando que no alcanzaron un acuerdo. Tras la noticia, se derrumbaron las acciones de Tesla."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Juegos gratis de la semana en Epic Games Store: cómo descargar los 3 títulos. La tienda digital renovó su catálogo con opciones sin costo para los usuarios; el proceso de obtención requiere pasos sencillos dentro de la plataforma"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Deportes y Mundo River",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "River y Rosario Central jugarán la final del Torneo Clausura 2026: fecha, horario y sede."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Opinión: lo único que quiero es ver a River campeón del Clausura."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "El extremo desafío que afrontó Wayne Rooney en un reality show en la selva: lo encerraron en una jaula debajo del agua con serpientes. El ex futbolista se consagró campeón del evento televisivo, gracias a la votación del público, y tras superar una de las pruebas más difíciles del certamen"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¿Billetera mata historia?: el duelo entre los clubes de Inglaterra y España que domina la Champions League. Los cruces entre Barcelona ante Manchester City y Arsenal frente a Real Madrid pondrán a prueba la rivalidad entre las dos naciones más representadas de Europa. Mientras los británicos dominan en inversión millonaria y contratos de televisación, los clubes ibéricos conservan la delantera en cantidad de títulos..."
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Espectáculos, Streaming y Cierre con Cita Célebre",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Eugenio Derbez cambia la comedia por el drama en 'El Juicio', su nueva apuesta para Prime Video."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Los emotivos saludos de Fran y Valentín Yankelevich a su abuelo Gustavo por su cumpleaños 77: “Mi lugar seguro”. El empresario celebró un nuevo aniversario con un agradecimiento público, donde sus nietos expresaron todo su cariño"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Ante 25 mil personas, Migue Granados celebró el final de su ciclo en Olga al ritmo de Nicki Nicole, Luck Ra y La K'onga. La despedida de \"Soñé que volaba\" convocó a diez propuestas musicales en un festival gratuito en el Planetario y superó los 160 mil espectadores en simultáneo por YouTube. En diálogo con Clarín, el conductor explicó por qué decidió cerrar esta etapa en pleno éxito."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Antes de despedirnos, te dejamos la frase del día de Nelson Mandela: Todo parece imposible hasta que se hace."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¡Que tengas una gran jornada, Sebastián! Manejá tranquilo por Mar del Plata y nos encontramos mañana."
+          }
+        ]
+      }
+    ],
+    "word_count": 1196,
+    "script_model": "fallback-template",
+    "weather": {
+      "available": true,
+      "city": "Mar del Plata",
+      "current_temp": 15.3,
+      "apparent_temp": 13.2,
+      "humidity": 75,
+      "wind_kmh": 15.6,
+      "wind_dir": "Noreste",
+      "current_condition": "Nublado",
+      "current_icon": "☁️",
+      "today_date": "2026-12-08",
+      "today_condition": "Llovizna débil",
+      "today_icon": "🌦️",
+      "temp_min": 13.5,
+      "temp_max": 21.9,
+      "rain_prob_max": 37,
+      "rain_mm": 0.3,
+      "wind_max_kmh": 22.1,
+      "wind_gusts_kmh": 49.3,
+      "uv_max": 7.95,
+      "sunrise": "05:20",
+      "sunset": "20:03",
+      "hourly": [
+        {
+          "hour": "08:00",
+          "label": "Mañana (8:00)",
+          "temp": 15.0,
+          "rain_prob": 37,
+          "condition": "Nublado",
+          "icon": "☁️",
+          "wind_kmh": 15.7
+        },
+        {
+          "hour": "13:00",
+          "label": "Mediodía (13:00)",
+          "temp": 21.3,
+          "rain_prob": 21,
+          "condition": "Mayormente despejado",
+          "icon": "🌤️",
+          "wind_kmh": 16.7
+        },
+        {
+          "hour": "18:00",
+          "label": "Tarde (18:00)",
+          "temp": 20.0,
+          "rain_prob": 2,
+          "condition": "Mayormente despejado",
+          "icon": "🌤️",
+          "wind_kmh": 20.2
+        },
+        {
+          "hour": "21:00",
+          "label": "Noche (21:00)",
+          "temp": 18.6,
+          "rain_prob": 2,
+          "condition": "Nublado",
+          "icon": "☁️",
+          "wind_kmh": 22.1
+        }
+      ],
+      "tomorrow": {
+        "condition": "Tormenta eléctrica",
+        "icon": "⛈️",
+        "temp_min": 16.3,
+        "temp_max": 20.2,
+        "rain_prob_max": 91
+      },
+      "upcoming_days": [
+        {
+          "date": "2026-12-09",
+          "day_name": "Miércoles",
+          "condition": "Tormenta eléctrica",
+          "icon": "⛈️",
+          "temp_min": 16.3,
+          "temp_max": 20.2,
+          "rain_prob_max": 91,
+          "wind_max_kmh": 19.6
+        },
+        {
+          "date": "2026-12-10",
+          "day_name": "Jueves",
+          "condition": "Lluvia débil",
+          "icon": "🌧️",
+          "temp_min": 14.9,
+          "temp_max": 20.9,
+          "rain_prob_max": 86,
+          "wind_max_kmh": 23.3
+        },
+        {
+          "date": "2026-12-11",
+          "day_name": "Viernes",
+          "condition": "Llovizna débil",
+          "icon": "🌦️",
+          "temp_min": 14.4,
+          "temp_max": 19.3,
+          "rain_prob_max": 46,
+          "wind_max_kmh": 15.3
+        },
+        {
+          "date": "2026-12-12",
+          "day_name": "Sábado",
+          "condition": "Llovizna débil",
+          "icon": "🌦️",
+          "temp_min": 16.8,
+          "temp_max": 22.5,
+          "rain_prob_max": 62,
+          "wind_max_kmh": 20.5
+        }
+      ],
+      "commute_tip": "conviene tener paraguas a mano por si cae algún chaparrón; ojo con las ráfagas fuertes en la costa, ideal una campera rompevientos"
+    },
+    "dollar": {
+      "available": true,
+      "quotes": [
+        {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1595,
+          "venta": 1645,
+          "compra_fmt": "$1.595",
+          "venta_fmt": "$1.645",
+          "fecha_actualizacion": "2026-12-04T18:55:00.000Z"
+        },
+        {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1640,
+          "venta": 1660,
+          "compra_fmt": "$1.640",
+          "venta_fmt": "$1.660",
+          "fecha_actualizacion": "2026-12-08T00:57:00.000Z"
+        },
+        {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1612.5,
+          "venta": 1662.9,
+          "compra_fmt": "$1.612,50",
+          "venta_fmt": "$1.662,90",
+          "fecha_actualizacion": "2026-12-08T00:57:00.000Z"
+        },
+        {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1746.8,
+          "venta": 1749.1,
+          "compra_fmt": "$1.746,80",
+          "venta_fmt": "$1.749,10",
+          "fecha_actualizacion": "2026-12-08T00:57:00.000Z"
+        }
+      ],
+      "by_casa": {
+        "oficial": {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1595,
+          "venta": 1645,
+          "compra_fmt": "$1.595",
+          "venta_fmt": "$1.645",
+          "fecha_actualizacion": "2026-12-04T18:55:00.000Z"
+        },
+        "blue": {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1640,
+          "venta": 1660,
+          "compra_fmt": "$1.640",
+          "venta_fmt": "$1.660",
+          "fecha_actualizacion": "2026-12-08T00:57:00.000Z"
+        },
+        "bolsa": {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1612.5,
+          "venta": 1662.9,
+          "compra_fmt": "$1.612,50",
+          "venta_fmt": "$1.662,90",
+          "fecha_actualizacion": "2026-12-08T00:57:00.000Z"
+        },
+        "contadoconliqui": {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1746.8,
+          "venta": 1749.1,
+          "compra_fmt": "$1.746,80",
+          "venta_fmt": "$1.749,10",
+          "fecha_actualizacion": "2026-12-08T00:57:00.000Z"
+        }
+      },
+      "brecha_blue_pct": 0.9,
+      "brecha_mep_pct": 1.1
+    },
+    "mp3_filename": "buen-dia-mdq-2026-12-08.mp3",
+    "duration_seconds": 395,
+    "size_bytes": 6457227,
+    "tts_engine": "gemini-3.8-flash-tts"
+  },
+  {
     "date": "2026-12-07",
     "date_label": "lunes 7 de diciembre de 2026",
     "guid": "buen-dia-mdq-2026-12-07",

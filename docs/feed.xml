@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 07:39:52 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:43:03 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos Días Sebastián — Martes 8 de diciembre de 2026</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 08:43:03 -0300</pubDate>
+      <description><![CDATA[Resumen informativo de Mar del Plata del martes 8 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.]]></description>
+      <content:encoded><![CDATA[<p>Resumen informativo de Mar del Plata del martes 8 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.</p><p><strong>Clima Mar del Plata:</strong> Llovizna débil · Mín 13.5°C / Máx 21.9°C · Lluvia 37%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.662,90 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> ¿Da para playa?: el pronóstico en Mar del Plata para este martes</li><li><strong>Nacionales:</strong> Javier Milei atribuyó la recesión a la guerra en Medio Oriente y reconoció que estimó que el conflicto terminaría antes</li><li><strong>Internacionales:</strong> Brutal ataque en el subte de Nueva York: un chico de 17 años será juzgado como adulto por matar a golpes a un chef</li><li><strong>Economía:</strong> El Gobierno y la oposición venezolana aprobaron que el Banco Central disponga del oro retenido en Inglaterra</li><li><strong>Tech e IA:</strong> Jeff Bezos suma otro negocio a su imperio con el Liverpool de Mac Allister</li><li><strong>River Plate:</strong> River y Rosario Central jugarán la final del Torneo Clausura 2026: fecha, horario y sede</li><li><strong>Espectáculos, Streaming y Cine:</strong> Eugenio Derbez cambia la comedia por el drama en &#x27;El Juicio&#x27;, su nueva apuesta para Prime Video</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-08.mp3" length="6457227" type="audio/mpeg"/>
+      <itunes:title>Buenos Días Sebastián — Martes 8 de diciembre de 2026</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Resumen informativo de Mar del Plata del martes 8 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.</itunes:summary>
+      <itunes:duration>395</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Lunes 7 de diciembre de 2026</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
