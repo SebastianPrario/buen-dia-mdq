@@ -1,5 +1,434 @@
 [
   {
+    "date": "2026-12-09",
+    "date_label": "miércoles 9 de diciembre de 2026",
+    "guid": "buen-dia-mdq-2026-12-09",
+    "pub_date_iso": "2026-12-09T15:31:24.477177-03:00",
+    "pub_date_rfc2822": "Wed, 09 Dec 2026 15:31:24 -0300",
+    "title": "Buenos Días Sebastián — Miércoles 9 de diciembre de 2026",
+    "summary": "Resumen informativo de Mar del Plata del miércoles 9 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.",
+    "highlights": [
+      {
+        "category": "Mar del Plata",
+        "headline": "\"Pagó $500 mil y quedó libre\": familiares de Jésica y Agustín reclamaron justicia en Tribunales",
+        "summary": "\"Pagó $500 mil y quedó libre\": familiares de Jésica y Agustín reclamaron justicia en Tribunales"
+      },
+      {
+        "category": "Nacionales",
+        "headline": "Las universidades consideraron insuficiente la oferta presupuestaria del Gobierno y reclamaron cumplir la Ley de Financiamiento",
+        "summary": "El presidente del Consejo Interuniversitario Nacional, Franco Bartolacci, habló con Infobae en Vivo y remarcó que harán una contrapropuesta que cumpla con los parámetros de la normativa. \"Hay que tener precisiones respecto del monto que se asigna, cómo se distribuye y a qué se afecta\", señaló"
+      },
+      {
+        "category": "Internacionales",
+        "headline": "¿Cómo avanza la formación de gobierno en España? Feijóo busca técnicos y Vox recurre el voto exterior y ordena silencio",
+        "summary": "Feijóo y Sánchez iniciarán el lunes el proceso de traspaso de mando. El líder del PP planea estructurar un gabinete reducido y de perfil técnico. Y Santiago Abascal ordenó mantener bajo reserva las tratativas mientras define si integrará la coalición o dará respaldo externo."
+      },
+      {
+        "category": "Economía",
+        "headline": "Suben las acciones locales y el riesgo país gira hacia la baja mientras el mercado espera a la Fed",
+        "summary": "Las acciones del Merval avanzan pasadas las 11, pero el riesgo país trepa por encima de los 900 puntos y Wall Street anticipa una apertura en baja"
+      },
+      {
+        "category": "Tech e IA",
+        "headline": "Centros de datos de IA de Elon Musk, Amazon y Microsoft enfrentan demandas en EE.UU. por ruido extremo",
+        "summary": "Vecinos de Misisipi, Virginia y Wisconsin reclaman compensaciones y obras de mitigación tras denunciar vibraciones, insomnio, polvo y otros efectos"
+      },
+      {
+        "category": "River Plate",
+        "headline": "Liga Profesional: Yael Falcón Pérez dirigirá la final entre Rosario Central y River",
+        "summary": "Liga Profesional: Yael Falcón Pérez dirigirá la final entre Rosario Central y River"
+      },
+      {
+        "category": "Espectáculos, Streaming y Cine",
+        "headline": "5 series mucho mejores que Trinity para ver en Netflix",
+        "summary": "5 series mucho mejores que Trinity para ver en Netflix"
+      }
+    ],
+    "blocks": [
+      {
+        "id": 1,
+        "title": "Apertura, Clima en MDQ (hoy y próximos días) y Dólar",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "¡Buenos días Sebastián! Arrancamos una nueva edición de Buenos Días Sebastián este miércoles 9 de diciembre de 2026 desde Mar del Plata. Ya sea con el mate o saliendo en el auto a las ocho, te acompañamos con todo lo que necesitás saber hoy."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¡Buenos días Sofi y buen día Sebastián! Vamos directo al clima en La Feliz: En Mar del Plata arrancamos con 21.3 grados y llovizna débil. Para hoy se espera una mínima de 16.0 grados, una máxima de 23.3 grados y 85 por ciento de probabilidad de lluvia. Consejo para salir a las ocho: llevá paraguas o piloto porque hay altas chances de lluvia; ojo con las ráfagas fuertes en la costa, ideal una campera rompevientos. Y mirando los próximos días: el jueves con chaparrones fuertes, mínima de 15.9 y máxima de 20.2 grados, el viernes con llovizna débil, mínima de 15.6 y máxima de 19.0 grados, el sábado con nublado, mínima de 16.3 y máxima de 21.0 grados."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Perfecto para planificar la semana. ¿Y cómo arrancan los dólares hoy, Martín? En el tablero cambiario arrancamos con Dólar Oficial a $1.650 para la venta, Dólar Blue a $1.670 para la venta, Dólar MEP (Bolsa) a $1.658,50 para la venta, Dólar CCL a $1.752,80 para la venta."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Mar del Plata al día",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "\"Pagó $500 mil y quedó libre\": familiares de Jésica y Agustín reclamaron justicia en Tribunales."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Se sortearon las carpas de Punta Mogotes: conocé la lista de 50 ganadores."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Otra vez sin respuestas, el oficialismo hizo avanzar en comisión el Presupuesto 2027. Se emitió el despacho para que tanto el presupuesto municipal como el de OSSE se traten en sesión. El gobierno ni siquiera contestó las preguntas por escrito. La entrada Otra vez sin respuestas, el oficialismo hizo avanzar en comisión el Presupuesto 2027 aparece primero en Noticias de Mar del Plata ."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Panorama Nacional",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Las universidades consideraron insuficiente la oferta presupuestaria del Gobierno y reclamaron cumplir la Ley de Financiamiento. El presidente del Consejo Interuniversitario Nacional, Franco Bartolacci, habló con Infobae en Vivo y remarcó que harán una contrapropuesta que cumpla con los parámetros de la normativa. \"Hay que tener precisiones respecto del monto que se asigna, cómo se distribuye y a qué se afecta\", señaló"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Qué revelaron los resultados preliminares de la autopsia a Romina Lescano Díaz, la turista hallada muerta en El Calafate. La turista de 38 años fue encontrada sin vida tras ocho días de búsqueda. Hallaron su celular entre la ropa y ordenarán pericias para analizar la actividad registrada días después de su desaparición"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Cuál es el pueblo de Córdoba con arquitectura europea, paisajes serranos y tradición cervecera nominado a los Best Tourism Villages 2026. Ubicado en el Valle de Calamuchita, este destino combina construcciones de estilo alpino, senderos naturales y una gastronomía de raíces centroeuropeas. Es uno de los ocho pueblos que representan a la Argentina en el certamen de ONU Turismo."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Panorama Internacional",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "¿Cómo avanza la formación de gobierno en España? Feijóo busca técnicos y Vox recurre el voto exterior y ordena silencio. Feijóo y Sánchez iniciarán el lunes el proceso de traspaso de mando. El líder del PP planea estructurar un gabinete reducido y de perfil técnico. Y Santiago Abascal ordenó mantener bajo reserva las tratativas mientras define si integrará la coalición o dará respaldo externo."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Un ataque ucraniano con drones y misiles dejó ocho muertos y 77 heridos en Taganrog. Las autoridades de Rostov declararon el estado de emergencia tras el bombardeo, que dañó viviendas, una escuela secundaria, talleres y almacenes en la ciudad rusa de 250.000 habitantes situada junto al mar Negro"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Trágica muerte de un empresario argentino en el temporal de Paraguay: se le cayó un vidrio encima. Raúl Alfonso Constantino Tutera, de 62 años, era el presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios; ya son 11 las víctimas fatales"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Economía y Bolsillo",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Suben las acciones locales y el riesgo país gira hacia la baja mientras el mercado espera a la Fed. Las acciones del Merval avanzan pasadas las 11, pero el riesgo país trepa por encima de los 900 puntos y Wall Street anticipa una apertura en baja"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Repunta el riesgo país y las acciones argentinas saltan hasta 4 por ciento a la espera de una definición de la FED sobre las tasas. Tras los feriados, el Merval avanza 2,5 por ciento. El dólar permanece en $ 1.645 en el Banco Nación."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Melconian cuestionó cómo se mide la pobreza en la Argentina: “Es un indicador definitivamente insuficiente”. El economista señaló que alguien puede tener déficits en educación, salud, hábitat e infraestructura y quedar por encima de la línea de pobreza por una diferencia mínima"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Tech e Inteligencia Artificial",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Centros de datos de IA de Elon Musk, Amazon y Microsoft enfrentan demandas en EE.UU. por ruido extremo. Vecinos de Misisipi, Virginia y Wisconsin reclaman compensaciones y obras de mitigación tras denunciar vibraciones, insomnio, polvo y otros efectos"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Qué es y qué hace Vercel, la empresa de un argentino que encontró un negocio multimillonario detrás del boom de la IA. Guillermo Rauch nació en Lanús, aprendió a programar a los 10 años y se instaló en Silicon Valley antes de cumplir los 20. Entre las empresas que utilizan sus tecnologías figuran gigantes como Anthropic, Meta y OpenAI. La compañía alcanzó una valuación de US$ 9.300 millones y podría salir a Bolsa en 2027."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Por qué decenas de personas revisaron la basura en Miami en busca de un bitcoin. Un estudio de arte congregó a varias personas para hacer una obra de arte, que consistía en revisar la basura y encontrar un bitcoin escondido"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Deportes y Mundo River",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Liga Profesional: Yael Falcón Pérez dirigirá la final entre Rosario Central y River."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Lleva siete meses sin jugar y su futuro es una incógnita: el complicado presente de Enzo Díaz, ex River, en...."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Malik Beasley, exjugador de la NBA, cambiará su declaración en una causa por manipulación de apuestas. El antiguo escolta comparecerá este miércoles ante un tribunal federal neoyorquino, donde la Fiscalía expondrá los cargos vinculados con presuntas alteraciones estadísticas durante encuentros disputados por Milwaukee en 2024"
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "El 10 de Banfield jugó una liga regional para ganar 300 mil pesos por partido y será multado: aseguró que lo hizo porque el club le debe plata. Lautaro Gómez participó de una competencia sin autorización de la institución tras finalizar el Torneo Clausura. El futbolista reconoció su error y será multado. La crisis económica del Taladro y los antecedentes de la Copa Potrero."
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Espectáculos, Streaming y Cierre con Cita Célebre",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "5 series mucho mejores que Trinity para ver en Netflix."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "Nora Colosimo publicó un video de sus clases de danza y encendió los rumores de su inclusión en Bailando con las Estrellas. La mamá de Wanda Nara compartió imágenes de su entrenamiento con el coreógrafo Gustavo Moro y disparó las versiones sobre su posible incorporación al certamen que prepara Telefe"
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Luis Miguel en Vélez 2027: cuánto cuestan las entradas y cómo comprarlas. El cantante mexicano dará dos shows en Buenos Aires el 4 y 5 de diciembre. La preventa ya está disponible para clientes de Banco Macro y los tickets van desde los $115.000 hasta los $805.000."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, lively Argentine Rioplatense female morning radio host, natural conversational pace, clear friendly articulation",
+            "text": "Antes de despedirnos, te dejamos la frase del día de Yokoi Kenji: La disciplina tarde o temprano vencerá a la inteligencia."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, charismatic Argentine Rioplatense male co-host, conversational morning banter, clear warm voice",
+            "text": "¡Que tengas una gran jornada, Sebastián! Manejá tranquilo por Mar del Plata y nos encontramos mañana."
+          }
+        ]
+      }
+    ],
+    "word_count": 1197,
+    "script_model": "fallback-template",
+    "weather": {
+      "available": true,
+      "city": "Mar del Plata",
+      "current_temp": 21.3,
+      "apparent_temp": 20.3,
+      "humidity": 76,
+      "wind_kmh": 26.4,
+      "wind_dir": "Noreste",
+      "current_condition": "Llovizna débil",
+      "current_icon": "🌦️",
+      "today_date": "2026-12-09",
+      "today_condition": "Llovizna intensa",
+      "today_icon": "🌧️",
+      "temp_min": 16.0,
+      "temp_max": 23.3,
+      "rain_prob_max": 85,
+      "rain_mm": 1.8,
+      "wind_max_kmh": 26.1,
+      "wind_gusts_kmh": 58.0,
+      "uv_max": 8.95,
+      "sunrise": "05:20",
+      "sunset": "20:04",
+      "hourly": [
+        {
+          "hour": "08:00",
+          "label": "Mañana (8:00)",
+          "temp": 19.5,
+          "rain_prob": 0,
+          "condition": "Parcialmente nublado",
+          "icon": "⛅",
+          "wind_kmh": 12.1
+        },
+        {
+          "hour": "13:00",
+          "label": "Mediodía (13:00)",
+          "temp": 22.8,
+          "rain_prob": 25,
+          "condition": "Parcialmente nublado",
+          "icon": "⛅",
+          "wind_kmh": 22.1
+        },
+        {
+          "hour": "18:00",
+          "label": "Tarde (18:00)",
+          "temp": 19.4,
+          "rain_prob": 76,
+          "condition": "Llovizna débil",
+          "icon": "🌦️",
+          "wind_kmh": 21.1
+        },
+        {
+          "hour": "21:00",
+          "label": "Noche (21:00)",
+          "temp": 18.7,
+          "rain_prob": 78,
+          "condition": "Nublado",
+          "icon": "☁️",
+          "wind_kmh": 18.8
+        }
+      ],
+      "tomorrow": {
+        "condition": "Chaparrones fuertes",
+        "icon": "⛈️",
+        "temp_min": 15.9,
+        "temp_max": 20.2,
+        "rain_prob_max": 100
+      },
+      "upcoming_days": [
+        {
+          "date": "2026-12-10",
+          "day_name": "Jueves",
+          "condition": "Chaparrones fuertes",
+          "icon": "⛈️",
+          "temp_min": 15.9,
+          "temp_max": 20.2,
+          "rain_prob_max": 100,
+          "wind_max_kmh": 27.7
+        },
+        {
+          "date": "2026-12-11",
+          "day_name": "Viernes",
+          "condition": "Llovizna débil",
+          "icon": "🌦️",
+          "temp_min": 15.6,
+          "temp_max": 19.0,
+          "rain_prob_max": 16,
+          "wind_max_kmh": 16.3
+        },
+        {
+          "date": "2026-12-12",
+          "day_name": "Sábado",
+          "condition": "Nublado",
+          "icon": "☁️",
+          "temp_min": 16.3,
+          "temp_max": 21.0,
+          "rain_prob_max": 35,
+          "wind_max_kmh": 25.6
+        },
+        {
+          "date": "2026-12-13",
+          "day_name": "Domingo",
+          "condition": "Tormenta eléctrica",
+          "icon": "⛈️",
+          "temp_min": 17.8,
+          "temp_max": 24.7,
+          "rain_prob_max": 86,
+          "wind_max_kmh": 21.2
+        }
+      ],
+      "commute_tip": "llevá paraguas o piloto porque hay altas chances de lluvia; ojo con las ráfagas fuertes en la costa, ideal una campera rompevientos"
+    },
+    "dollar": {
+      "available": true,
+      "quotes": [
+        {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1600,
+          "venta": 1650,
+          "compra_fmt": "$1.600",
+          "venta_fmt": "$1.650",
+          "fecha_actualizacion": "2026-12-09T15:05:00.000Z"
+        },
+        {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1650,
+          "venta": 1670,
+          "compra_fmt": "$1.650",
+          "venta_fmt": "$1.670",
+          "fecha_actualizacion": "2026-12-09T18:03:00.000Z"
+        },
+        {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1657.3,
+          "venta": 1658.5,
+          "compra_fmt": "$1.657,30",
+          "venta_fmt": "$1.658,50",
+          "fecha_actualizacion": "2026-12-09T18:03:00.000Z"
+        },
+        {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1751.9,
+          "venta": 1752.8,
+          "compra_fmt": "$1.751,90",
+          "venta_fmt": "$1.752,80",
+          "fecha_actualizacion": "2026-12-09T18:03:00.000Z"
+        }
+      ],
+      "by_casa": {
+        "oficial": {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1600,
+          "venta": 1650,
+          "compra_fmt": "$1.600",
+          "venta_fmt": "$1.650",
+          "fecha_actualizacion": "2026-12-09T15:05:00.000Z"
+        },
+        "blue": {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1650,
+          "venta": 1670,
+          "compra_fmt": "$1.650",
+          "venta_fmt": "$1.670",
+          "fecha_actualizacion": "2026-12-09T18:03:00.000Z"
+        },
+        "bolsa": {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1657.3,
+          "venta": 1658.5,
+          "compra_fmt": "$1.657,30",
+          "venta_fmt": "$1.658,50",
+          "fecha_actualizacion": "2026-12-09T18:03:00.000Z"
+        },
+        "contadoconliqui": {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1751.9,
+          "venta": 1752.8,
+          "compra_fmt": "$1.751,90",
+          "venta_fmt": "$1.752,80",
+          "fecha_actualizacion": "2026-12-09T18:03:00.000Z"
+        }
+      },
+      "brecha_blue_pct": 1.2,
+      "brecha_mep_pct": 0.5
+    },
+    "mp3_filename": "buen-dia-mdq-2026-12-09.mp3",
+    "duration_seconds": 413,
+    "size_bytes": 6740192,
+    "tts_engine": "gemini-3.8-flash-tts"
+  },
+  {
     "date": "2026-12-08",
     "date_label": "martes 8 de diciembre de 2026",
     "guid": "buen-dia-mdq-2026-12-08",
