@@ -6,6 +6,7 @@ import json
 import logging
 import os
 import re
+import time
 from datetime import datetime
 from typing import Any, Dict, List, Optional
 
@@ -321,7 +322,12 @@ SCRIPT_RESPONSE_SCHEMA: Dict[str, Any] = {
 }
 
 
-def call_gemini_script(model: str, prompt: str, api_key: str) -> Dict[str, Any]:
+def call_gemini_script(
+    model: str,
+    prompt: str,
+    api_key: str,
+    max_retries: int = 2,
+) -> Dict[str, Any]:
     url = GEMINI_GENERATE_ENDPOINT.format(model=model)
     payload = {
         "contents": [
@@ -338,17 +344,46 @@ def call_gemini_script(model: str, prompt: str, api_key: str) -> Dict[str, Any]:
             "responseSchema": SCRIPT_RESPONSE_SCHEMA,
         },
     }
-    resp = requests.post(
-        url,
-        headers={
-            "x-goog-api-key": api_key,
-            "Content-Type": "application/json",
-        },
-        json=payload,
-        timeout=120,
-    )
-    resp.raise_for_status()
-    body = resp.json()
+    headers = {
+        "x-goog-api-key": api_key,
+        "Content-Type": "application/json",
+    }
+
+    body: Optional[Dict[str, Any]] = None
+    last_err: Optional[Exception] = None
+    for attempt in range(max_retries + 1):
+        try:
+            resp = requests.post(url, headers=headers, json=payload, timeout=120)
+            if resp.status_code in (429, 500, 502, 503, 504):
+                last_err = RuntimeError(f"HTTP {resp.status_code} en {model}: {resp.text[:200]}")
+                if attempt < max_retries:
+                    wait_sec = 5 * (attempt + 1)
+                    logger.warning(
+                        "%s devolvió HTTP %d; reintentando en %ds (%d/%d)...",
+                        model,
+                        resp.status_code,
+                        wait_sec,
+                        attempt + 1,
+                        max_retries,
+                    )
+                    time.sleep(wait_sec)
+                    continue
+                raise last_err
+            resp.raise_for_status()
+            body = resp.json()
+            break
+        except Exception as exc:
+            last_err = exc
+            err_s = str(exc)
+            if attempt < max_retries and not any(code in err_s for code in ("400", "401", "403")):
+                wait_sec = 5 * (attempt + 1)
+                logger.warning("Error temporal en %s (%s); reintentando en %ds...", model, exc, wait_sec)
+                time.sleep(wait_sec)
+                continue
+            raise
+
+    if body is None:
+        raise RuntimeError(f"Sin respuesta de {model}: {last_err}")
 
     candidates = body.get("candidates") or []
     if not candidates:
