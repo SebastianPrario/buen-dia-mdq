@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 16:59:17 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:31:28 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos Días Sebastián — Jueves 10 de diciembre de 2026: Alerta naranja, dólares firmes y la final</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 03:31:28 -0300</pubDate>
+      <description><![CDATA[Arrancamos el jueves con alerta naranja por lluvias y ráfagas fuertes en Mar del Plata, el repaso de los dólares oficiales y financieros, y toda la previa de River antes de la gran final.]]></description>
+      <content:encoded><![CDATA[<p>Arrancamos el jueves con alerta naranja por lluvias y ráfagas fuertes en Mar del Plata, el repaso de los dólares oficiales y financieros, y toda la previa de River antes de la gran final.</p><p><strong>Clima Mar del Plata:</strong> Chaparrones débiles · Mín 14.2°C / Máx 19.1°C · Lluvia 100%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.650 · Dólar Blue: $1.675 · Dólar MEP (Bolsa): $1.674,40 · Dólar CCL: $1.755,20.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta naranja por lluvias</li><li><strong>Nacionales:</strong> Pensiones y pruebas Aprender</li><li><strong>Internacionales:</strong> Terremoto político en Alemania</li><li><strong>Economía:</strong> Nueva Carta Orgánica del Banco Central</li><li><strong>Tech e IA:</strong> Éxito argentino en Silicon Valley</li><li><strong>River Plate y Deportes:</strong> Todo listo para la final</li><li><strong>Espectáculos y Streaming:</strong> Bad Bunny es el ícono del año</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-10.mp3" length="6675072" type="audio/mpeg"/>
+      <itunes:title>Buenos Días Sebastián — Jueves 10 de diciembre de 2026: Alerta naranja, dólares firmes y la final</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Arrancamos el jueves con alerta naranja por lluvias y ráfagas fuertes en Mar del Plata, el repaso de los dólares oficiales y financieros, y toda la previa de River antes de la gran final.</itunes:summary>
+      <itunes:duration>409</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Miércoles 9 de diciembre: Lluvias en la feliz y clima financiero</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
