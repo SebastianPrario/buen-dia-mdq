@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 03:31:28 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:51:22 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos Días Sebastián — Viernes 11 de diciembre: Clima fresco, dólar estable y la previa de River</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 00:51:22 -0300</pubDate>
+      <description><![CDATA[Arrancamos el viernes con el pronóstico para Mar del Plata, la cotización de los dólares, el panorama nacional con el homenaje a Alfonsín, la asunción de Eisenkot en Israel, inversiones tecnológicas y toda la previa de la gran final de River.]]></description>
+      <content:encoded><![CDATA[<p>Arrancamos el viernes con el pronóstico para Mar del Plata, la cotización de los dólares, el panorama nacional con el homenaje a Alfonsín, la asunción de Eisenkot en Israel, inversiones tecnológicas y toda la previa de la gran final de River.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 14.2°C / Máx 18.5°C · Lluvia 25%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.655 · Dólar Blue: $1.670 · Dólar MEP (Bolsa): $1.659,10 · Dólar CCL: $1.756,30.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Clima fresco y ventoso</li><li><strong>Nacionales:</strong> Homenaje y armado político</li><li><strong>Internacionales:</strong> Nuevo gobierno en Israel</li><li><strong>Economía:</strong> Inversión histórica en IA</li><li><strong>Tech e IA:</strong> Avanza la inteligencia artificial</li><li><strong>River Plate y Deportes:</strong> Todo listo para la final</li><li><strong>Espectáculos y Streaming:</strong> Lali y sus revelaciones</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-11.mp3" length="7190834" type="audio/mpeg"/>
+      <itunes:title>Buenos Días Sebastián — Viernes 11 de diciembre: Clima fresco, dólar estable y la previa de River</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Arrancamos el viernes con el pronóstico para Mar del Plata, la cotización de los dólares, el panorama nacional con el homenaje a Alfonsín, la asunción de Eisenkot en Israel, inversiones tecnológicas y toda la previa de la gran final de River.</itunes:summary>
+      <itunes:duration>441</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Jueves 10 de diciembre de 2026: Alerta naranja, dólares firmes y la final</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
