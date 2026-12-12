@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 03:31:28 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:43:15 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos D&amp;iacute;as Sebasti&amp;aacute;n — S&amp;aacute;bado 12 de diciembre: Clima fresco, dólar estable y el pulso del día</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 00:43:15 -0300</pubDate>
+      <description><![CDATA[Arrancamos la mañana de sábado repasando el clima en Mar del Plata con 18 grados y probabilidad de chaparrones, las cotizaciones del dólar, el operativo de verano en la costa, los movimientos políticos nacionales y toda la previa de la gran final de River.]]></description>
+      <content:encoded><![CDATA[<p>Arrancamos la mañana de sábado repasando el clima en Mar del Plata con 18 grados y probabilidad de chaparrones, las cotizaciones del dólar, el operativo de verano en la costa, los movimientos políticos nacionales y toda la previa de la gran final de River.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 16.8°C / Máx 21.6°C · Lluvia 41%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.655 · Dólar Blue: $1.680 · Dólar MEP (Bolsa): $1.665,40 · Dólar CCL: $1.761,20.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Clima y operativo de verano</li><li><strong>Nacionales:</strong> Nuevo rector en la UBA</li><li><strong>Internacionales:</strong> Tensión y energía en el mundo</li><li><strong>Economía:</strong> Petróleo y licitación</li><li><strong>Tech e IA:</strong> Plegables y novedades</li><li><strong>River Plate y Deportes:</strong> La gran final en La Plata</li><li><strong>Espectáculos y Streaming:</strong> Estrenos y regresos</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-12.mp3" length="7434540" type="audio/mpeg"/>
+      <itunes:title>Buenos D&amp;iacute;as Sebasti&amp;aacute;n — S&amp;aacute;bado 12 de diciembre: Clima fresco, dólar estable y el pulso del día</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Arrancamos la mañana de sábado repasando el clima en Mar del Plata con 18 grados y probabilidad de chaparrones, las cotizaciones del dólar, el operativo de verano en la costa, los movimientos políticos nacionales y toda la previa de la gran final de River.</itunes:summary>
+      <itunes:duration>456</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Viernes 11 de diciembre: Clima fresco, dólar estable y el pulso millonario</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
