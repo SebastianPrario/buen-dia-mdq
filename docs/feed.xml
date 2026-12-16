@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 03:31:46 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:18:16 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos Días Sebastián — Miércoles 16 de diciembre: Clima fresco, dólar estable y pulso millonario</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 01:18:16 -0300</pubDate>
+      <description><![CDATA[Arrancamos la mañana de este miércoles con el estado del tiempo en Mar del Plata, las cotizaciones del dólar, el panorama político y económico nacional e internacional, y toda la previa del mundo River.]]></description>
+      <content:encoded><![CDATA[<p>Arrancamos la mañana de este miércoles con el estado del tiempo en Mar del Plata, las cotizaciones del dólar, el panorama político y económico nacional e internacional, y toda la previa del mundo River.</p><p><strong>Clima Mar del Plata:</strong> Llovizna moderada · Mín 11.8°C / Máx 25.3°C · Lluvia 22%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.650 · Dólar Blue: $1.705 · Dólar MEP (Bolsa): $1.672,60 · Dólar CCL: $1.759,90.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta por ráfagas y temperatura en ascenso</li><li><strong>Nacionales:</strong> Milei en el CEO Forum y nueva ley de Discapacidad</li><li><strong>Internacionales:</strong> Cumbres globales y tensiones en Ucrania</li><li><strong>Economía:</strong> Apoyo de Estados Unidos y desembolso del FMI</li><li><strong>Tech e IA:</strong> Microsoft acelera su app de Xbox para PC</li><li><strong>River Plate y Deportes:</strong> Todo listo para la gran final en el Kempes</li><li><strong>Espectáculos y Streaming:</strong> Estrenos, series y postergaciones en la tele</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-16.mp3" length="7352166" type="audio/mpeg"/>
+      <itunes:title>Buenos Días Sebastián — Miércoles 16 de diciembre: Clima fresco, dólar estable y pulso millonario</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Arrancamos la mañana de este miércoles con el estado del tiempo en Mar del Plata, las cotizaciones del dólar, el panorama político y económico nacional e internacional, y toda la previa del mundo River.</itunes:summary>
+      <itunes:duration>451</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Martes 15 de diciembre: Clima fresco, dólar y River</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
@@ -169,22 +185,6 @@
       <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
       <itunes:summary>Resumen informativo de Mar del Plata del lunes 7 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.</itunes:summary>
       <itunes:duration>386</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
-    </item>
-    <item>
-      <title>Buenos Días Sebastián — Domingo 6 de diciembre de 2026: Clima, torpezas políticas y el gran duelo de River</title>
-      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
-      <guid isPermaLink="false">buen-dia-mdq-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 16:40:22 -0300</pubDate>
-      <description><![CDATA[Arrancamos este domingo con una mirada completa sobre la jornada en Mar del Plata, el clima inestable con chances de tormentas, el dólar planchado, la previa del partido de River y las noticias que sacuden la política nacional e internacional.]]></description>
-      <content:encoded><![CDATA[<p>Arrancamos este domingo con una mirada completa sobre la jornada en Mar del Plata, el clima inestable con chances de tormentas, el dólar planchado, la previa del partido de River y las noticias que sacuden la política nacional e internacional.</p><p><strong>Clima Mar del Plata:</strong> Tormenta con granizo leve · Mín 19.5°C / Máx 29.4°C · Lluvia 70%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.659,40 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta por tormentas y ráfagas</li><li><strong>Nacionales:</strong> Tensión diplomática con Brasil</li><li><strong>Internacionales:</strong> Nuevo gobierno en Israel</li><li><strong>Economía:</strong> Cotizaciones estables del dólar</li><li><strong>Tech e IA:</strong> Alerta por vulnerabilidades</li><li><strong>River Plate y Deportes:</strong> River busca la final</li><li><strong>Espectáculos y Streaming:</strong> Estrenos y sorpresas en pantalla</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
-      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-06.mp3" length="7977451" type="audio/mpeg"/>
-      <itunes:title>Buenos Días Sebastián — Domingo 6 de diciembre de 2026: Clima, torpezas políticas y el gran duelo de River</itunes:title>
-      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
-      <itunes:summary>Arrancamos este domingo con una mirada completa sobre la jornada en Mar del Plata, el clima inestable con chances de tormentas, el dólar planchado, la previa del partido de River y las noticias que sacuden la política nacional e internacional.</itunes:summary>
-      <itunes:duration>490</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
