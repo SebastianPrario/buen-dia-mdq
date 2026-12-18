@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 03:31:37 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:31:32 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos Días Sebastián — Viernes 18 de Diciembre: Tormentas en la Feliz y dólar estable</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 03:31:32 -0300</pubDate>
+      <description><![CDATA[Arrancamos el viernes con aviso de tormentas y viento en Mar del Plata, un repaso completo por el dólar y todas las noticias clave de la jornada para arrancar el día bien informado.]]></description>
+      <content:encoded><![CDATA[<p>Arrancamos el viernes con aviso de tormentas y viento en Mar del Plata, un repaso completo por el dólar y todas las noticias clave de la jornada para arrancar el día bien informado.</p><p><strong>Clima Mar del Plata:</strong> Tormenta eléctrica · Mín 15.4°C / Máx 22.2°C · Lluvia 81%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.695 · Dólar MEP (Bolsa): $1.678,50 · Dólar CCL: $1.746,70.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta por tormentas y viento</li><li><strong>Nacionales:</strong> Paro de la CGT y tensión social</li><li><strong>Internacionales:</strong> Contactos desde Cuba con Estados Unidos</li><li><strong>Economía:</strong> Cambios en el Súper RIGI</li><li><strong>Tech e IA:</strong> Demanda a Mercado Libre</li><li><strong>River Plate y Deportes:</strong> Superclásicos a la vista</li><li><strong>Espectáculos y Streaming:</strong> Estrenos de enero</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-18.mp3" length="9674325" type="audio/mpeg"/>
+      <itunes:title>Buenos Días Sebastián — Viernes 18 de Diciembre: Tormentas en la Feliz y dólar estable</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Arrancamos el viernes con aviso de tormentas y viento en Mar del Plata, un repaso completo por el dólar y todas las noticias clave de la jornada para arrancar el día bien informado.</itunes:summary>
+      <itunes:duration>596</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Jueves 17 de diciembre de 2026: Tormentas, dólar estable y el pulso millonario</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
@@ -169,22 +185,6 @@
       <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
       <itunes:summary>Arrancamos el miércoles con toda la información clave para arrancar el día en Mar del Plata. Repasamos el pronóstico con alerta de lluvias y ráfagas, las cotizaciones del dólar, la actualidad de River en la previa de la final, y lo más destacado del panorama nacional, internacional y tecnológico.</itunes:summary>
       <itunes:duration>498</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
-    </item>
-    <item>
-      <title>Buenos Días Sebastián — Martes 8 de diciembre de 2026</title>
-      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
-      <guid isPermaLink="false">buen-dia-mdq-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 08:43:03 -0300</pubDate>
-      <description><![CDATA[Resumen informativo de Mar del Plata del martes 8 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.]]></description>
-      <content:encoded><![CDATA[<p>Resumen informativo de Mar del Plata del martes 8 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.</p><p><strong>Clima Mar del Plata:</strong> Llovizna débil · Mín 13.5°C / Máx 21.9°C · Lluvia 37%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.660 · Dólar MEP (Bolsa): $1.662,90 · Dólar CCL: $1.749,10.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> ¿Da para playa?: el pronóstico en Mar del Plata para este martes</li><li><strong>Nacionales:</strong> Javier Milei atribuyó la recesión a la guerra en Medio Oriente y reconoció que estimó que el conflicto terminaría antes</li><li><strong>Internacionales:</strong> Brutal ataque en el subte de Nueva York: un chico de 17 años será juzgado como adulto por matar a golpes a un chef</li><li><strong>Economía:</strong> El Gobierno y la oposición venezolana aprobaron que el Banco Central disponga del oro retenido en Inglaterra</li><li><strong>Tech e IA:</strong> Jeff Bezos suma otro negocio a su imperio con el Liverpool de Mac Allister</li><li><strong>River Plate:</strong> River y Rosario Central jugarán la final del Torneo Clausura 2026: fecha, horario y sede</li><li><strong>Espectáculos, Streaming y Cine:</strong> Eugenio Derbez cambia la comedia por el drama en &#x27;El Juicio&#x27;, su nueva apuesta para Prime Video</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
-      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-08.mp3" length="6457227" type="audio/mpeg"/>
-      <itunes:title>Buenos Días Sebastián — Martes 8 de diciembre de 2026</itunes:title>
-      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
-      <itunes:summary>Resumen informativo de Mar del Plata del martes 8 de diciembre de 2026: clima extendido, dólar, noticias locales, nacionales, internacionales, economía, tecnología, River Plate y espectáculos.</itunes:summary>
-      <itunes:duration>395</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
