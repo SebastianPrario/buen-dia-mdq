@@ -66,7 +66,7 @@ def upsert_and_prune_episodes(
     episodes_dir: Path = EPISODES_DIR,
     max_episodes: int = MAX_EPISODES,
 ) -> List[Dict[str, Any]]:
-    """Insert or update an episode by date, enforce retention=10, and prune old MP3 files."""
+    """Insert or update an episode by date, enforce retention (MAX_EPISODES), and prune old MP3 files."""
     episodes_dir.mkdir(parents=True, exist_ok=True)
     episodes = load_episodes(episodes_json)
 

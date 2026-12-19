@@ -287,7 +287,7 @@ class TestScriptAndGeminiTTS(unittest.TestCase):
 
 
 class TestPublisherAndRetention(unittest.TestCase):
-    def test_retention_10_episodes_and_rss_html(self) -> None:
+    def test_retention_7_episodes_and_rss_html(self) -> None:
         tz = ZoneInfo(TIMEZONE_NAME)
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -299,7 +299,7 @@ class TestPublisherAndRetention(unittest.TestCase):
 
             ep_dir.mkdir(parents=True, exist_ok=True)
             episodes = []
-            for day in range(1, 13):  # Insert 12 episodes -> must keep newest 10
+            for day in range(1, 10):  # Insert 9 episodes -> must keep newest 7
                 date_str = f"2026-11-{day:02d}"
                 fname = f"buen-dia-mdq-{date_str}.mp3"
                 (ep_dir / fname).write_bytes(b"ID3" + b"\x00" * 1024)
@@ -321,16 +321,16 @@ class TestPublisherAndRetention(unittest.TestCase):
                     "weather": {"available": False},
                     "dollar": {"available": False},
                 }
-                episodes = upsert_and_prune_episodes(ep, ep_json, ep_dir, max_episodes=10)
+                episodes = upsert_and_prune_episodes(ep, ep_json, ep_dir)
 
-            self.assertEqual(len(episodes), 10)
-            self.assertEqual(episodes[0]["date"], "2026-11-12")
+            self.assertEqual(len(episodes), 7)
+            self.assertEqual(episodes[0]["date"], "2026-11-09")
             self.assertEqual(episodes[-1]["date"], "2026-11-03")
             self.assertFalse((ep_dir / "buen-dia-mdq-2026-11-01.mp3").exists())
             self.assertFalse((ep_dir / "buen-dia-mdq-2026-11-02.mp3").exists())
-            self.assertTrue((ep_dir / "buen-dia-mdq-2026-11-12.mp3").exists())
+            self.assertTrue((ep_dir / "buen-dia-mdq-2026-11-09.mp3").exists())
 
-            now_local = datetime(2026, 11, 12, 6, 45, tzinfo=tz)
+            now_local = datetime(2026, 11, 9, 6, 45, tzinfo=tz)
             generate_rss_feed(episodes, now_local, feed_path)
             generate_index_html(episodes, index_path)
             generate_summary_html(episodes[0], {}, summary_path)
@@ -340,7 +340,7 @@ class TestPublisherAndRetention(unittest.TestCase):
             assert channel is not None
             self.assertEqual(channel.findtext("title"), "Buenos Días Sebastián")
             items = channel.findall("item")
-            self.assertEqual(len(items), 10)
+            self.assertEqual(len(items), 7)
             self.assertIn("https://SebastianPrario.github.io/buen-dia-mdq/episodes/", items[0].find("enclosure").attrib["url"])
             self.assertIn("Buenos Días Sebastián", index_path.read_text(encoding="utf-8"))
             self.assertIn("Hola MDQ", summary_path.read_text(encoding="utf-8"))

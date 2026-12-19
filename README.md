@@ -25,7 +25,7 @@ Cada mañana a las **06:45 AM hora Argentina** (`09:45 UTC`), GitHub Actions rec
    - **Motor principal:** `gemini-3.8-flash-tts` Multi-Speaker vía `POST https://generativelanguage.googleapis.com/v1beta/interactions` (voces `Kore` y `Charon`, sin campo `mode` en `speech_config`, con `annotations: [{"type": "speech_metadata", "speaker": ..., "style": ...}]`).
    - **Respaldo automático:** `edge-tts` (`es-AR-ElenaNeural` y `es-AR-TomasNeural`).
    - **Cortinas musicales sintetizadas** (apertura, separadores de bloque y cierre) + masterización `ffmpeg loudnorm` en dos pasadas a **-16 LUFS** en **MP3 128 kbps** con portada `docs/cover.jpg` embebida.
-6. **Publicación y retención** ([`src/publisher.py`](src/publisher.py)): actualiza `docs/feed.xml` (Apple Podcasts RSS 2.0 + iTunes), `docs/index.html` y `docs/resumen-hoy.html`, manteniendo los últimos **10 episodios** y eliminando automáticamente los anteriores.
+6. **Publicación y retención** ([`src/publisher.py`](src/publisher.py)): actualiza `docs/feed.xml` (Apple Podcasts RSS 2.0 + iTunes), `docs/index.html` y `docs/resumen-hoy.html`, manteniendo los últimos **7 episodios** y eliminando automáticamente los anteriores.
 
 ---
 

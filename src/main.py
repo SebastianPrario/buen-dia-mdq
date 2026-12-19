@@ -153,7 +153,7 @@ def main(argv: list[str] | None = None) -> int:
         }
     )
 
-    # 4. Persist metadata (retention = 10 episodes) and publish RSS + HTML pages
+    # 4. Persist metadata (retention = 7 episodes) and publish RSS + HTML pages
     episodes = upsert_and_prune_episodes(episode_record)
     generate_rss_feed(episodes, now_local)
     generate_index_html(episodes)

@@ -36,7 +36,7 @@ PODCAST_OWNER_EMAIL = "buendiamdq@users.noreply.github.com"
 PODCAST_LANGUAGE = "es-ar"
 PODCAST_CATEGORY = "News"
 PODCAST_SUBCATEGORY = "Daily News"
-MAX_EPISODES = 10
+MAX_EPISODES = 7
 
 # Location & Timezone (Mar del Plata, Argentina)
 TIMEZONE_NAME = "America/Argentina/Buenos_Aires"
