@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 15:37:54 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:31:24 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos Días Sebastián — Domingo 20 de diciembre: Tormentas en la Feliz y River campeón</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 03:31:24 -0300</pubDate>
+      <description><![CDATA[Arrancamos el domingo con alerta por tormentas en Mar del Plata, el repaso de las cotizaciones del dólar, el festejo de River campeón y toda la información nacional, internacional y del mundo del espectáculo para arrancar bien informados.]]></description>
+      <content:encoded><![CDATA[<p>Arrancamos el domingo con alerta por tormentas en Mar del Plata, el repaso de las cotizaciones del dólar, el festejo de River campeón y toda la información nacional, internacional y del mundo del espectáculo para arrancar bien informados.</p><p><strong>Clima Mar del Plata:</strong> Tormenta eléctrica · Mín 18.1°C / Máx 26.3°C · Lluvia 75%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.650 · Dólar Blue: $1.690 · Dólar MEP (Bolsa): $1.661,30 · Dólar CCL: $1.748,20.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta amarillo por tormentas</li><li><strong>Nacionales:</strong> Paro de la CGT y servicios</li><li><strong>Internacionales:</strong> Nueva organización de IA en China</li><li><strong>Economía:</strong> Dólar y panorama financiero</li><li><strong>Tech e IA:</strong> Advertencia sobre inteligencia artificial</li><li><strong>River Plate y Deportes:</strong> El Millonario gritó campeón en Córdoba</li><li><strong>Espectáculos y Streaming:</strong> Emotiva despedida a Luis Landriscina</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-20.mp3" length="7707409" type="audio/mpeg"/>
+      <itunes:title>Buenos Días Sebastián — Domingo 20 de diciembre: Tormentas en la Feliz y River campeón</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Arrancamos el domingo con alerta por tormentas en Mar del Plata, el repaso de las cotizaciones del dólar, el festejo de River campeón y toda la información nacional, internacional y del mundo del espectáculo para arrancar bien informados.</itunes:summary>
+      <itunes:duration>473</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Sábado 19 de diciembre: Clima inestable, final de River y fin de semana</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
@@ -121,22 +137,6 @@
       <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
       <itunes:summary>Arrancamos este lunes 14 de diciembre repasando el clima con neblina y ráfagas en Mar del Plata, el panorama financiero con el dólar oficial y blue, las noticias clave de la ciudad y el país, y todo lo que tenés que saber para arrancar la semana manejando.</itunes:summary>
       <itunes:duration>478</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
-    </item>
-    <item>
-      <title>Buenos Días Sebastián — Domingo 13 de diciembre: River campeón, llovizna y el dólar</title>
-      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
-      <guid isPermaLink="false">buen-dia-mdq-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 03:31:30 -0300</pubDate>
-      <description><![CDATA[Arrancamos el domingo con toda la información que necesitás para arrancar el día en Mar del Plata. Repasamos el campeonato de River, el pronóstico con lluvia y viento para la costa, y las cotizaciones del dólar en el cierre de la semana.]]></description>
-      <content:encoded><![CDATA[<p>Arrancamos el domingo con toda la información que necesitás para arrancar el día en Mar del Plata. Repasamos el campeonato de River, el pronóstico con lluvia y viento para la costa, y las cotizaciones del dólar en el cierre de la semana.</p><p><strong>Clima Mar del Plata:</strong> Chaparrones débiles · Mín 17.3°C / Máx 22.9°C · Lluvia 94%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.655 · Dólar Blue: $1.680 · Dólar MEP (Bolsa): $1.665,40 · Dólar CCL: $1.761,20.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Lluvia y viento en la costa</li><li><strong>Nacionales:</strong> Preocupación por el transporte</li><li><strong>Internacionales:</strong> Cumbre del G20 y Ucrania</li><li><strong>Economía:</strong> Expectativa por la inflación</li><li><strong>Tech e IA:</strong> Donación histórica en Anthropic</li><li><strong>River Plate y Deportes:</strong> ¡River campeón del Clausura!</li><li><strong>Espectáculos y Streaming:</strong> Estrenos y series imperdibles</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
-      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-13.mp3" length="6741918" type="audio/mpeg"/>
-      <itunes:title>Buenos Días Sebastián — Domingo 13 de diciembre: River campeón, llovizna y el dólar</itunes:title>
-      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
-      <itunes:summary>Arrancamos el domingo con toda la información que necesitás para arrancar el día en Mar del Plata. Repasamos el campeonato de River, el pronóstico con lluvia y viento para la costa, y las cotizaciones del dólar en el cierre de la semana.</itunes:summary>
-      <itunes:duration>413</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
