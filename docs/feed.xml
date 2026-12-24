@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 03:31:28 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:31:37 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos Días Sebastián — Jueves 24 de diciembre: Clima fresco, dólar estable y pulso millonario</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 03:31:37 -0300</pubDate>
+      <description><![CDATA[Arranca este jueves 24 de diciembre con un repaso imperdible de Mar del Plata, el clima ideal para la Nochebuena, las cotizaciones del dólar y toda la actualidad nacional, internacional, económica y de River.]]></description>
+      <content:encoded><![CDATA[<p>Arranca este jueves 24 de diciembre con un repaso imperdible de Mar del Plata, el clima ideal para la Nochebuena, las cotizaciones del dólar y toda la actualidad nacional, internacional, económica y de River.</p><p><strong>Clima Mar del Plata:</strong> Llovizna débil · Mín 18.0°C / Máx 26.7°C · Lluvia 24%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.655 · Dólar Blue: $1.705 · Dólar MEP (Bolsa): $1.663,10 · Dólar CCL: $1.751,30.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Clima fresco y ráfagas</li><li><strong>Nacionales:</strong> Señales de unidad en el peronismo</li><li><strong>Internacionales:</strong> Armisticio y treguas globales</li><li><strong>Economía:</strong> Cierre récord del Banco Central</li><li><strong>Tech e IA:</strong> Auriculares de oído abierto</li><li><strong>River Plate y Deportes:</strong> Palpando las finales</li><li><strong>Espectáculos y Streaming:</strong> Novedades de la pantalla</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-24.mp3" length="7149450" type="audio/mpeg"/>
+      <itunes:title>Buenos Días Sebastián — Jueves 24 de diciembre: Clima fresco, dólar estable y pulso millonario</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Arranca este jueves 24 de diciembre con un repaso imperdible de Mar del Plata, el clima ideal para la Nochebuena, las cotizaciones del dólar y toda la actualidad nacional, internacional, económica y de River.</itunes:summary>
+      <itunes:duration>438</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Miércoles 23 de diciembre de 2026: Clima inestable, dólar estable y el adiós a Clint Eastwood</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
@@ -121,22 +137,6 @@
       <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
       <itunes:summary>Arrancamos el viernes con aviso de tormentas y viento en Mar del Plata, un repaso completo por el dólar y todas las noticias clave de la jornada para arrancar el día bien informado.</itunes:summary>
       <itunes:duration>596</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
-    </item>
-    <item>
-      <title>Buenos Días Sebastián — Jueves 17 de diciembre de 2026: Tormentas, dólar estable y el pulso millonario</title>
-      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
-      <guid isPermaLink="false">buen-dia-mdq-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 03:31:37 -0300</pubDate>
-      <description><![CDATA[Arrancamos este jueves en Mar del Plata con alerta meteorológico por tormentas y ráfagas, el repaso de las cotizaciones del dólar, la actualidad nacional e internacional, y toda la información para arrancar el día rumbo al trabajo.]]></description>
-      <content:encoded><![CDATA[<p>Arrancamos este jueves en Mar del Plata con alerta meteorológico por tormentas y ráfagas, el repaso de las cotizaciones del dólar, la actualidad nacional e internacional, y toda la información para arrancar el día rumbo al trabajo.</p><p><strong>Clima Mar del Plata:</strong> Lluvia débil · Mín 17.7°C / Máx 30.4°C · Lluvia 79%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.645 · Dólar Blue: $1.700 · Dólar MEP (Bolsa): $1.653,60 · Dólar CCL: $1.746,30.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Alerta meteorológico y tormentas</li><li><strong>Nacionales:</strong> Media sanción a la Ley Malvinas</li><li><strong>Internacionales:</strong> Ataque en Siria y tensiones</li><li><strong>Economía:</strong> Recesión técnica y dólar</li><li><strong>Tech e IA:</strong> Demandas a gigantes tecnológicos</li><li><strong>River Plate y Deportes:</strong> Novedades en el mercado millonario</li><li><strong>Espectáculos y Streaming:</strong> El anuncio de Mirtha Legrand</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
-      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-17.mp3" length="6857730" type="audio/mpeg"/>
-      <itunes:title>Buenos Días Sebastián — Jueves 17 de diciembre de 2026: Tormentas, dólar estable y el pulso millonario</itunes:title>
-      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
-      <itunes:summary>Arrancamos este jueves en Mar del Plata con alerta meteorológico por tormentas y ráfagas, el repaso de las cotizaciones del dólar, la actualidad nacional e internacional, y toda la información para arrancar el día rumbo al trabajo.</itunes:summary>
-      <itunes:duration>420</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
