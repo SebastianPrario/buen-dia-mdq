@@ -1,5 +1,519 @@
 [
   {
+    "date": "2026-12-25",
+    "date_label": "viernes 25 de diciembre de 2026",
+    "guid": "buen-dia-mdq-2026-12-25",
+    "pub_date_iso": "2026-12-25T03:31:36.885678-03:00",
+    "pub_date_rfc2822": "Fri, 25 Dec 2026 03:31:36 -0300",
+    "title": "Buenos Días Sebastián — Viernes 25 de diciembre de 2026: Calor, fin de año y toda la info",
+    "summary": "Arrancamos este viernes de Navidad con el clima inestable en Mar del Plata, el dólar con brecha contenida, las noticias locales, nacionales, el pulso millonario de River y todo lo que necesitás saber para arrancar el día manejando.",
+    "highlights": [
+      {
+        "category": "Mar del Plata",
+        "headline": "Clima inestable y chaparrones",
+        "summary": "Temperatura máxima de veintiséis grados con probabilidad de chaparrones hacia la tarde y noche."
+      },
+      {
+        "category": "Nacionales",
+        "headline": "Mensajes navideños y debates políticos",
+        "summary": "El arco político envió saludos por las Fiestas mientras continúan las repercusiones económicas y legislativas."
+      },
+      {
+        "category": "Internacionales",
+        "headline": "Misa de Nochebuena en el Vaticano",
+        "summary": "El Papa León XIV encabezó la ceremonia ante miles de feligreses llamando a la paz mundial."
+      },
+      {
+        "category": "Economía",
+        "headline": "Récord en reservas y petróleo",
+        "summary": "El Banco Central cerró con reservas altas y la producción de petróleo alcanzó cifras históricas."
+      },
+      {
+        "category": "Tech e IA",
+        "headline": "Fallas en Spotify y saludos tecnológicos",
+        "summary": "La plataforma de música experimentó interrupciones técnicas mientras las redes se llenaron de saludos con inteligencia artificial."
+      },
+      {
+        "category": "River Plate y Deportes",
+        "headline": "Planificación y mercado de pases en River",
+        "summary": "El cuerpo técnico evalúa refuerzos quirúrgicos para el plantel de cara al año dos mil veintisiete."
+      },
+      {
+        "category": "Espectáculos y Streaming",
+        "headline": "Casamientos y series en tendencia",
+        "summary": "Las redes celebraron los festejos de boda de famosos mientras el streaming sigue batiendo récords de audiencia."
+      }
+    ],
+    "blocks": [
+      {
+        "id": 1,
+        "title": "Apertura, Clima en MDQ (hoy y próximos días) y Dólar",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Warm, energetic Argentine Rioplatense accent, friendly morning radio opener",
+            "text": "Buenos días Sebastián. Arrancamos una nueva edición de Buenos Días Sebastián en este viernes veinticinco de diciembre de dos mil veintiséis, día de Navidad en La Feliz."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Relaxed, cheerful Argentine Rioplatense accent, natural conversational banter",
+            "text": "Buen día Sebastián, buen día para todos los que van manejando por la costa marplatense. Preparate un buen café porque tenemos un día con clima bastante movidito."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Inquisitive, upbeat Argentine Rioplatense accent",
+            "text": "Tal cual, Martin. Ahora tenemos dieciséis grados y medio, mayormente despejado, pero atención porque para hoy se esperan chaparrones débiles. La mínima fue de dieciséis grados y medio y la máxima va a tocar los veintiséis grados y medio."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Helpful, casual Argentine Rioplatense accent",
+            "text": "Y ojo con el viento que va a soplar desde el noroeste con ráfagas que pueden llegar a los cuarenta y dos kilómetros por hora. Así que si salís ahora a las ocho con vehemente temperatura de veinte grados, llevate paraguas o piloto por las dudas."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Informative, dynamic Argentine Rioplatense accent",
+            "text": "Muy buen consejo. Veamos cómo sigue el finde largo en Mar del Plata: el sábado tendremos chaparrones moderados con marcas entre dieciséis y veintitrés grados. Pero el domingo mejora por completo, mayormente despejado y con máxima de veintiocho grados."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Optimistic, casual Argentine Rioplatense accent",
+            "text": "Hermoso pronóstico para el domingo. El lunes sigue impecable con hasta veintisiete grados, y el martes vuelve alguna llovizna moderada con treinta y dos de máxima."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Professional, smooth transition Argentine Rioplatense accent",
+            "text": "Pasemos ahora al dólar, que arranca la jornada con tranquilidad cambiaria. El dólar oficial cotiza a mil seiscientos cinco para la compra y mil seiscientos cincuenta y cinco para la venta."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Clear, informative Argentine Rioplatense accent",
+            "text": "Por su parte, el dólar blue se ubica en mil seiscientos ochenta y cinco para la compra y mil setecientos cinco para la venta, dejando una brecha muy chica con el oficial de apenas el tres por ciento."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, engaging Argentine Rioplatense accent",
+            "text": "Exacto. Y el dólar MEP opera en mil quinientos noventa y siete para la compra y mil novecientos veintiocho pesos con ochenta centavos para la venta, con una brecha del dieciséis por ciento y medio."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Mar del Plata al día",
+        "turns": [
+          {
+            "speaker": "Martin",
+            "style": "Conversational, engaging Argentine Rioplatense accent",
+            "text": "Nos metemos de lleno en las noticias de Mar del Plata, donde tuvimos varias novedades importantes en las últimas horas."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Expressive, journalistic Argentine Rioplatense accent",
+            "text": "Sí, hay que destacar un muy exitoso operativo multiorgánico coordinado entre el hospital HIGA, distintas clínicas locales y el sistema de emergencia para traslado de órganos, permitiendo salvar vidas justo antes de Navidad."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Reflective, casual Argentine Rioplatense accent",
+            "text": "Una noticia que emociona y destaca el trabajo enorme de los profesionales de la salud en nuestra ciudad. En otro orden, hubo tensión en la cadena de supermercados Toledo."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Inquisitive, sharp Argentine Rioplatense accent",
+            "text": "Claro, tras las protestas del gremio de Empleados de Comercio, la empresa abonó la mitad del aguinaldo y se espera que el resto se complete antes de fin de año tras la intervención del Ministerio de Trabajo."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Curious, relaxed Argentine Rioplatense accent",
+            "text": "Y también se cerró una etapa histórica en la costa marplatense con la toma de posesión del predio del Aquarium por parte de la familia Peralta Ramos, marcando el fin de una era en la zona sur."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, closing topic Argentine Rioplatense accent",
+            "text": "Sin dudas, hitos que marcan el pulso de nuestra ciudad en pleno cierre de diciembre."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Panorama Nacional",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Inquisitive, analytical Argentine Rioplatense accent",
+            "text": "Vamos al plano nacional. En medio de los festejos navideños, el presidente Javier Milei y distintos referentes del arco político emitieron mensajes pidiendo paz, unión y alegría para las familias argentinas."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Conversational, slightly humorous Argentine Rioplatense accent",
+            "text": "Sí, con estilos muy particulares, desde fórmulas matemáticas hasta pedidos concretos de asistencia por la crecida del río Paraná."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Journalistic, serious Argentine Rioplatense accent",
+            "text": "Además, el Presidente dejó declaraciones sobre política internacional, afirmando que el realineamiento con Estados Unidos permitirá recuperar las islas Malvinas, lo que generó inmediatas reacciones en la oposición."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Analytical, grounded Argentine Rioplatense accent",
+            "text": "Y en el plano legislativo, los sectores opositores anunciaron que ampliarán un pedido de juicio político a raíz de declaraciones vinculadas a controversias tecnológicas recientes."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Smooth transition Argentine Rioplatense accent",
+            "text": "Un escenario político que no descansa ni en fechas especiales."
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Panorama Internacional",
+        "turns": [
+          {
+            "speaker": "Martin",
+            "style": "Global outlook, conversational Argentine Rioplatense accent",
+            "text": "Cruzamos las fronteras para repasar lo más destacado del panorama internacional en este veinticinco de diciembre."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Informative, engaged Argentine Rioplatense accent",
+            "text": "La noticia principal llegó desde el Vaticano, donde el Papa León XIV presidió la misa de Nochebuena ante seis mil fieles en la Basílica de San Pedro, pidiendo servir a la humanidad donde está herida y humillada."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Serious, informative Argentine Rioplatense accent",
+            "text": "En Europa del este, Ucrania y Rusia confirmaron que la tregua navideña se mantiene pese a algunas violaciones al alto el fuego reportadas en diversos sectores del frente."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Curious, analytical Argentine Rioplatense accent",
+            "text": "Mientras tanto, en Estados Unidos continúan los severos problemas logísticos por tormentas invernales que ya provocaron miles de vuelos retrasados y rutas intransitables en plena festividad."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Wrapping up, engaging Argentine Rioplatense accent",
+            "text": "Y en Medio Oriente, el debate político en Israel sigue latente respecto al futuro de la ayuda militar norteamericana de cara a los próximos años."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Economía y Bolsillo",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Financial, upbeat Argentine Rioplatense accent",
+            "text": "Llegó el momento de hablar de economía y bolsillo, Sebastián, con números muy interesantes que dejó este cierre de año."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Enthusiastic, clear Argentine Rioplatense accent",
+            "text": "Por un lado, las reservas brutas del Banco Central cerraron en su nivel más alto desde dos mil diecinueve, alcanzando los cincuenta y dos mil novecientos setenta y ocho millones de dólares."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Analytical, professional Argentine Rioplatense accent",
+            "text": "Y los depósitos privados en dólares superaron los cuarenta y cinco mil millones de dólares, marcando el pico más alto desde la convertibilidad tras sumar más de dos mil millones en el último mes."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Practical, conversational Argentine Rioplatense accent",
+            "text": "Además, la producción de petróleo volvió a romper récords en noviembre rozando el millón de barriles diarios, consolidando un superávit energético anual muy fuerte para el país."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, balancing Argentine Rioplatense accent",
+            "text": "Aunque claro, analistas advierten que la economía general cerrará estancada este año y proyectan una expansión moderada para el dos mil veintisiete."
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Tech e Inteligencia Artificial",
+        "turns": [
+          {
+            "speaker": "Martin",
+            "style": "Tech-savvy, cheerful Argentine Rioplatense accent",
+            "text": "Pasamos a la tecnología y la inteligencia artificial con datos súper útiles para el día a día."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Curious, engaging Argentine Rioplatense accent",
+            "text": "Atención los usuarios porque Spotify confirmó fallas técnicas en plena Nochebuena con cortes repentinos de audio a los pocos segundos de reproducción."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Playful, helpful Argentine Rioplatense accent",
+            "text": "Menos mal que teníamos música descargada. Por otro lado, un estudio curioso sobre inteligencia artificial reveló que tratar con amabilidad y decirle por favor o te quiero a un asistente virtual puede mejorar la calidad de sus respuestas en tareas complejas."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Amused, bright Argentine Rioplatense accent",
+            "text": "¡Mirá vos! Hasta las máquinas responden mejor al buen trato. Y en redes sociales explotó la creación automática de saludos navideños personalizados mediante inteligencia artificial."
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Deportes y Mundo River",
+        "turns": [
+          {
+            "speaker": "Martin",
+            "style": "Sports fan, enthusiastic Argentine Rioplatense accent",
+            "text": "Arrancamos la sección deportiva con el pulso millonario para Sebastián, que es fanático de River."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Energetic, engaging Argentine Rioplatense accent",
+            "text": "Así es, porque Leonardo Ponzio y la dirigencia ya diagraman los próximos pasos del plantel con ajustes quirúrgicos y la intención de mantener la base de cara al año dos mil veintisiete."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Excited, sports commentary Argentine Rioplatense accent",
+            "text": "Y ojo que en Europa se habla de la posibilidad de que el Real Madrid interrumpa el préstamo de Franco Mastantuono en la Fiorentina, un tema para seguir bien de cerca."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Inquisitive, dynamic Argentine Rioplatense accent",
+            "text": "En el plano general, hubo emoción en las redes con el anuncio del segundo embarazo del Colo Barco y Yaz Jaureguy, compartiendo la feliz noticia con todos sus seguidores en plena Navidad."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Reflective, warm Argentine Rioplatense accent",
+            "text": "Hermoso regalo navideño para la familia. Y la agenda deportiva sigue con resúmenes históricos y maratones televisivas para disfrutar este feriado."
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Espectáculos, Streaming y Cierre con Cita Célebre",
+        "turns": [
+          {
+            "speaker": "Sofia",
+            "style": "Pop culture, cheerful Argentine Rioplatense accent",
+            "text": "Cerramos el programa con espectáculos y streaming. Las redes sociales ardieron con las imágenes exclusivas de la mega fiesta de casamiento de Tini Stoessel y Rodrigo de Paul."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Amused, casual Argentine Rioplatense accent",
+            "text": "Con invitados de lujo, baile con Lionel Messi y Antonela Roccuzzo, y mucha música para coronar el año de la farándula."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Entertaining, smooth Argentine Rioplatense accent",
+            "text": "En el mundo de las plataformas, Amazon Prime Video pisa los talones a Netflix en un empate técnico dentro de la guerra del streaming y los estrenos de temporada."
+          },
+          {
+            "speaker": "Martin",
+            "style": "Inspirational, warm closing Argentine Rioplatense accent",
+            "text": "Y para despedir este episodio de viernes, nos quedamos con una gran frase de Jorge Luis Borges que dice: Siempre imaginé que el Paraíso sería algún tipo de biblioteca."
+          },
+          {
+            "speaker": "Sofia",
+            "style": "Warm, affectionate sign-off Argentine Rioplatense accent",
+            "text": "Qué hermosa reflexión para arrancar este día. Que disfrutes muchísimo del viernes y de la Navidad, Sebastián. ¡Que tengas una excelente jornada y nos reencontramos mañana para seguir bien informados!"
+          }
+        ]
+      }
+    ],
+    "word_count": 1232,
+    "script_model": "gemini-3.5-flash-lite",
+    "weather": {
+      "available": true,
+      "city": "Mar del Plata",
+      "current_temp": 16.7,
+      "apparent_temp": 16.4,
+      "humidity": 79,
+      "wind_kmh": 8.7,
+      "wind_dir": "Noroeste",
+      "current_condition": "Mayormente despejado",
+      "current_icon": "🌤️",
+      "today_date": "2026-12-25",
+      "today_condition": "Chaparrones débiles",
+      "today_icon": "🌦️",
+      "temp_min": 16.5,
+      "temp_max": 26.4,
+      "rain_prob_max": 80,
+      "rain_mm": 4.2,
+      "wind_max_kmh": 19.0,
+      "wind_gusts_kmh": 42.5,
+      "uv_max": 7.45,
+      "sunrise": "05:26",
+      "sunset": "20:14",
+      "hourly": [
+        {
+          "hour": "08:00",
+          "label": "Mañana (8:00)",
+          "temp": 20.4,
+          "rain_prob": 0,
+          "condition": "Mayormente despejado",
+          "icon": "🌤️",
+          "wind_kmh": 11.5
+        },
+        {
+          "hour": "13:00",
+          "label": "Mediodía (13:00)",
+          "temp": 25.3,
+          "rain_prob": 1,
+          "condition": "Nublado",
+          "icon": "☁️",
+          "wind_kmh": 18.3
+        },
+        {
+          "hour": "18:00",
+          "label": "Tarde (18:00)",
+          "temp": 23.4,
+          "rain_prob": 35,
+          "condition": "Nublado",
+          "icon": "☁️",
+          "wind_kmh": 11.3
+        },
+        {
+          "hour": "21:00",
+          "label": "Noche (21:00)",
+          "temp": 21.1,
+          "rain_prob": 67,
+          "condition": "Llovizna moderada",
+          "icon": "🌦️",
+          "wind_kmh": 4.8
+        }
+      ],
+      "tomorrow": {
+        "condition": "Chaparrones moderados",
+        "icon": "🌧️",
+        "temp_min": 16.3,
+        "temp_max": 23.5,
+        "rain_prob_max": 80
+      },
+      "upcoming_days": [
+        {
+          "date": "2026-12-26",
+          "day_name": "Sábado",
+          "condition": "Chaparrones moderados",
+          "icon": "🌧️",
+          "temp_min": 16.3,
+          "temp_max": 23.5,
+          "rain_prob_max": 80,
+          "wind_max_kmh": 31.5
+        },
+        {
+          "date": "2026-12-27",
+          "day_name": "Domingo",
+          "condition": "Mayormente despejado",
+          "icon": "🌤️",
+          "temp_min": 13.2,
+          "temp_max": 20.5,
+          "rain_prob_max": 0,
+          "wind_max_kmh": 17.0
+        },
+        {
+          "date": "2026-12-28",
+          "day_name": "Lunes",
+          "condition": "Mayormente despejado",
+          "icon": "🌤️",
+          "temp_min": 14.3,
+          "temp_max": 27.7,
+          "rain_prob_max": 0,
+          "wind_max_kmh": 22.6
+        },
+        {
+          "date": "2026-12-29",
+          "day_name": "Martes",
+          "condition": "Llovizna moderada",
+          "icon": "🌦️",
+          "temp_min": 17.9,
+          "temp_max": 32.4,
+          "rain_prob_max": 40,
+          "wind_max_kmh": 24.5
+        }
+      ],
+      "commute_tip": "llevá paraguas o piloto porque hay altas chances de lluvia; va a soplar viento moderado típico de Mar del Plata"
+    },
+    "dollar": {
+      "available": true,
+      "quotes": [
+        {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1605,
+          "venta": 1655,
+          "compra_fmt": "$1.605",
+          "venta_fmt": "$1.655",
+          "fecha_actualizacion": "2026-12-24T18:55:00.000Z"
+        },
+        {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1685,
+          "venta": 1705,
+          "compra_fmt": "$1.685",
+          "venta_fmt": "$1.705",
+          "fecha_actualizacion": "2026-12-24T23:25:00.000Z"
+        },
+        {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1597,
+          "venta": 1928.8,
+          "compra_fmt": "$1.597",
+          "venta_fmt": "$1.928,80",
+          "fecha_actualizacion": "2026-12-24T23:25:00.000Z"
+        },
+        {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1748.8,
+          "venta": 1751.3,
+          "compra_fmt": "$1.748,80",
+          "venta_fmt": "$1.751,30",
+          "fecha_actualizacion": "2026-12-24T23:25:00.000Z"
+        }
+      ],
+      "by_casa": {
+        "oficial": {
+          "casa": "oficial",
+          "nombre": "Dólar Oficial",
+          "compra": 1605,
+          "venta": 1655,
+          "compra_fmt": "$1.605",
+          "venta_fmt": "$1.655",
+          "fecha_actualizacion": "2026-12-24T18:55:00.000Z"
+        },
+        "blue": {
+          "casa": "blue",
+          "nombre": "Dólar Blue",
+          "compra": 1685,
+          "venta": 1705,
+          "compra_fmt": "$1.685",
+          "venta_fmt": "$1.705",
+          "fecha_actualizacion": "2026-12-24T23:25:00.000Z"
+        },
+        "bolsa": {
+          "casa": "bolsa",
+          "nombre": "Dólar MEP (Bolsa)",
+          "compra": 1597,
+          "venta": 1928.8,
+          "compra_fmt": "$1.597",
+          "venta_fmt": "$1.928,80",
+          "fecha_actualizacion": "2026-12-24T23:25:00.000Z"
+        },
+        "contadoconliqui": {
+          "casa": "contadoconliqui",
+          "nombre": "Dólar CCL",
+          "compra": 1748.8,
+          "venta": 1751.3,
+          "compra_fmt": "$1.748,80",
+          "venta_fmt": "$1.751,30",
+          "fecha_actualizacion": "2026-12-24T23:25:00.000Z"
+        }
+      },
+      "brecha_blue_pct": 3.0,
+      "brecha_mep_pct": 16.5
+    },
+    "mp3_filename": "buen-dia-mdq-2026-12-25.mp3",
+    "duration_seconds": 376,
+    "size_bytes": 6155951,
+    "tts_engine": "gemini-3.8-flash-tts"
+  },
+  {
     "date": "2026-12-24",
     "date_label": "jueves 24 de diciembre de 2026",
     "guid": "buen-dia-mdq-2026-12-24",
@@ -3047,539 +3561,5 @@
     "duration_seconds": 451,
     "size_bytes": 7358849,
     "tts_engine": "gemini-3.8-flash-tts"
-  },
-  {
-    "date": "2026-12-18",
-    "date_label": "viernes 18 de diciembre de 2026",
-    "guid": "buen-dia-mdq-2026-12-18",
-    "pub_date_iso": "2026-12-18T03:31:32.133144-03:00",
-    "pub_date_rfc2822": "Fri, 18 Dec 2026 03:31:32 -0300",
-    "title": "Buenos Días Sebastián — Viernes 18 de Diciembre: Tormentas en la Feliz y dólar estable",
-    "summary": "Arrancamos el viernes con aviso de tormentas y viento en Mar del Plata, un repaso completo por el dólar y todas las noticias clave de la jornada para arrancar el día bien informado.",
-    "highlights": [
-      {
-        "category": "Mar del Plata",
-        "headline": "Alerta por tormentas y viento",
-        "summary": "Se esperan lluvias y ráfagas hacia la tarde en la ciudad, con una máxima de veintidós grados."
-      },
-      {
-        "category": "Nacionales",
-        "headline": "Paro de la CGT y tensión social",
-        "summary": "Movimientos sociales se suman a la medida de fuerza con protestas y ollas populares en todo el país."
-      },
-      {
-        "category": "Internacionales",
-        "headline": "Contactos desde Cuba con Estados Unidos",
-        "summary": "Afirman que algunos líderes del régimen pidieron salvoconductos en medio de la presión diplomática."
-      },
-      {
-        "category": "Economía",
-        "headline": "Cambios en el Súper RIGI",
-        "summary": "El régimen para grandes inversiones regresa a Diputados con modificaciones en proveedores locales."
-      },
-      {
-        "category": "Tech e IA",
-        "headline": "Demanda a Mercado Libre",
-        "summary": "Un nuevo hábeas data exige explicaciones sobre los datos utilizados para otorgar créditos y fijar tasas."
-      },
-      {
-        "category": "River Plate y Deportes",
-        "headline": "Superclásicos a la vista",
-        "summary": "River Plate podría definir dos títulos ante su clásico rival si logra ganar el Trofeo de Campeones."
-      },
-      {
-        "category": "Espectáculos y Streaming",
-        "headline": "Estrenos de enero",
-        "summary": "Se revelaron las películas y series que llegarán a las plataformas durante el primer mes del próximo año."
-      }
-    ],
-    "blocks": [
-      {
-        "id": 1,
-        "title": "Apertura, Clima en MDQ (hoy y próximos días) y Dólar",
-        "turns": [
-          {
-            "speaker": "Sofia",
-            "style": "Warm, energetic Argentine Rioplatense accent, friendly morning radio opener",
-            "text": "¡Buenos días Sebastián! Qué lindo arrancar este viernes dieciocho de diciembre junto a vos, ya listos para repasar todo lo que tenés que saber en este arranque de jornada por la Feliz."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Relaxed, cheerful Argentine Rioplatense accent, natural conversational banter",
-            "text": "Buen día Sebastián, buen día a todos los que van manejando por la costa o tomando un buen café en casa. Venimos con un viernes movidito y con el cielo que nos está pidiendo atención, Sofi."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Engaged, dynamic Argentine Rioplatense accent, informative tone",
-            "text": "Tal cual, Martin. Vamos de lleno con el clima en Mar del Plata. Ahora tenemos dieciséis grados y medio, con una sensación térmica de diecisiete grados y medio, cielo despejado y humedad altísima del noventa y seis por ciento. Pero ojo, porque se viene el cambio."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Helpful, descriptive Argentine Rioplatense accent, practical advice",
-            "text": "A no relajarse con el sol de la mañana. Para hoy se espera tormenta eléctrica, con una mínima de quince grados y medio y una máxima que llegará a los veintidós grados y medio. La probabilidad de lluvia trepa hasta el ochenta y uno por ciento, y vamos a tener viento moderado con ráfagas que pueden alcanzar los cuarenta y tres kilómetros por hora."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Clear, direct Argentine Rioplatense accent",
-            "text": "Exacto. El consejo práctico para salir a las ocho es que lleven paraguas o piloto porque las chances de lluvia son altas y el viento típico marplatense se va a hacer sentir. A mediodía rondaremos los veintiún grados con amenaza fuerte de agua, bajando a diecisiete por la tarde."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Friendly, informative Argentine Rioplatense accent",
-            "text": "Y para los próximos días en la ciudad, anoten: el sábado se presenta nublado, con mínima de quince grados y máxima de veintiún grados y medio. El domingo vuelve la tormenta eléctrica con dieciocho de mínima y veinticuatro de máxima. El lunes seguimos con tormentas y veintisiete grados de máxima, y el martes repite el panorama inestable con hasta veintiocho grados."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Professional, energetic Argentine Rioplatense accent, financial transition",
-            "text": "Pasamos al pulso del dinero y cómo arranca el dólar en la Argentina en este cierre de semana. Tomá nota si tenés que hacer números."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Clear, concise Argentine Rioplatense accent, financial data",
-            "text": "El dólar oficial cotiza a mil quinientos noventa y cinco pesos para la compra y mil seiscientos cuarenta y cinco para la venta. El dólar blue se ubica en mil seiscientos setenta y cinco para la compra y mil seiscientos noventa y cinco para la venta, marcando una brecha del tres por ciento."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Upbeat, closing block Argentine Rioplatense accent",
-            "text": "Por su parte, el dólar MEP opera en mil seiscientos treinta y ocho pesos con setenta centavos para la compra y mil seiscientos setenta y ocho pesos con cincuenta centavos para la venta, con una brecha del dos por ciento. En tanto, el dólar contado con liquidación se consigue a mil setecientos cuarenta y dos pesos con sesenta centavos comprador y mil setecientos cuarenta y seis pesos con setenta vendedor."
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Mar del Plata al día",
-        "turns": [
-          {
-            "speaker": "Sofia",
-            "style": "Warm, engaging Argentine Rioplatense accent, local news intro",
-            "text": "Nos metemos ahora de lleno en las noticias locales de Mar del Plata, que trae novedades calientes en el Concejo Deliberante y en los barrios de la ciudad."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Curious, conversational Argentine Rioplatense accent",
-            "text": "Así es, Sofi. Por un lado, avanzó con discusiones y cruces fuertes la emergencia alimentaria en el ámbito legislativo local. El expediente pasó a su última comisión en el Concejo Deliberante, a la espera de informes que Nación, Provincia y Municipio adeudan desde el año pasado."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Incisive, journalistic Argentine Rioplatense accent",
-            "text": "Un tema delicado que sigue generando debate político y social en la ciudad. En otro orden de cosas, operativo importante de seguridad: la Policía Federal detuvo a tres personas acusadas de vender drogas en el barrio Villa Evita, tras detectarse los puntos de comercialización mediante vigilancia con drones."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Informative, engaging Argentine Rioplatense accent",
-            "text": "La tecnología aplicada a la prevención y al delito. Y atención los trabajadores de delivery en la ciudad, porque se anunció que los repartidores tendrán pulseras con código QR para emergencias. Los propios trabajadores remarcan que en una gran mayoría de los accidentes lamentablemente quedan inconscientes, por lo que este sistema busca agilizar la asistencia médica inmediata."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Lively, upbeat Argentine Rioplatense accent",
-            "text": "Una medida muy necesaria para proteger a quienes circulan todo el día en moto o bicicleta. Y hablando de consumo y propuestas comerciales, se confirmó que KFC desembarcó con todo en Mar del Plata, generando mucha expectativa y alegría entre los vecinos que esperaban la llegada de la reconocida cadena."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Relaxed, closing block Argentine Rioplatense accent",
-            "text": "Para cerrar este bloque local, la Cámara Federal avaló el levantamiento de una medida cautelar y se archivó un intento opositor de derogar el permiso de uso del predio del tradicional Bar del Faro. Así que el emblemático espacio sigue firme con su situación judicial resuelta."
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Panorama Nacional",
-        "turns": [
-          {
-            "speaker": "Sofia",
-            "style": "Professional, serious Argentine Rioplatense accent, national news intro",
-            "text": "Cambiamos de escala y recorremos el panorama nacional, marcado hoy fuertemente por la conflictividad gremial y situaciones climáticas extremas en el Litoral."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Conversational, concerned Argentine Rioplatense accent",
-            "text": "Totalmente. Se confirmó el paro de la CGT al que se suman con fuerza los movimientos sociales, coordinando movilizaciones y ollas populares en todo el país. Desde las organizaciones sindicales remarcan que la situación económica es de alta gravedad para todos los trabajadores."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Empathetic, clear Argentine Rioplatense accent",
-            "text": "Una jornada que promete complicaciones en el tránsito y en la circulación urbana en varios puntos neurálgicos del país. Y por otra parte, imágenes realmente devastadoras llegan desde la provincia de Formosa por la inundación."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Expressive, descriptive Argentine Rioplatense accent",
-            "text": "Impresionante. El río Paraguay alcanzó los siete metros con ochenta centímetros, quedando a solo medio metro de la cota oficial de evacuación. Ya hay dos mil familias evacuadas, y en localidades como Clorinda los vecinos se trasladan en canoas y carros para rescatar lo poco que pueden de sus pertenencias."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Analytical, objective Argentine Rioplatense accent",
-            "text": "En el plano político y legislativo, la Casa Rosada presiona para que el oficialismo trate la semana próxima en el Senado el acuerdo sobre comercio e inversiones recíprocos con Estados Unidos, tras reuniones clave entre funcionarios del Ejecutivo."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Closing block, informative Argentine Rioplatense accent",
-            "text": "Y mientras tanto, continúan los operativos de búsqueda en la Patagonia: brigadistas y autoridades intensifican los trabajos para dar con dos turistas que desaparecieron hace unos días tras separarse de su grupo en El Chaltén, luego de que sus pertenencias fueran halladas intactas en un hostel de la zona."
-          }
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Panorama Internacional",
-        "turns": [
-          {
-            "speaker": "Sofia",
-            "style": "Global, professional Argentine Rioplatense accent, international news intro",
-            "text": "Cruzamos las fronteras para repasar lo más destacado que está pasando en el mundo en este cierre de semana."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Engaged, dynamic Argentine Rioplatense accent",
-            "text": "Hay información fuerte que llega desde Cuba, Sofi. Un funcionario estadounidense confirmó que algunos altos líderes del régimen cubano solicitaron salvoconductos a Washington para salir de la isla, en medio de la creciente presión diplomática impulsada por la administración de Donald Trump."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Intrigued, journalistic Argentine Rioplatense accent",
-            "text": "Un giro geopolítico de enorme peso. Informes de prensa indican que la Casa Blanca les habría ofrecido opciones de exilio en Turquía a figuras de la cúpula como Raúl Castro y Miguel Díaz-Canel."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Informative, steady Argentine Rioplatense accent",
-            "text": "Cambiando de región, nos vamos a Europa. El presidente de Ucrania, Volodímir Zelensky, agradeció el sólido respaldo europeo recibido durante la cumbre del grupo de los veinte, destacando una unidad similar a la del inicio del conflicto en dos mil veintidós."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Curious, conversational Argentine Rioplatense accent",
-            "text": "Y en el Reino Unido se armó un verdadero revuelo político. El primer ministro presentó un plan para abolir la histórica Cámara de los Lores y reemplazarla por una asamblea representativa, abriendo un frente de conflicto directo con la aristocracia y el Palacio de Buckingham."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Closing block, relaxed Argentine Rioplatense accent",
-            "text": "Para cerrar el plano internacional, Medio Oriente muestra leves expectativas de cambio con la asunción del nuevo primer ministro israelí, Gadi Eisenkot, quien prometió frenar la violencia de los colonos en Cisjordania y reconoció la profunda crisis humanitaria en Gaza, diferenciándose de su antecesor."
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Economía y Bolsillo",
-        "turns": [
-          {
-            "speaker": "Sofia",
-            "style": "Upbeat, financial Argentine Rioplatense accent, economy intro",
-            "text": "Llegó el momento de poner la lupa en la economía y en cómo impacta todo esto en el bolsillo de los argentinos."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Analytical, clear Argentine Rioplatense accent",
-            "text": "Presten atención a las novedades del Súper RIGI. El régimen para inversiones superiores a los mil millones de dólares vuelve a la Cámara de Diputados con modificaciones clave impulsadas en el Senado, apuntando a facilitar importaciones de maquinaria para proveedores nacionales y endureciendo multas."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Inquisitive, business-oriented Argentine Rioplatense accent",
-            "text": "Un punto central para el entramado industrial. Y en el sector bancario, novedad importante: el Banco Central dispuso la suspensión por treinta días del Banco Masventas, investigado previamente por maniobras vinculadas a la ruta del dólar blue, disponiendo que el Banco Galicia se haga cargo de sus ocho mil cuentas."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Practical, informative Argentine Rioplatense accent",
-            "text": "Una reestructuración bancaria fuerte en el norte del país. Además, desde el sector agroexportador piden eliminar la retención del cinco por ciento que aún pesa sobre la exportación de carne vacuna, argumentando que generar cinco mil millones de dólares en ventas al exterior merece un gesto fiscal positivo."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Optimistic, closing block Argentine Rioplatense accent",
-            "text": "Para cerrar las buenas del terreno financiero, el Gobierno completa una semana con vientos a favor gracias al fuerte impulso de los mercados internacionales, el respaldo del Tesoro americano y una inflación mayorista que dio cero por ciento el mes pasado."
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Tech e Inteligencia Artificial",
-        "turns": [
-          {
-            "speaker": "Sofia",
-            "style": "Tech-savvy, upbeat Argentine Rioplatense accent, tech intro",
-            "text": "Entramos al mundo de la tecnología, la innovación y la inteligencia artificial que marcan el pulso de la era digital."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Curious, engaging Argentine Rioplatense accent",
-            "text": "Atención con esto porque Amazon acaba de dar un golpe sobre la mesa al reservar setenta lanzamientos de cohetes espaciales antes incluso de terminar de fabricar todos sus satélites, en una jugada directa para asegurar infraestructura frente a la competencia de Elon Musk."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Analytical, conversational Argentine Rioplatense accent",
-            "text": "La carrera espacial comercial no da tregua. En el plano local y de consumo, la Fundación Vía Libre acompaña un hábeas data judicial contra Mercado Libre, exigiendo que la empresa explique detalladamente qué datos, variables y parámetros utiliza para otorgar créditos y fijar tasas de interés a los usuarios."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Informative, tech-focused Argentine Rioplatense accent",
-            "text": "Un debate fundamental sobre la privacidad de los datos y los algoritmos financieros. Y en materia de salud y dispositivos móviles, un estudio reciente de Stanford reveló que el reloj inteligente Galaxy Watch detecta la apnea obstructiva del sueño con un noventa y cuatro por ciento de precisión, ayudando a prevenir complicaciones cardíacas."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Closing block, enthusiastic Argentine Rioplatense accent",
-            "text": "La tecnología cuidando nuestra salud mientras dormimos. Sin dudas, un avance enorme para la medicina preventiva al alcance de la muñeca."
-          }
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Deportes y Mundo River",
-        "turns": [
-          {
-            "speaker": "Sofia",
-            "style": "Energetic, sports-loving Argentine Rioplatense accent, sports intro",
-            "text": "Abrimos el bloque deportivo con una sonrisa especial, sobre todo sabiendo que del otro lado de la pantalla o al volante va Sebastián, nuestro hincha de River número uno."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Enthusiastic, football-fan Argentine Rioplatense accent, River focus",
-            "text": "¡Totalmente, Sofi! Y hay noticias bien rojas y blancas para arrancar el día con el pecho inflado. River Plate tiene en el horizonte la chance inmejorable de definir dos títulos nada menos que ante su clásico rival de toda la vida, Boca Juniors, si logra quedarse con el Trofeo de Campeones."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Excited, dynamic Argentine Rioplatense accent",
-            "text": "¡Imagináte lo que sería eso para cerrar el año! Un superclásico con un título en juego pone los pelos de punta a cualquier hincha. Además, en el club siguen de cerca el futuro de Rodrigo Villagra y analizan cada movimiento del plantel pensando en la próxima temporada."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Passionate, sports commentator Argentine Rioplatense accent",
-            "text": "De primera, Sebastián. Y saliendo del mundo Millonario, este fin de semana todos los cañones apuntan a la gran despedida de Carlos Tevez en la Bombonera, un partido plagado de estrellas con la presencia confirmada de Lionel Messi y una caravana inolvidable de hinchas que llegaron en bicicleta desde Santiago del Estero."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Engaged, wide-ranging sports Argentine Rioplatense accent",
-            "text": "¡Una locura hermosa de nuestro fútbol! Además, Netflix oficializó el acuerdo multimillonario con la FIFA para transmitir en exclusiva los Mundiales de dos mil treinta y dos mil treinta y cuatro en Estados Unidos, y Lucas Borges asumió como nuevo presidente de la Unión de Rugby de Buenos Aires."
-          }
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Espectáculos, Streaming y Cierre con Cita Célebre",
-        "turns": [
-          {
-            "speaker": "Sofia",
-            "style": "Warm, lively Argentine Rioplatense accent, entertainment intro",
-            "text": "Llegamos al último bloque del programa para ponerle ritmo de viernes al final de la mañana con espectáculos, streaming y cultura."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Cheerful, entertaining Argentine Rioplatense accent",
-            "text": "Y anoten los cinéfilos y seriéfilos porque ya se adelantó la lista completa de películas y series que llegarán a las plataformas de streaming en enero. Ideal para ir planeando las maratones en casa durante el verano."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Pop-culture savvy Argentine Rioplatense accent",
-            "text": "Por el lado de la farándula nacional, hay mucha repercusión con la confirmación de que el prestigioso diseñador francobelga Ludovic de Saint Sernin será el encargado de confeccionar el vestido de boda de Tini Stoessel para su casamiento con Rodrigo De Paul."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Upbeat, cultural Argentine Rioplatense accent",
-            "text": "¡Notición para el mundo de la moda y la música! Y para quienes estén buscando planes este fin de semana en Buenos Aires y la costa, hay más de cincuenta propuestas entre recitales, teatro, muestras y festivales como el Rock en Baradero que ya confirmó su grilla para Semana Santa."
-          },
-          {
-            "speaker": "Sofia",
-            "style": "Thoughtful, inspiring Argentine Rioplatense accent, quote intro",
-            "text": "Qué lindo fin de semana se avecina. Y antes de despedirnos, como cada mañana, nos tomamos un segundo para reflexionar con una frase célebre. Hoy elegimos una hermosa cita del gran escritor uruguayo Eduardo Galeano, que nos decía: mucha gente pequeña, en lugares pequeños, haciendo cosas pequeñas, puede cambiar el mundo."
-          },
-          {
-            "speaker": "Martin",
-            "style": "Warm, smiling Argentine Rioplatense accent, final sign-off",
-            "text": "Qué gran verdad para arrancar este viernes con toda la energía. Gracias por acompañarnos una mañana más en Buenos Días Sebastián. Que tengas un viernes excelente, manejá con cuidado, lleven el paraguas y nos reencontramos el lunes."
-          }
-        ]
-      }
-    ],
-    "word_count": 2029,
-    "script_model": "gemini-3.5-flash-lite",
-    "weather": {
-      "available": true,
-      "city": "Mar del Plata",
-      "current_temp": 16.4,
-      "apparent_temp": 17.4,
-      "humidity": 96,
-      "wind_kmh": 6.5,
-      "wind_dir": "Noroeste",
-      "current_condition": "Cielo despejado",
-      "current_icon": "☀️",
-      "today_date": "2026-12-18",
-      "today_condition": "Tormenta eléctrica",
-      "today_icon": "⛈️",
-      "temp_min": 15.4,
-      "temp_max": 22.2,
-      "rain_prob_max": 81,
-      "rain_mm": 5.7,
-      "wind_max_kmh": 17.6,
-      "wind_gusts_kmh": 43.2,
-      "uv_max": 8.95,
-      "sunrise": "05:22",
-      "sunset": "20:11",
-      "hourly": [
-        {
-          "hour": "08:00",
-          "label": "Mañana (8:00)",
-          "temp": 18.9,
-          "rain_prob": 0,
-          "condition": "Parcialmente nublado",
-          "icon": "⛅",
-          "wind_kmh": 7.7
-        },
-        {
-          "hour": "13:00",
-          "label": "Mediodía (13:00)",
-          "temp": 20.8,
-          "rain_prob": 78,
-          "condition": "Mayormente despejado",
-          "icon": "🌤️",
-          "wind_kmh": 10.2
-        },
-        {
-          "hour": "18:00",
-          "label": "Tarde (18:00)",
-          "temp": 17.5,
-          "rain_prob": 33,
-          "condition": "Cielo despejado",
-          "icon": "☀️",
-          "wind_kmh": 15.3
-        },
-        {
-          "hour": "21:00",
-          "label": "Noche (21:00)",
-          "temp": 15.8,
-          "rain_prob": 2,
-          "condition": "Cielo despejado",
-          "icon": "☀️",
-          "wind_kmh": 16.9
-        }
-      ],
-      "tomorrow": {
-        "condition": "Nublado",
-        "icon": "☁️",
-        "temp_min": 15.3,
-        "temp_max": 21.4,
-        "rain_prob_max": 29
-      },
-      "upcoming_days": [
-        {
-          "date": "2026-12-19",
-          "day_name": "Sábado",
-          "condition": "Nublado",
-          "icon": "☁️",
-          "temp_min": 15.3,
-          "temp_max": 21.4,
-          "rain_prob_max": 29,
-          "wind_max_kmh": 23.8
-        },
-        {
-          "date": "2026-12-20",
-          "day_name": "Domingo",
-          "condition": "Tormenta eléctrica",
-          "icon": "⛈️",
-          "temp_min": 18.0,
-          "temp_max": 24.3,
-          "rain_prob_max": 82,
-          "wind_max_kmh": 17.1
-        },
-        {
-          "date": "2026-12-21",
-          "day_name": "Lunes",
-          "condition": "Tormenta eléctrica",
-          "icon": "⛈️",
-          "temp_min": 18.8,
-          "temp_max": 26.8,
-          "rain_prob_max": 69,
-          "wind_max_kmh": 17.1
-        },
-        {
-          "date": "2026-12-22",
-          "day_name": "Martes",
-          "condition": "Tormenta eléctrica",
-          "icon": "⛈️",
-          "temp_min": 17.4,
-          "temp_max": 27.9,
-          "rain_prob_max": 49,
-          "wind_max_kmh": 20.2
-        }
-      ],
-      "commute_tip": "llevá paraguas o piloto porque hay altas chances de lluvia; va a soplar viento moderado típico de Mar del Plata"
-    },
-    "dollar": {
-      "available": true,
-      "quotes": [
-        {
-          "casa": "oficial",
-          "nombre": "Dólar Oficial",
-          "compra": 1595,
-          "venta": 1645,
-          "compra_fmt": "$1.595",
-          "venta_fmt": "$1.645",
-          "fecha_actualizacion": "2026-12-17T18:55:00.000Z"
-        },
-        {
-          "casa": "blue",
-          "nombre": "Dólar Blue",
-          "compra": 1675,
-          "venta": 1695,
-          "compra_fmt": "$1.675",
-          "venta_fmt": "$1.695",
-          "fecha_actualizacion": "2026-12-17T21:55:00.000Z"
-        },
-        {
-          "casa": "bolsa",
-          "nombre": "Dólar MEP (Bolsa)",
-          "compra": 1638.7,
-          "venta": 1678.5,
-          "compra_fmt": "$1.638,70",
-          "venta_fmt": "$1.678,50",
-          "fecha_actualizacion": "2026-12-17T21:55:00.000Z"
-        },
-        {
-          "casa": "contadoconliqui",
-          "nombre": "Dólar CCL",
-          "compra": 1742.6,
-          "venta": 1746.7,
-          "compra_fmt": "$1.742,60",
-          "venta_fmt": "$1.746,70",
-          "fecha_actualizacion": "2026-12-17T21:55:00.000Z"
-        }
-      ],
-      "by_casa": {
-        "oficial": {
-          "casa": "oficial",
-          "nombre": "Dólar Oficial",
-          "compra": 1595,
-          "venta": 1645,
-          "compra_fmt": "$1.595",
-          "venta_fmt": "$1.645",
-          "fecha_actualizacion": "2026-12-17T18:55:00.000Z"
-        },
-        "blue": {
-          "casa": "blue",
-          "nombre": "Dólar Blue",
-          "compra": 1675,
-          "venta": 1695,
-          "compra_fmt": "$1.675",
-          "venta_fmt": "$1.695",
-          "fecha_actualizacion": "2026-12-17T21:55:00.000Z"
-        },
-        "bolsa": {
-          "casa": "bolsa",
-          "nombre": "Dólar MEP (Bolsa)",
-          "compra": 1638.7,
-          "venta": 1678.5,
-          "compra_fmt": "$1.638,70",
-          "venta_fmt": "$1.678,50",
-          "fecha_actualizacion": "2026-12-17T21:55:00.000Z"
-        },
-        "contadoconliqui": {
-          "casa": "contadoconliqui",
-          "nombre": "Dólar CCL",
-          "compra": 1742.6,
-          "venta": 1746.7,
-          "compra_fmt": "$1.742,60",
-          "venta_fmt": "$1.746,70",
-          "fecha_actualizacion": "2026-12-17T21:55:00.000Z"
-        }
-      },
-      "brecha_blue_pct": 3.0,
-      "brecha_mep_pct": 2.0
-    },
-    "mp3_filename": "buen-dia-mdq-2026-12-18.mp3",
-    "duration_seconds": 596,
-    "size_bytes": 9674325,
-    "tts_engine": "edge-tts + gemini-3.8-flash-tts"
   }
 ]
