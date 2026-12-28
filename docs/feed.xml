@@ -9,7 +9,7 @@
     <atom:link href="https://SebastianPrario.github.io/buen-dia-mdq/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es-ar</language>
     <copyright>© 2026 Buenos Días Sebastián</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 03:31:30 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:31:32 -0300</lastBuildDate>
     <description>Buenos Días Sebastián es un podcast diario automático en español rioplatense hecho para salir a las 8:00 AM en Mar del Plata. Cada mañana Sofía y Martín repasan el clima en La Feliz y los próximos días, el dólar en Argentina y las noticias de Mar del Plata, el país, el mundo, economía, tecnología e IA, deportes con foco en River Plate, espectáculos (series, streaming, cine y farándula local) y un cierre con una cita célebre.</description>
     <itunes:subtitle>Tu resumen diario de Mar del Plata, clima extendido, dólar, noticias, mundo, River Plate y espectáculos para arrancar la mañana.</itunes:subtitle>
     <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
@@ -29,6 +29,22 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>Buenos Días Sebastián — Lunes 28 de diciembre: Clima, dólar y toda la actualidad</title>
+      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
+      <guid isPermaLink="false">buen-dia-mdq-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 03:31:32 -0300</pubDate>
+      <description><![CDATA[Arrancá este lunes con el clima ideal para la Feliz, los datos clave del dólar, las noticias políticas de la semana que arranca y lo mejor del mundo River y el deporte.]]></description>
+      <content:encoded><![CDATA[<p>Arrancá este lunes con el clima ideal para la Feliz, los datos clave del dólar, las noticias políticas de la semana que arranca y lo mejor del mundo River y el deporte.</p><p><strong>Clima Mar del Plata:</strong> Nublado · Mín 15.3°C / Máx 27.9°C · Lluvia 0%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.655 · Dólar Blue: $1.705 · Dólar MEP (Bolsa): $1.664,79 · Dólar CCL: $1.751,30.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Clima ideal en la Feliz</li><li><strong>Nacionales:</strong> Viaje a Estados Unidos</li><li><strong>Internacionales:</strong> Tensiones con Cuba</li><li><strong>Economía:</strong> Dólar y finanzas</li><li><strong>Tech e IA:</strong> Debate sobre la inteligencia artificial</li><li><strong>River Plate y Deportes:</strong> El Millonario y el mercado</li><li><strong>Espectáculos y Streaming:</strong> Novedades en pantallas</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
+      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-28.mp3" length="7520570" type="audio/mpeg"/>
+      <itunes:title>Buenos Días Sebastián — Lunes 28 de diciembre: Clima, dólar y toda la actualidad</itunes:title>
+      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
+      <itunes:summary>Arrancá este lunes con el clima ideal para la Feliz, los datos clave del dólar, las noticias políticas de la semana que arranca y lo mejor del mundo River y el deporte.</itunes:summary>
+      <itunes:duration>461</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
+    </item>
     <item>
       <title>Buenos Días Sebastián — Domingo 27 de diciembre: Clima ideal y fin de año en la Feliz</title>
       <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
@@ -121,22 +137,6 @@
       <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
       <itunes:summary>Arrancamos este martes con pronóstico de lluvia para Mar del Plata y un repaso completo por el dólar, la actualidad nacional e internacional, los beneficios fiscales para River y lo mejor del deporte y el streaming.</itunes:summary>
       <itunes:duration>353</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
-    </item>
-    <item>
-      <title>Buenos Días Sebastián — Lunes 21 de diciembre: Clima, dólar y el pulso del día</title>
-      <link>https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html</link>
-      <guid isPermaLink="false">buen-dia-mdq-2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 03:31:30 -0300</pubDate>
-      <description><![CDATA[Arrancamos este lunes 21 de diciembre en Mar del Plata repasando el clima inestable con probabilidad de tormentas, el dólar, el paro de la CGT en el puerto, la despedida de Tevez y toda la actualidad nacional e internacional.]]></description>
-      <content:encoded><![CDATA[<p>Arrancamos este lunes 21 de diciembre en Mar del Plata repasando el clima inestable con probabilidad de tormentas, el dólar, el paro de la CGT en el puerto, la despedida de Tevez y toda la actualidad nacional e internacional.</p><p><strong>Clima Mar del Plata:</strong> Tormenta eléctrica · Mín 17.7°C / Máx 25.3°C · Lluvia 48%.</p><p><strong>Dólar hoy (venta):</strong> Dólar Oficial: $1.650 · Dólar Blue: $1.690 · Dólar MEP (Bolsa): $1.661,30 · Dólar CCL: $1.748,20.</p><p><strong>Temas de hoy:</strong></p><ul><li><strong>Mar del Plata:</strong> Clima inestable y paro en el puerto</li><li><strong>Nacionales:</strong> Decisiones políticas y agenda legislativa</li><li><strong>Internacionales:</strong> Tensión global y negociaciones</li><li><strong>Economía:</strong> Divisas y vencimientos de deuda</li><li><strong>Tech e IA:</strong> Experimentos de inteligencia artificial</li><li><strong>River Plate y Deportes:</strong> Fiesta en la Bombonera y festejo millonario</li><li><strong>Espectáculos y Streaming:</strong> Nuevos contenidos y estrenos</li></ul><p>Leé el resumen completo con links a las fuentes en <a href="https://SebastianPrario.github.io/buen-dia-mdq/resumen-hoy.html">Buenos Días Sebastián — Resumen de hoy</a>.</p>]]></content:encoded>
-      <enclosure url="https://SebastianPrario.github.io/buen-dia-mdq/episodes/buen-dia-mdq-2026-12-21.mp3" length="5855416" type="audio/mpeg"/>
-      <itunes:title>Buenos Días Sebastián — Lunes 21 de diciembre: Clima, dólar y el pulso del día</itunes:title>
-      <itunes:author>Buenos Días Sebastián · Sofía y Martín</itunes:author>
-      <itunes:summary>Arrancamos este lunes 21 de diciembre en Mar del Plata repasando el clima inestable con probabilidad de tormentas, el dólar, el paro de la CGT en el puerto, la despedida de Tevez y toda la actualidad nacional e internacional.</itunes:summary>
-      <itunes:duration>357</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://SebastianPrario.github.io/buen-dia-mdq/cover.jpg"/>
